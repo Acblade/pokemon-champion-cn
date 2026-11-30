@@ -1,17 +1,17 @@
 {
   "source": "GameWith JP",
   "sourceUrl": "https://gamewith.jp/pokemon-champions/558230",
-  "sourceUpdatedAt": "2026-11-30T05:49:25.000Z",
+  "sourceUpdatedAt": "2026-11-30T17:37:11.000Z",
   "trainerSource": "Battle Database Champions",
   "trainerSourceUrl": "https://champs.pokedb.tokyo/trainer/list?season=8&rule=1",
-  "trainerRankingsUpdatedAt": "2026-11-30T08:21:34.013Z",
+  "trainerRankingsUpdatedAt": "2026-11-30T22:32:40.690Z",
   "format": "champs-season-8-rule-1",
   "regulation": "M-C",
   "battle": "Doubles",
   "season": "8",
   "rule": "1",
-  "date": "2026-11-30",
-  "updatedAt": "2026-11-30T08:21:34.013Z",
+  "date": "2026-12-01",
+  "updatedAt": "2026-11-30T22:32:40.690Z",
   "count": 262,
   "missingPokemon": [],
   "trainerRankingsAvailable": true,
@@ -19,48 +19,48 @@
   "trainerRankings": [
     {
       "rank": 1,
-      "rating": 2331.752,
-      "name": "Paul"
-    },
-    {
-      "rank": 2,
-      "rating": 2327.676,
+      "rating": 2338.91,
       "name": "MeLuCa"
     },
     {
+      "rank": 2,
+      "rating": 2337.004,
+      "name": "Paul"
+    },
+    {
       "rank": 3,
-      "rating": 2304.327,
-      "name": "washy"
+      "rating": 2311.525,
+      "name": "ツルシマ"
     },
     {
       "rank": 4,
+      "rating": 2304.325,
+      "name": "washy"
+    },
+    {
+      "rank": 5,
       "rating": 2290.838,
       "name": "Gab"
     },
     {
-      "rank": 5,
+      "rank": 6,
       "rating": 2280.446,
       "name": "Reasontolive"
     },
     {
-      "rank": 6,
-      "rating": 2276.331,
+      "rank": 7,
+      "rating": 2276.053,
       "name": "ウルキオラ"
     },
     {
-      "rank": 7,
-      "rating": 2274.822,
-      "name": "マイキー"
-    },
-    {
       "rank": 8,
-      "rating": 2272.376,
-      "name": "ツルシマ"
+      "rating": 2275.767,
+      "name": "cindy"
     },
     {
       "rank": 9,
-      "rating": 2270.789,
-      "name": "cindy"
+      "rating": 2265.691,
+      "name": "ナーク"
     },
     {
       "rank": 10,
@@ -69,8 +69,8 @@
     },
     {
       "rank": 11,
-      "rating": 2262.271,
-      "name": "동우유"
+      "rating": 2261.678,
+      "name": "★Sanvy"
     },
     {
       "rank": 12,
@@ -79,8 +79,8 @@
     },
     {
       "rank": 13,
-      "rating": 2257.305,
-      "name": "Ste"
+      "rating": 2255.986,
+      "name": "とり。"
     },
     {
       "rank": 14,
@@ -99,4923 +99,4923 @@
     },
     {
       "rank": 17,
+      "rating": 2246.821,
+      "name": "ひろこ♀"
+    },
+    {
+      "rank": 18,
       "rating": 2245.435,
       "name": "Eduardo"
     },
     {
-      "rank": 18,
-      "rating": 2243.941,
-      "name": "★Sanvy"
-    },
-    {
       "rank": 19,
-      "rating": 2240.773,
-      "name": "ひろこ♀"
+      "rating": 2242.675,
+      "name": "Ste"
     },
     {
       "rank": 20,
-      "rating": 2236.773,
-      "name": "ひなた"
+      "rating": 2241.52,
+      "name": "SeaWolfMikes"
     },
     {
       "rank": 21,
+      "rating": 2240.881,
+      "name": "トレーナー"
+    },
+    {
+      "rank": 22,
+      "rating": 2239.886,
+      "name": "ぴか"
+    },
+    {
+      "rank": 23,
+      "rating": 2238.291,
+      "name": "ひなた"
+    },
+    {
+      "rank": 24,
+      "rating": 2237.87,
+      "name": "Mev"
+    },
+    {
+      "rank": 25,
       "rating": 2236.053,
       "name": "333"
     },
     {
-      "rank": 22,
+      "rank": 26,
       "rating": 2235.481,
       "name": "ゆヌ"
     },
     {
-      "rank": 23,
-      "rating": 2234.473,
-      "name": "Mev"
+      "rank": 27,
+      "rating": 2233.461,
+      "name": "cristo"
     },
     {
-      "rank": 24,
+      "rank": 28,
+      "rating": 2232.698,
+      "name": "ざわこ"
+    },
+    {
+      "rank": 29,
+      "rating": 2232.669,
+      "name": "미월"
+    },
+    {
+      "rank": 30,
       "rating": 2232.162,
       "name": "Jimon"
     },
     {
-      "rank": 25,
+      "rank": 31,
+      "rating": 2232.081,
+      "name": "F ∞1ISH"
+    },
+    {
+      "rank": 32,
+      "rating": 2231.074,
+      "name": "コーディエ"
+    },
+    {
+      "rank": 33,
+      "rating": 2230.094,
+      "name": "cheol"
+    },
+    {
+      "rank": 34,
+      "rating": 2229.512,
+      "name": "マリン"
+    },
+    {
+      "rank": 35,
       "rating": 2227.804,
       "name": "Xena"
     },
     {
-      "rank": 26,
+      "rank": 36,
+      "rating": 2227.631,
+      "name": "USTM"
+    },
+    {
+      "rank": 37,
       "rating": 2226.114,
       "name": "泰山钱德勒"
     },
     {
-      "rank": 27,
-      "rating": 2226.087,
-      "name": "ゆー"
+      "rank": 38,
+      "rating": 2225.347,
+      "name": "じゅんや"
     },
     {
-      "rank": 28,
-      "rating": 2225.722,
-      "name": "Lando"
-    },
-    {
-      "rank": 29,
+      "rank": 39,
       "rating": 2224.941,
       "name": "ナンス"
     },
     {
-      "rank": 30,
+      "rank": 40,
       "rating": 2224.833,
       "name": "Corey"
     },
     {
-      "rank": 31,
+      "rank": 41,
       "rating": 2223.994,
       "name": "ブリガロン"
     },
     {
-      "rank": 32,
-      "rating": 2223.034,
-      "name": "ぴか"
-    },
-    {
-      "rank": 33,
+      "rank": 42,
       "rating": 2222.653,
       "name": "Jack"
     },
     {
-      "rank": 34,
+      "rank": 43,
+      "rating": 2219.659,
+      "name": "ダニエル"
+    },
+    {
+      "rank": 44,
+      "rating": 2219.496,
+      "name": "つね"
+    },
+    {
+      "rank": 45,
+      "rating": 2219.39,
+      "name": "しゅうか"
+    },
+    {
+      "rank": 46,
+      "rating": 2218.853,
+      "name": "DeyTey"
+    },
+    {
+      "rank": 47,
+      "rating": 2218.562,
+      "name": "ビエラ"
+    },
+    {
+      "rank": 48,
+      "rating": 2217.697,
+      "name": "Moose"
+    },
+    {
+      "rank": 49,
       "rating": 2217.419,
       "name": "カタハバ"
     },
     {
-      "rank": 35,
-      "rating": 2216.975,
-      "name": "疆爺"
-    },
-    {
-      "rank": 36,
+      "rank": 50,
       "rating": 2216.5,
       "name": "환월"
     },
     {
-      "rank": 37,
+      "rank": 51,
       "rating": 2216.435,
       "name": "notmandofr"
     },
     {
-      "rank": 38,
-      "rating": 2215.507,
-      "name": "cristo"
-    },
-    {
-      "rank": 39,
+      "rank": 52,
       "rating": 2214.954,
       "name": "갈참"
     },
     {
-      "rank": 40,
-      "rating": 2214.544,
-      "name": "みずさき"
+      "rank": 53,
+      "rating": 2213.634,
+      "name": "麻婆豆腐定食"
     },
     {
-      "rank": 41,
-      "rating": 2214.17,
-      "name": "コーディエ"
-    },
-    {
-      "rank": 42,
+      "rank": 54,
       "rating": 2213.473,
       "name": "Ruby"
     },
     {
-      "rank": 43,
+      "rank": 55,
       "rating": 2213.095,
       "name": "すーちょ"
     },
     {
-      "rank": 44,
-      "rating": 2211.032,
-      "name": "マリン"
+      "rank": 56,
+      "rating": 2212.606,
+      "name": "ルート"
     },
     {
-      "rank": 45,
+      "rank": 57,
       "rating": 2210.704,
       "name": "TKD"
     },
     {
-      "rank": 46,
+      "rank": 58,
+      "rating": 2210.246,
+      "name": "Jhin"
+    },
+    {
+      "rank": 59,
       "rating": 2210.205,
       "name": "Dubious"
     },
     {
-      "rank": 47,
+      "rank": 60,
       "rating": 2210.043,
       "name": "ちゃっぴー"
     },
     {
-      "rank": 48,
+      "rank": 61,
+      "rating": 2209.952,
+      "name": "メタルとまと"
+    },
+    {
+      "rank": 62,
       "rating": 2209.336,
       "name": "브리가론"
     },
     {
-      "rank": 49,
-      "rating": 2209.185,
-      "name": "MOTOTE"
+      "rank": 63,
+      "rating": 2209.079,
+      "name": "ORB"
     },
     {
-      "rank": 50,
+      "rank": 64,
       "rating": 2208.895,
       "name": "Juanma"
     },
     {
-      "rank": 51,
+      "rank": 65,
       "rating": 2208.609,
       "name": "ネギねこ"
     },
     {
-      "rank": 52,
-      "rating": 2208.544,
-      "name": "Jhin"
-    },
-    {
-      "rank": 53,
+      "rank": 66,
       "rating": 2207.692,
       "name": "オーレリー"
     },
     {
-      "rank": 54,
+      "rank": 67,
+      "rating": 2207.472,
+      "name": "cobalt"
+    },
+    {
+      "rank": 68,
       "rating": 2207.17,
       "name": "Virtùe"
     },
     {
-      "rank": 55,
-      "rating": 2204.92,
-      "name": "ハルタート"
+      "rank": 69,
+      "rating": 2206.22,
+      "name": "ゆー"
     },
     {
-      "rank": 56,
+      "rank": 70,
+      "rating": 2206.066,
+      "name": "Golden Foo"
+    },
+    {
+      "rank": 71,
+      "rating": 2205.82,
+      "name": "エスメラルダ"
+    },
+    {
+      "rank": 72,
       "rating": 2204.539,
       "name": "DDee"
     },
     {
-      "rank": 57,
+      "rank": 73,
+      "rating": 2204.477,
+      "name": "疆爺"
+    },
+    {
+      "rank": 74,
+      "rating": 2204.408,
+      "name": "まりるり"
+    },
+    {
+      "rank": 75,
       "rating": 2203.915,
       "name": "SHeart"
     },
     {
-      "rank": 58,
-      "rating": 2203.721,
-      "name": "ざわこ"
+      "rank": 76,
+      "rating": 2203.682,
+      "name": "すいか/S"
     },
     {
-      "rank": 59,
+      "rank": 77,
       "rating": 2203.562,
       "name": "Jims"
     },
     {
-      "rank": 60,
-      "rating": 2203.523,
-      "name": "エスメラルダ"
+      "rank": 78,
+      "rating": 2203.502,
+      "name": "いかりまもる"
     },
     {
-      "rank": 61,
+      "rank": 79,
       "rating": 2203.167,
       "name": "미라이돈"
     },
     {
-      "rank": 62,
-      "rating": 2202.99,
-      "name": "ダニエル"
-    },
-    {
-      "rank": 63,
+      "rank": 80,
       "rating": 2202.888,
       "name": "Syuan"
     },
     {
-      "rank": 64,
+      "rank": 81,
       "rating": 2202.884,
       "name": "Orphic"
     },
     {
-      "rank": 65,
-      "rating": 2202.718,
-      "name": "미월"
+      "rank": 82,
+      "rating": 2202.109,
+      "name": "エル"
     },
     {
-      "rank": 66,
-      "rating": 2201.811,
-      "name": "つね"
-    },
-    {
-      "rank": 67,
+      "rank": 83,
       "rating": 2201.713,
       "name": "シリル"
     },
     {
-      "rank": 68,
+      "rank": 84,
       "rating": 2201.647,
       "name": "Jack G"
     },
     {
-      "rank": 69,
+      "rank": 85,
       "rating": 2200.824,
       "name": "おれんじ"
     },
     {
-      "rank": 70,
+      "rank": 86,
+      "rating": 2200.818,
+      "name": "しょへ"
+    },
+    {
+      "rank": 87,
+      "rating": 2200.214,
+      "name": "まさし"
+    },
+    {
+      "rank": 88,
       "rating": 2200.198,
       "name": "Richy"
     },
     {
-      "rank": 71,
-      "rating": 2199.487,
-      "name": "麻婆豆腐定食"
+      "rank": 89,
+      "rating": 2199.405,
+      "name": "マイキー"
     },
     {
-      "rank": 72,
-      "rating": 2199.072,
-      "name": "SeaWolfMikes"
+      "rank": 90,
+      "rating": 2199.125,
+      "name": "HRK"
     },
     {
-      "rank": 73,
+      "rank": 91,
+      "rating": 2198.333,
+      "name": "豆豆"
+    },
+    {
+      "rank": 92,
       "rating": 2197.804,
       "name": "アラニン"
     },
     {
-      "rank": 74,
-      "rating": 2196.772,
-      "name": "USTM"
+      "rank": 93,
+      "rating": 2197.521,
+      "name": "9610"
     },
     {
-      "rank": 75,
+      "rank": 94,
       "rating": 2196.538,
       "name": "飛鳥"
     },
     {
-      "rank": 76,
+      "rank": 95,
       "rating": 2196.009,
       "name": "BienNgocNhi"
     },
     {
-      "rank": 77,
+      "rank": 96,
       "rating": 2195.56,
       "name": "ベッキー"
     },
     {
-      "rank": 78,
+      "rank": 97,
+      "rating": 2195.436,
+      "name": "Joe-J"
+    },
+    {
+      "rank": 98,
+      "rating": 2195.292,
+      "name": "MOTOTE"
+    },
+    {
+      "rank": 99,
       "rating": 2195.265,
       "name": "泥啪"
     },
     {
-      "rank": 79,
+      "rank": 100,
+      "rating": 2194.423,
+      "name": "tldjmf"
+    },
+    {
+      "rank": 101,
       "rating": 2194.156,
       "name": "Calculus"
     },
     {
-      "rank": 80,
-      "rating": 2192.798,
-      "name": "DeyTey"
-    },
-    {
-      "rank": 81,
+      "rank": 102,
       "rating": 2191.443,
       "name": "5ft5"
     },
     {
-      "rank": 82,
-      "rating": 2190.41,
-      "name": "Gamer!Found"
-    },
-    {
-      "rank": 83,
-      "rating": 2190.376,
-      "name": "ORB"
-    },
-    {
-      "rank": 84,
-      "rating": 2190.236,
-      "name": "トレーナー"
-    },
-    {
-      "rank": 85,
+      "rank": 103,
       "rating": 2190.207,
       "name": "Gumster"
     },
     {
-      "rank": 86,
+      "rank": 104,
       "rating": 2190.064,
       "name": "Biei"
     },
     {
-      "rank": 87,
+      "rank": 105,
       "rating": 2189.873,
       "name": "寒雨映月容"
     },
     {
-      "rank": 88,
+      "rank": 106,
       "rating": 2189.295,
       "name": "SG★"
     },
     {
-      "rank": 89,
+      "rank": 107,
       "rating": 2189.04,
       "name": "莉莉"
     },
     {
-      "rank": 90,
-      "rating": 2188.795,
-      "name": "いかりまもる"
+      "rank": 108,
+      "rating": 2188.783,
+      "name": "Pé"
     },
     {
-      "rank": 91,
+      "rank": 109,
       "rating": 2188.722,
       "name": "有才伍德"
     },
     {
-      "rank": 92,
+      "rank": 110,
       "rating": 2188.497,
       "name": "ひなた"
     },
     {
-      "rank": 93,
-      "rating": 2187.731,
-      "name": "Golden Foo"
+      "rank": 111,
+      "rating": 2188.292,
+      "name": "Handy"
     },
     {
-      "rank": 94,
+      "rank": 112,
+      "rating": 2187.994,
+      "name": "みずさき"
+    },
+    {
+      "rank": 113,
+      "rating": 2187.272,
+      "name": "kind17"
+    },
+    {
+      "rank": 114,
+      "rating": 2187.188,
+      "name": "PTP"
+    },
+    {
+      "rank": 115,
       "rating": 2186.657,
       "name": "20亮亮"
     },
     {
-      "rank": 95,
-      "rating": 2186.249,
-      "name": "Dunkelheit"
+      "rank": 116,
+      "rating": 2186.221,
+      "name": "かきくけこ！"
     },
     {
-      "rank": 96,
+      "rank": 117,
+      "rating": 2185.951,
+      "name": "シャノワール"
+    },
+    {
+      "rank": 118,
       "rating": 2185.897,
       "name": "纯粹精心努力"
     },
     {
-      "rank": 97,
-      "rating": 2185.381,
-      "name": "9610"
+      "rank": 119,
+      "rating": 2185.481,
+      "name": "春见咲"
     },
     {
-      "rank": 98,
+      "rank": 120,
       "rating": 2185.263,
       "name": "Slayer"
     },
     {
-      "rank": 99,
+      "rank": 121,
+      "rating": 2184.867,
+      "name": "Nadav"
+    },
+    {
+      "rank": 122,
       "rating": 2184.778,
       "name": "LHabc"
     },
     {
-      "rank": 100,
-      "rating": 2183.91,
-      "name": "ルート"
+      "rank": 123,
+      "rating": 2184.764,
+      "name": "こまろ"
     },
     {
-      "rank": 101,
+      "rank": 124,
       "rating": 2183.899,
       "name": "苍璃"
     },
     {
-      "rank": 102,
-      "rating": 2183.751,
-      "name": "まさし"
-    },
-    {
-      "rank": 103,
+      "rank": 125,
       "rating": 2183.733,
       "name": "纱夜"
     },
     {
-      "rank": 104,
+      "rank": 126,
+      "rating": 2182.765,
+      "name": "Tian"
+    },
+    {
+      "rank": 127,
       "rating": 2182.762,
       "name": "ぴさこ"
     },
     {
-      "rank": 105,
+      "rank": 128,
       "rating": 2182.75,
       "name": "Dinomite"
     },
     {
-      "rank": 106,
+      "rank": 129,
       "rating": 2181.908,
       "name": "香草斗笠菇"
     },
     {
-      "rank": 107,
+      "rank": 130,
       "rating": 2181.565,
       "name": "绪方理奈"
     },
     {
-      "rank": 108,
+      "rank": 131,
       "rating": 2181.536,
       "name": "mole"
     },
     {
-      "rank": 109,
+      "rank": 132,
       "rating": 2181.274,
       "name": "爱你写进诗尾"
     },
     {
-      "rank": 110,
+      "rank": 133,
+      "rating": 2181.107,
+      "name": "つぐなが"
+    },
+    {
+      "rank": 134,
+      "rating": 2181.067,
+      "name": "かいと"
+    },
+    {
+      "rank": 135,
       "rating": 2181.013,
       "name": "ナガ"
     },
     {
-      "rank": 111,
-      "rating": 2180.779,
-      "name": "じゅんや"
+      "rank": 136,
+      "rating": 2180.444,
+      "name": "Lando"
     },
     {
-      "rank": 112,
-      "rating": 2180.283,
-      "name": "Joe-J"
+      "rank": 137,
+      "rating": 2180.108,
+      "name": "シグ"
     },
     {
-      "rank": 113,
+      "rank": 138,
       "rating": 2180.07,
       "name": "佐伊"
     },
     {
-      "rank": 114,
+      "rank": 139,
+      "rating": 2180.059,
+      "name": "天泽一夏"
+    },
+    {
+      "rank": 140,
       "rating": 2180.006,
       "name": "Lowpass"
     },
     {
-      "rank": 115,
-      "rating": 2179.373,
-      "name": "Moose"
+      "rank": 141,
+      "rating": 2179.805,
+      "name": "hy"
     },
     {
-      "rank": 116,
-      "rating": 2178.315,
-      "name": "GDYEE"
+      "rank": 142,
+      "rating": 2179.127,
+      "name": "甜橙"
     },
     {
-      "rank": 117,
-      "rating": 2177.835,
-      "name": "cobalt"
+      "rank": 143,
+      "rating": 2178.667,
+      "name": "ぅチゎギゃル"
     },
     {
-      "rank": 118,
+      "rank": 144,
       "rating": 2177.671,
       "name": "リックリー"
     },
     {
-      "rank": 119,
+      "rank": 145,
+      "rating": 2177.664,
+      "name": "Gamer!Found"
+    },
+    {
+      "rank": 146,
       "rating": 2176.481,
       "name": "FGYY"
     },
     {
-      "rank": 120,
+      "rank": 147,
       "rating": 2176.439,
       "name": "JJ"
     },
     {
-      "rank": 121,
+      "rank": 148,
       "rating": 2176.371,
       "name": "IOO4"
     },
     {
-      "rank": 122,
-      "rating": 2174.547,
-      "name": "tldjmf"
+      "rank": 149,
+      "rating": 2176.324,
+      "name": "Osborn"
     },
     {
-      "rank": 123,
+      "rank": 150,
+      "rating": 2175.628,
+      "name": "Guti"
+    },
+    {
+      "rank": 151,
+      "rating": 2174.533,
+      "name": "ゆめときぼう"
+    },
+    {
+      "rank": 152,
       "rating": 2174.389,
       "name": "トマト"
     },
     {
-      "rank": 124,
-      "rating": 2174.372,
-      "name": "甜橙"
-    },
-    {
-      "rank": 125,
+      "rank": 153,
       "rating": 2174.351,
       "name": "Hyou"
     },
     {
-      "rank": 126,
-      "rating": 2174.295,
-      "name": "PTP"
+      "rank": 154,
+      "rating": 2174.315,
+      "name": "Player1"
     },
     {
-      "rank": 127,
+      "rank": 155,
+      "rating": 2174.311,
+      "name": "アザラシ"
+    },
+    {
+      "rank": 156,
+      "rating": 2174.117,
+      "name": "レンゲ"
+    },
+    {
+      "rank": 157,
       "rating": 2173.916,
       "name": "Hoej"
     },
     {
-      "rank": 128,
+      "rank": 158,
       "rating": 2173.758,
       "name": "ちゃぐま"
     },
     {
-      "rank": 129,
-      "rating": 2172.246,
-      "name": "AIアンセナ"
+      "rank": 159,
+      "rating": 2172.992,
+      "name": "Cancer"
     },
     {
-      "rank": 130,
-      "rating": 2172.183,
-      "name": "Pé"
+      "rank": 160,
+      "rating": 2172.979,
+      "name": "婤甜依"
     },
     {
-      "rank": 131,
+      "rank": 161,
+      "rating": 2172.939,
+      "name": "ます"
+    },
+    {
+      "rank": 162,
       "rating": 2172.062,
       "name": "ぐっうみせみ"
     },
     {
-      "rank": 132,
+      "rank": 163,
+      "rating": 2171.572,
+      "name": "トラトキ"
+    },
+    {
+      "rank": 164,
+      "rating": 2171.2,
+      "name": "小熊猫"
+    },
+    {
+      "rank": 165,
       "rating": 2171,
       "name": "あいちゃん"
     },
     {
-      "rank": 133,
+      "rank": 166,
+      "rating": 2170.958,
+      "name": "やんす"
+    },
+    {
+      "rank": 167,
+      "rating": 2169.867,
+      "name": "S.REM"
+    },
+    {
+      "rank": 168,
+      "rating": 2169.076,
+      "name": "あくりる"
+    },
+    {
+      "rank": 169,
+      "rating": 2169.048,
+      "name": "俊城"
+    },
+    {
+      "rank": 170,
       "rating": 2168.733,
       "name": "Alexis"
     },
     {
-      "rank": 134,
+      "rank": 171,
       "rating": 2168.112,
       "name": "しろいあくま"
     },
     {
-      "rank": 135,
-      "rating": 2166.456,
-      "name": "ゼロ"
+      "rank": 172,
+      "rating": 2167.657,
+      "name": "こーひー"
     },
     {
-      "rank": 136,
+      "rank": 173,
+      "rating": 2166.578,
+      "name": "Behzad"
+    },
+    {
+      "rank": 174,
       "rating": 2166.134,
       "name": "时空苍破斩"
     },
     {
-      "rank": 137,
+      "rank": 175,
+      "rating": 2166.037,
+      "name": "ハルタート"
+    },
+    {
+      "rank": 176,
+      "rating": 2165.817,
+      "name": "Dank9827"
+    },
+    {
+      "rank": 177,
+      "rating": 2165.555,
+      "name": "Aemeth"
+    },
+    {
+      "rank": 178,
+      "rating": 2165.527,
+      "name": "Rena"
+    },
+    {
+      "rank": 179,
+      "rating": 2164.775,
+      "name": "CrazyBoi"
+    },
+    {
+      "rank": 180,
       "rating": 2164.676,
       "name": "とまと"
     },
     {
-      "rank": 138,
-      "rating": 2164.386,
-      "name": "小熊猫"
+      "rank": 181,
+      "rating": 2164.517,
+      "name": "GenOne"
     },
     {
-      "rank": 139,
+      "rank": 182,
+      "rating": 2164.484,
+      "name": "リータ"
+    },
+    {
+      "rank": 183,
+      "rating": 2163.945,
+      "name": "ゼロ"
+    },
+    {
+      "rank": 184,
+      "rating": 2163.793,
+      "name": "Sebas"
+    },
+    {
+      "rank": 185,
       "rating": 2163.529,
       "name": "トレーナー"
     },
     {
-      "rank": 140,
+      "rank": 186,
+      "rating": 2163.162,
+      "name": "パトリシア"
+    },
+    {
+      "rank": 187,
       "rating": 2163.043,
       "name": "=LOVE"
     },
     {
-      "rank": 141,
-      "rating": 2162.488,
+      "rank": 188,
+      "rating": 2162.655,
       "name": "ねの"
     },
     {
-      "rank": 142,
-      "rating": 2161.088,
-      "name": "TheXich"
+      "rank": 189,
+      "rating": 2162.564,
+      "name": "にいと"
     },
     {
-      "rank": 143,
-      "rating": 2160.674,
-      "name": "〆_saba"
+      "rank": 190,
+      "rating": 2162.457,
+      "name": "창현"
     },
     {
-      "rank": 144,
-      "rating": 2160.599,
-      "name": "ます"
+      "rank": 191,
+      "rating": 2161.667,
+      "name": "Nonkey"
     },
     {
-      "rank": 145,
-      "rating": 2160.504,
-      "name": "ゆめときぼう"
-    },
-    {
-      "rank": 146,
+      "rank": 192,
       "rating": 2160.402,
       "name": "キングアクジ"
     },
     {
-      "rank": 147,
+      "rank": 193,
+      "rating": 2160.384,
+      "name": "Lily"
+    },
+    {
+      "rank": 194,
       "rating": 2159.906,
       "name": "つばさま"
     },
     {
-      "rank": 148,
-      "rating": 2159.43,
-      "name": "Cansecochaán"
+      "rank": 195,
+      "rating": 2159.894,
+      "name": "りも"
     },
     {
-      "rank": 149,
+      "rank": 196,
+      "rating": 2158.448,
+      "name": "ルーケイ"
+    },
+    {
+      "rank": 197,
       "rating": 2158.392,
       "name": "ユク"
     },
     {
-      "rank": 150,
-      "rating": 2158.351,
-      "name": "みかる"
+      "rank": 198,
+      "rating": 2158.362,
+      "name": "호날SiuU"
     },
     {
-      "rank": 151,
-      "rating": 2158.326,
-      "name": "Nontaro"
+      "rank": 199,
+      "rating": 2158.224,
+      "name": "luisin"
     },
     {
-      "rank": 152,
-      "rating": 2158.29,
-      "name": "cheol"
+      "rank": 200,
+      "rating": 2158.066,
+      "name": "KYE"
     },
     {
-      "rank": 153,
+      "rank": 201,
       "rating": 2157.757,
       "name": "コウヘイ"
     },
     {
-      "rank": 154,
-      "rating": 2157.363,
-      "name": "ナーク"
+      "rank": 202,
+      "rating": 2157.736,
+      "name": "鼠鼠"
     },
     {
-      "rank": 155,
-      "rating": 2156.826,
-      "name": "F ∞1ISH"
+      "rank": 203,
+      "rating": 2157.597,
+      "name": "238P"
     },
     {
-      "rank": 156,
+      "rank": 204,
+      "rating": 2157.009,
+      "name": "オカキン"
+    },
+    {
+      "rank": 205,
+      "rating": 2157.007,
+      "name": "BARTER 6"
+    },
+    {
+      "rank": 206,
       "rating": 2156.61,
       "name": "★ HUSKY ★"
     },
     {
-      "rank": 157,
-      "rating": 2156.491,
-      "name": "창현"
-    },
-    {
-      "rank": 158,
+      "rank": 207,
       "rating": 2156.399,
       "name": "かしわぎねる"
     },
     {
-      "rank": 159,
-      "rating": 2156.247,
-      "name": "V_Almeida"
-    },
-    {
-      "rank": 160,
-      "rating": 2155.642,
-      "name": "りも"
-    },
-    {
-      "rank": 161,
-      "rating": 2155.527,
-      "name": "Player1"
-    },
-    {
-      "rank": 162,
-      "rating": 2154.953,
-      "name": "こーひー"
-    },
-    {
-      "rank": 163,
+      "rank": 208,
       "rating": 2154.84,
       "name": "Ayoub"
     },
     {
-      "rank": 164,
+      "rank": 209,
       "rating": 2154.242,
       "name": "カヌ"
     },
     {
-      "rank": 165,
-      "rating": 2153.778,
-      "name": "Colba"
+      "rank": 210,
+      "rating": 2154.178,
+      "name": "みかる"
     },
     {
-      "rank": 166,
-      "rating": 2153.576,
-      "name": "くれあ"
+      "rank": 211,
+      "rating": 2153.629,
+      "name": "Z"
     },
     {
-      "rank": 167,
-      "rating": 2153.284,
-      "name": "とり。"
+      "rank": 212,
+      "rating": 2153.472,
+      "name": "Tom"
     },
     {
-      "rank": 168,
-      "rating": 2153.279,
-      "name": "レンゲ"
+      "rank": 213,
+      "rating": 2153.315,
+      "name": "えるふぅぅん"
     },
     {
-      "rank": 169,
+      "rank": 214,
+      "rating": 2153.195,
+      "name": "モート"
+    },
+    {
+      "rank": 215,
+      "rating": 2152.591,
+      "name": "バイヨン"
+    },
+    {
+      "rank": 216,
+      "rating": 2152.499,
+      "name": "망소"
+    },
+    {
+      "rank": 217,
+      "rating": 2152.481,
+      "name": "テラやま"
+    },
+    {
+      "rank": 218,
       "rating": 2152.351,
       "name": "Nirinbo"
     },
     {
-      "rank": 170,
-      "rating": 2151.69,
-      "name": "たかし"
+      "rank": 219,
+      "rating": 2151.949,
+      "name": "하데스타운"
     },
     {
-      "rank": 171,
-      "rating": 2150.619,
-      "name": "シャノワール"
+      "rank": 220,
+      "rating": 2151.838,
+      "name": "BattleRoom"
     },
     {
-      "rank": 172,
-      "rating": 2150.257,
-      "name": "Dank9827"
+      "rank": 221,
+      "rating": 2151.559,
+      "name": "LycanduskVGC"
     },
     {
-      "rank": 173,
-      "rating": 2150.081,
-      "name": "パトリシア"
+      "rank": 222,
+      "rating": 2151.154,
+      "name": "PineVGC"
     },
     {
-      "rank": 174,
+      "rank": 223,
+      "rating": 2150.977,
+      "name": "qm"
+    },
+    {
+      "rank": 224,
+      "rating": 2150.539,
+      "name": "Patrat Soup"
+    },
+    {
+      "rank": 225,
+      "rating": 2149.872,
+      "name": "haviy"
+    },
+    {
+      "rank": 226,
       "rating": 2149.758,
       "name": "Lele"
     },
     {
-      "rank": 175,
-      "rating": 2149.444,
-      "name": "トラトキ"
+      "rank": 227,
+      "rating": 2149.462,
+      "name": "Doom"
     },
     {
-      "rank": 176,
-      "rating": 2149.261,
-      "name": "Nadav"
+      "rank": 228,
+      "rating": 2148.973,
+      "name": "シュン"
     },
     {
-      "rank": 177,
-      "rating": 2148.539,
-      "name": "Rena"
-    },
-    {
-      "rank": 178,
+      "rank": 229,
       "rating": 2148.251,
       "name": "freddo"
     },
     {
-      "rank": 179,
+      "rank": 230,
       "rating": 2148.155,
       "name": "CreativeName"
     },
     {
-      "rank": 180,
+      "rank": 231,
+      "rating": 2148.02,
+      "name": "Cansecochaán"
+    },
+    {
+      "rank": 232,
       "rating": 2147.873,
       "name": "HRK"
     },
     {
-      "rank": 181,
-      "rating": 2147.249,
-      "name": "スターク"
+      "rank": 233,
+      "rating": 2147.52,
+      "name": "ミツルギ"
     },
     {
-      "rank": 182,
-      "rating": 2147.084,
-      "name": "Sam"
-    },
-    {
-      "rank": 183,
-      "rating": 2146.905,
-      "name": "ぅチゎギゃル"
-    },
-    {
-      "rank": 184,
+      "rank": 234,
       "rating": 2146.705,
       "name": "ScubaZubat"
     },
     {
-      "rank": 185,
+      "rank": 235,
       "rating": 2146.663,
       "name": "パデック"
     },
     {
-      "rank": 186,
-      "rating": 2145.871,
-      "name": "CrazyBoi"
+      "rank": 236,
+      "rating": 2146.394,
+      "name": "y"
     },
     {
-      "rank": 187,
-      "rating": 2145.18,
-      "name": "Sebas"
+      "rank": 237,
+      "rating": 2145.719,
+      "name": "동우유"
     },
     {
-      "rank": 188,
-      "rating": 2144.756,
-      "name": "アザラシ"
+      "rank": 238,
+      "rating": 2145.544,
+      "name": "GDYEE"
     },
     {
-      "rank": 189,
-      "rating": 2144.541,
-      "name": "Ectis"
+      "rank": 239,
+      "rating": 2144.716,
+      "name": "トレーナー"
     },
     {
-      "rank": 190,
-      "rating": 2144.528,
-      "name": "Nonkey"
+      "rank": 240,
+      "rating": 2144.432,
+      "name": "もすかてる"
     },
     {
-      "rank": 191,
-      "rating": 2144.414,
-      "name": "Guti"
+      "rank": 241,
+      "rating": 2144.085,
+      "name": "Ash"
     },
     {
-      "rank": 192,
+      "rank": 242,
+      "rating": 2143.924,
+      "name": "も"
+    },
+    {
+      "rank": 243,
       "rating": 2143.684,
       "name": "トレーナ一"
     },
     {
-      "rank": 193,
-      "rating": 2142.611,
-      "name": "やんす"
+      "rank": 244,
+      "rating": 2142.885,
+      "name": "PokePhysio"
     },
     {
-      "rank": 194,
+      "rank": 245,
+      "rating": 2142.806,
+      "name": "さとちん"
+    },
+    {
+      "rank": 246,
+      "rating": 2142.693,
+      "name": "トゥーモ"
+    },
+    {
+      "rank": 247,
+      "rating": 2142.369,
+      "name": "gioppy"
+    },
+    {
+      "rank": 248,
       "rating": 2142.255,
       "name": "やなぎ"
     },
     {
-      "rank": 195,
+      "rank": 249,
+      "rating": 2142.127,
+      "name": "Lunger"
+    },
+    {
+      "rank": 250,
+      "rating": 2141.118,
+      "name": "포챔스괴력몬"
+    },
+    {
+      "rank": 251,
       "rating": 2140.982,
       "name": "샤비"
     },
     {
-      "rank": 196,
-      "rating": 2140.633,
-      "name": "蓝宝石"
+      "rank": 252,
+      "rating": 2140.879,
+      "name": "Zeh"
     },
     {
-      "rank": 197,
-      "rating": 2139.529,
-      "name": "BattleRoom"
+      "rank": 253,
+      "rating": 2140.839,
+      "name": "校規處理"
     },
     {
-      "rank": 198,
-      "rating": 2139.195,
-      "name": "Sam"
+      "rank": 254,
+      "rating": 2140.4,
+      "name": "あおさん！！"
     },
     {
-      "rank": 199,
+      "rank": 255,
+      "rating": 2139.8,
+      "name": "Jawnzu"
+    },
+    {
+      "rank": 256,
+      "rating": 2139.756,
+      "name": "豆粉与土方车"
+    },
+    {
+      "rank": 257,
+      "rating": 2139.67,
+      "name": "かみーゆ"
+    },
+    {
+      "rank": 258,
       "rating": 2139.182,
       "name": "Misso"
     },
     {
-      "rank": 200,
-      "rating": 2138.984,
-      "name": "こまろ"
+      "rank": 259,
+      "rating": 2138.715,
+      "name": "Ame*"
     },
     {
-      "rank": 201,
+      "rank": 260,
+      "rating": 2138.315,
+      "name": "Devil Patchy"
+    },
+    {
+      "rank": 261,
       "rating": 2138.203,
       "name": "Dullo"
     },
     {
-      "rank": 202,
-      "rating": 2137.79,
-      "name": "あくりる"
-    },
-    {
-      "rank": 203,
+      "rank": 262,
       "rating": 2137.418,
       "name": "EGrim"
     },
     {
-      "rank": 204,
+      "rank": 263,
+      "rating": 2137.221,
+      "name": "Mello"
+    },
+    {
+      "rank": 264,
       "rating": 2137.168,
       "name": "UK"
     },
     {
-      "rank": 205,
-      "rating": 2137.076,
-      "name": "Conkledonk"
-    },
-    {
-      "rank": 206,
-      "rating": 2136.983,
-      "name": "Patrat Soup"
-    },
-    {
-      "rank": 207,
-      "rating": 2136.755,
-      "name": "もすかてる"
-    },
-    {
-      "rank": 208,
-      "rating": 2136.605,
-      "name": "HAMAAO"
-    },
-    {
-      "rank": 209,
-      "rating": 2136.54,
-      "name": "Brian"
-    },
-    {
-      "rank": 210,
-      "rating": 2136.418,
-      "name": "ジャオウガ"
-    },
-    {
-      "rank": 211,
-      "rating": 2136.13,
-      "name": "xXDuelerXx"
-    },
-    {
-      "rank": 212,
-      "rating": 2136.11,
-      "name": "hy"
-    },
-    {
-      "rank": 213,
-      "rating": 2136,
-      "name": "Lunger"
-    },
-    {
-      "rank": 214,
-      "rating": 2135.813,
-      "name": "S.REM"
-    },
-    {
-      "rank": 215,
-      "rating": 2135.73,
-      "name": "BARTER 6"
-    },
-    {
-      "rank": 216,
-      "rating": 2135.592,
-      "name": "まりこ"
-    },
-    {
-      "rank": 217,
-      "rating": 2134.222,
-      "name": "シュン"
-    },
-    {
-      "rank": 218,
-      "rating": 2134.094,
-      "name": "JR"
-    },
-    {
-      "rank": 219,
-      "rating": 2133.81,
-      "name": "Z"
-    },
-    {
-      "rank": 220,
-      "rating": 2133.761,
-      "name": "モート"
-    },
-    {
-      "rank": 221,
-      "rating": 2133.743,
-      "name": "浮游"
-    },
-    {
-      "rank": 222,
-      "rating": 2133.587,
-      "name": "tomo"
-    },
-    {
-      "rank": 223,
-      "rating": 2132.928,
-      "name": "rockflower"
-    },
-    {
-      "rank": 224,
-      "rating": 2132.872,
-      "name": "しゅうか"
-    },
-    {
-      "rank": 225,
-      "rating": 2132.853,
-      "name": "IB Woomy"
-    },
-    {
-      "rank": 226,
-      "rating": 2132.317,
-      "name": "Zeh"
-    },
-    {
-      "rank": 227,
-      "rating": 2131.819,
-      "name": "ぴろきち"
-    },
-    {
-      "rank": 228,
-      "rating": 2131.618,
-      "name": "TheyLuvJy"
-    },
-    {
-      "rank": 229,
-      "rating": 2131.467,
-      "name": "Pennon"
-    },
-    {
-      "rank": 230,
-      "rating": 2131.141,
-      "name": "Chellenator"
-    },
-    {
-      "rank": 231,
-      "rating": 2130.686,
-      "name": "Nahh I'd Win"
-    },
-    {
-      "rank": 232,
-      "rating": 2130.421,
-      "name": "黑澤ルビィ"
-    },
-    {
-      "rank": 233,
-      "rating": 2130.402,
-      "name": "Doom"
-    },
-    {
-      "rank": 234,
-      "rating": 2130.257,
-      "name": "ランペイジア"
-    },
-    {
-      "rank": 235,
-      "rating": 2130.012,
-      "name": "CANAAN"
-    },
-    {
-      "rank": 236,
-      "rating": 2129.905,
-      "name": "LMagician"
-    },
-    {
-      "rank": 237,
-      "rating": 2129.861,
-      "name": "Tom"
-    },
-    {
-      "rank": 238,
-      "rating": 2129.726,
-      "name": "アルター"
-    },
-    {
-      "rank": 239,
-      "rating": 2129.439,
-      "name": "238P"
-    },
-    {
-      "rank": 240,
-      "rating": 2129.094,
-      "name": "망소"
-    },
-    {
-      "rank": 241,
-      "rating": 2128.935,
-      "name": "Il Mule"
-    },
-    {
-      "rank": 242,
-      "rating": 2128.674,
-      "name": "eric"
-    },
-    {
-      "rank": 243,
-      "rating": 2128.595,
-      "name": "haviy"
-    },
-    {
-      "rank": 244,
-      "rating": 2128.551,
-      "name": "Kiz"
-    },
-    {
-      "rank": 245,
-      "rating": 2128.224,
-      "name": "你无水我啦"
-    },
-    {
-      "rank": 246,
-      "rating": 2128.105,
-      "name": "Starburstrr"
-    },
-    {
-      "rank": 247,
-      "rating": 2127.969,
-      "name": "Behzad"
-    },
-    {
-      "rank": 248,
-      "rating": 2127.673,
-      "name": "みずも"
-    },
-    {
-      "rank": 249,
-      "rating": 2127.315,
-      "name": "バイヨン"
-    },
-    {
-      "rank": 250,
-      "rating": 2127.27,
-      "name": "PokePhysio"
-    },
-    {
-      "rank": 251,
-      "rating": 2127.204,
-      "name": "オカキン"
-    },
-    {
-      "rank": 252,
-      "rating": 2126.888,
-      "name": "小魚麻麻"
-    },
-    {
-      "rank": 253,
-      "rating": 2126.716,
-      "name": "Yuyu"
-    },
-    {
-      "rank": 254,
-      "rating": 2126.503,
-      "name": "春见咲"
-    },
-    {
-      "rank": 255,
-      "rating": 2126.312,
-      "name": "校規處理"
-    },
-    {
-      "rank": 256,
-      "rating": 2126.212,
-      "name": "アレックス"
-    },
-    {
-      "rank": 257,
-      "rating": 2126.084,
-      "name": "Koen"
-    },
-    {
-      "rank": 258,
-      "rating": 2125.064,
-      "name": "Stephen"
-    },
-    {
-      "rank": 259,
-      "rating": 2125.005,
-      "name": "Osborn"
-    },
-    {
-      "rank": 260,
-      "rating": 2124.862,
-      "name": "Ella"
-    },
-    {
-      "rank": 261,
-      "rating": 2124.715,
-      "name": "Campo"
-    },
-    {
-      "rank": 262,
-      "rating": 2124.355,
-      "name": "ウィル"
-    },
-    {
-      "rank": 263,
-      "rating": 2123.709,
-      "name": "Jawnzu"
-    },
-    {
-      "rank": 264,
-      "rating": 2123.697,
-      "name": "阿炸"
-    },
-    {
       "rank": 265,
-      "rating": 2123.593,
+      "rating": 2137.055,
       "name": "rr12rr12"
     },
     {
       "rank": 266,
+      "rating": 2136.605,
+      "name": "HAMAAO"
+    },
+    {
+      "rank": 267,
+      "rating": 2136.575,
+      "name": "もじろう"
+    },
+    {
+      "rank": 268,
+      "rating": 2136.54,
+      "name": "Brian"
+    },
+    {
+      "rank": 269,
+      "rating": 2136,
+      "name": "Lunger"
+    },
+    {
+      "rank": 270,
+      "rating": 2135.907,
+      "name": "Pephan"
+    },
+    {
+      "rank": 271,
+      "rating": 2135.716,
+      "name": "アレックス"
+    },
+    {
+      "rank": 272,
+      "rating": 2135.352,
+      "name": "ともさま"
+    },
+    {
+      "rank": 273,
+      "rating": 2134.925,
+      "name": "Dunkelheit"
+    },
+    {
+      "rank": 274,
+      "rating": 2134.611,
+      "name": "Mattes"
+    },
+    {
+      "rank": 275,
+      "rating": 2134.138,
+      "name": "affince"
+    },
+    {
+      "rank": 276,
+      "rating": 2134.094,
+      "name": "JR"
+    },
+    {
+      "rank": 277,
+      "rating": 2133.928,
+      "name": "Kira"
+    },
+    {
+      "rank": 278,
+      "rating": 2133.906,
+      "name": "Freude"
+    },
+    {
+      "rank": 279,
+      "rating": 2133.806,
+      "name": "Diz"
+    },
+    {
+      "rank": 280,
+      "rating": 2133.658,
+      "name": "Hare"
+    },
+    {
+      "rank": 281,
+      "rating": 2133.587,
+      "name": "tomo"
+    },
+    {
+      "rank": 282,
+      "rating": 2133.439,
+      "name": "Rank_rana"
+    },
+    {
+      "rank": 283,
+      "rating": 2133.312,
+      "name": "Marco"
+    },
+    {
+      "rank": 284,
+      "rating": 2132.928,
+      "name": "rockflower"
+    },
+    {
+      "rank": 285,
+      "rating": 2132.364,
+      "name": "fsh"
+    },
+    {
+      "rank": 286,
+      "rating": 2131.923,
+      "name": "小魚麻麻"
+    },
+    {
+      "rank": 287,
+      "rating": 2131.896,
+      "name": "Shaikhvgc"
+    },
+    {
+      "rank": 288,
+      "rating": 2131.618,
+      "name": "TheyLuvJy"
+    },
+    {
+      "rank": 289,
+      "rating": 2131,
+      "name": "ぴろきち"
+    },
+    {
+      "rank": 290,
+      "rating": 2130.686,
+      "name": "Nahh I'd Win"
+    },
+    {
+      "rank": 291,
+      "rating": 2130.421,
+      "name": "黑澤ルビィ"
+    },
+    {
+      "rank": 292,
+      "rating": 2130.093,
+      "name": "j"
+    },
+    {
+      "rank": 293,
+      "rating": 2130.012,
+      "name": "CANAAN"
+    },
+    {
+      "rank": 294,
+      "rating": 2129.905,
+      "name": "LMagician"
+    },
+    {
+      "rank": 295,
+      "rating": 2129.332,
+      "name": "★りん"
+    },
+    {
+      "rank": 296,
+      "rating": 2129.208,
+      "name": "vickie"
+    },
+    {
+      "rank": 297,
+      "rating": 2129.047,
+      "name": "凝冰"
+    },
+    {
+      "rank": 298,
+      "rating": 2128.224,
+      "name": "你无水我啦"
+    },
+    {
+      "rank": 299,
+      "rating": 2128.105,
+      "name": "Starburstrr"
+    },
+    {
+      "rank": 300,
+      "rating": 2127.767,
+      "name": "Jαvι♡†"
+    },
+    {
+      "rank": 301,
+      "rating": 2127.673,
+      "name": "みずも"
+    },
+    {
+      "rank": 302,
+      "rating": 2126.716,
+      "name": "Yuyu"
+    },
+    {
+      "rank": 303,
+      "rating": 2126.397,
+      "name": "Vortx"
+    },
+    {
+      "rank": 304,
+      "rating": 2126.084,
+      "name": "Koen"
+    },
+    {
+      "rank": 305,
+      "rating": 2125.656,
+      "name": "AIアンセナ"
+    },
+    {
+      "rank": 306,
+      "rating": 2124.715,
+      "name": "Campo"
+    },
+    {
+      "rank": 307,
+      "rating": 2124.674,
+      "name": "Phthia04"
+    },
+    {
+      "rank": 308,
+      "rating": 2123.712,
+      "name": "NM"
+    },
+    {
+      "rank": 309,
+      "rating": 2123.697,
+      "name": "阿炸"
+    },
+    {
+      "rank": 310,
+      "rating": 2123.552,
+      "name": "Visas"
+    },
+    {
+      "rank": 311,
+      "rating": 2123.424,
+      "name": "Blazer"
+    },
+    {
+      "rank": 312,
       "rating": 2123.216,
       "name": "骨力TV"
     },
     {
-      "rank": 267,
-      "rating": 2122.68,
-      "name": "Ash"
+      "rank": 313,
+      "rating": 2122.981,
+      "name": "î◆Sona"
     },
     {
-      "rank": 268,
-      "rating": 2122.608,
-      "name": "qm"
+      "rank": 314,
+      "rating": 2122.591,
+      "name": "Sam"
     },
     {
-      "rank": 269,
-      "rating": 2122.558,
-      "name": "Cubo"
+      "rank": 315,
+      "rating": 2121.895,
+      "name": "Sam"
     },
     {
-      "rank": 270,
-      "rating": 2122.316,
-      "name": "SaltyMalty"
+      "rank": 316,
+      "rating": 2121.449,
+      "name": "BC"
     },
     {
-      "rank": 271,
-      "rating": 2122,
-      "name": "KYE"
-    },
-    {
-      "rank": 272,
-      "rating": 2121.99,
-      "name": "ゆみかたん"
-    },
-    {
-      "rank": 273,
-      "rating": 2121.978,
-      "name": "Kobra"
-    },
-    {
-      "rank": 274,
-      "rating": 2121.435,
-      "name": "Kira"
-    },
-    {
-      "rank": 275,
-      "rating": 2121.307,
-      "name": "Nerfcrits"
-    },
-    {
-      "rank": 276,
+      "rank": 317,
       "rating": 2121.246,
       "name": "Hikawari"
     },
     {
-      "rank": 277,
-      "rating": 2121.155,
-      "name": "Sergio"
+      "rank": 318,
+      "rating": 2120.356,
+      "name": "わたあめ"
     },
     {
-      "rank": 278,
-      "rating": 2120.285,
-      "name": "マッサル"
+      "rank": 319,
+      "rating": 2120.344,
+      "name": "DR_GON_TE"
     },
     {
-      "rank": 279,
-      "rating": 2120.149,
-      "name": "Fabi"
-    },
-    {
-      "rank": 280,
-      "rating": 2119.878,
-      "name": "VicL"
-    },
-    {
-      "rank": 281,
-      "rating": 2119.772,
-      "name": "ゆみな"
-    },
-    {
-      "rank": 282,
+      "rank": 320,
       "rating": 2119.753,
       "name": "ののの"
     },
     {
-      "rank": 283,
-      "rating": 2119.51,
-      "name": "Phthia04"
+      "rank": 321,
+      "rating": 2118.962,
+      "name": "メル"
     },
     {
-      "rank": 284,
-      "rating": 2119.192,
-      "name": "みらいよち"
-    },
-    {
-      "rank": 285,
-      "rating": 2119.145,
-      "name": "ルタお"
-    },
-    {
-      "rank": 286,
+      "rank": 322,
       "rating": 2118.937,
       "name": "4にたくない"
     },
     {
-      "rank": 287,
+      "rank": 323,
+      "rating": 2118.687,
+      "name": "あーにゃ"
+    },
+    {
+      "rank": 324,
       "rating": 2118.355,
       "name": "リョウ"
     },
     {
-      "rank": 288,
-      "rating": 2118.178,
-      "name": "fsh"
-    },
-    {
-      "rank": 289,
-      "rating": 2118.052,
-      "name": "y"
-    },
-    {
-      "rank": 290,
+      "rank": 325,
       "rating": 2117.931,
       "name": "ヴァリアント"
     },
     {
-      "rank": 291,
+      "rank": 326,
+      "rating": 2117.878,
+      "name": "チャンピオン"
+    },
+    {
+      "rank": 327,
       "rating": 2117.797,
       "name": "NJ"
     },
     {
-      "rank": 292,
-      "rating": 2117.66,
-      "name": "Marco"
+      "rank": 328,
+      "rating": 2117.669,
+      "name": "ゆい"
     },
     {
-      "rank": 293,
+      "rank": 329,
       "rating": 2117.49,
       "name": "ときのパズル"
     },
     {
-      "rank": 294,
+      "rank": 330,
       "rating": 2117.379,
       "name": "Panzer"
     },
     {
-      "rank": 295,
-      "rating": 2117.37,
-      "name": "Aapo"
+      "rank": 331,
+      "rating": 2117.265,
+      "name": "Fabi"
     },
     {
-      "rank": 296,
+      "rank": 332,
+      "rating": 2117.151,
+      "name": "ミツネ"
+    },
+    {
+      "rank": 333,
       "rating": 2117,
       "name": "エグチえぐち"
     },
     {
-      "rank": 297,
-      "rating": 2116.989,
-      "name": "トゥーモ"
-    },
-    {
-      "rank": 298,
+      "rank": 334,
       "rating": 2116.832,
       "name": "데세르"
     },
     {
-      "rank": 299,
-      "rating": 2116.515,
-      "name": "DMR"
+      "rank": 335,
+      "rating": 2116.527,
+      "name": "Wiji"
     },
     {
-      "rank": 300,
+      "rank": 336,
       "rating": 2116.336,
       "name": "マギカウラ"
     },
     {
-      "rank": 301,
+      "rank": 337,
       "rating": 2116.041,
       "name": "K"
     },
     {
-      "rank": 302,
-      "rating": 2116.026,
-      "name": "Toilailee"
-    },
-    {
-      "rank": 303,
+      "rank": 338,
       "rating": 2115.846,
       "name": "胖虎"
     },
     {
-      "rank": 304,
-      "rating": 2115.774,
-      "name": "ワタリ"
-    },
-    {
-      "rank": 305,
+      "rank": 339,
       "rating": 2115.665,
       "name": "IdkVice"
     },
     {
-      "rank": 306,
-      "rating": 2115.53,
-      "name": "こたつ"
-    },
-    {
-      "rank": 307,
-      "rating": 2115.415,
-      "name": "Cancer"
-    },
-    {
-      "rank": 308,
-      "rating": 2115.24,
-      "name": "俊城"
-    },
-    {
-      "rank": 309,
-      "rating": 2115.114,
-      "name": "しぶきらん♡"
-    },
-    {
-      "rank": 310,
-      "rating": 2115.099,
-      "name": "DrewXXL"
-    },
-    {
-      "rank": 311,
+      "rank": 340,
       "rating": 2115.061,
       "name": "S"
     },
     {
-      "rank": 312,
-      "rating": 2114.236,
-      "name": "Tian"
+      "rank": 341,
+      "rating": 2114.961,
+      "name": "YUU"
     },
     {
-      "rank": 313,
-      "rating": 2113.82,
-      "name": "シグ"
+      "rank": 342,
+      "rating": 2114.713,
+      "name": "まりこ"
     },
     {
-      "rank": 314,
-      "rating": 2113.612,
-      "name": "チャンピオン"
+      "rank": 343,
+      "rating": 2114.374,
+      "name": "Colba"
     },
     {
-      "rank": 315,
-      "rating": 2113.498,
-      "name": "Ame*"
+      "rank": 344,
+      "rating": 2113.836,
+      "name": "ゼナジード"
     },
     {
-      "rank": 316,
-      "rating": 2113.433,
-      "name": "Rank_rana"
+      "rank": 345,
+      "rating": 2113.036,
+      "name": "みらいよち"
     },
     {
-      "rank": 317,
-      "rating": 2113.201,
-      "name": "かみーゆ"
-    },
-    {
-      "rank": 318,
-      "rating": 2113.077,
-      "name": "Jαvι♡†"
-    },
-    {
-      "rank": 319,
+      "rank": 346,
       "rating": 2112.985,
       "name": "Flavio"
     },
     {
-      "rank": 320,
-      "rating": 2112.816,
-      "name": "せせせぶん"
-    },
-    {
-      "rank": 321,
+      "rank": 347,
       "rating": 2112.765,
       "name": "trinki"
     },
     {
-      "rank": 322,
-      "rating": 2112.591,
-      "name": "どやどや"
+      "rank": 348,
+      "rating": 2112.756,
+      "name": "キム"
     },
     {
-      "rank": 323,
-      "rating": 2112.099,
-      "name": "vickie"
+      "rank": 349,
+      "rating": 2111.889,
+      "name": "アネモネ"
     },
     {
-      "rank": 324,
-      "rating": 2111.766,
-      "name": "つぐなが"
-    },
-    {
-      "rank": 325,
+      "rank": 350,
       "rating": 2111.704,
       "name": "pdf"
     },
     {
-      "rank": 326,
-      "rating": 2110.499,
-      "name": "Hare"
+      "rank": 351,
+      "rating": 2111.442,
+      "name": "はなも"
     },
     {
-      "rank": 327,
-      "rating": 2110.386,
-      "name": "リータ"
+      "rank": 352,
+      "rating": 2111.265,
+      "name": "レイ"
     },
     {
-      "rank": 328,
-      "rating": 2109.514,
-      "name": "Mattes"
+      "rank": 353,
+      "rating": 2109.707,
+      "name": "DMR"
     },
     {
-      "rank": 329,
+      "rank": 354,
+      "rating": 2109.383,
+      "name": "ルタお"
+    },
+    {
+      "rank": 355,
       "rating": 2109.267,
       "name": "シンゴ"
     },
     {
-      "rank": 330,
+      "rank": 356,
       "rating": 2109.121,
       "name": "ぷろはり"
     },
     {
-      "rank": 331,
-      "rating": 2108.943,
-      "name": "Mello"
+      "rank": 357,
+      "rating": 2109.108,
+      "name": "KongorillaAI"
     },
     {
-      "rank": 332,
-      "rating": 2108.931,
-      "name": "すいか/S"
-    },
-    {
-      "rank": 333,
+      "rank": 358,
       "rating": 2108.882,
       "name": "G.END"
     },
     {
-      "rank": 334,
+      "rank": 359,
       "rating": 2108.787,
       "name": "かい♥りきこ"
     },
     {
-      "rank": 335,
+      "rank": 360,
       "rating": 2108.569,
       "name": "Boo"
     },
     {
-      "rank": 336,
-      "rating": 2108.507,
-      "name": "Lily"
+      "rank": 361,
+      "rating": 2108.563,
+      "name": "Stephen"
     },
     {
-      "rank": 337,
+      "rank": 362,
       "rating": 2108.275,
       "name": "おにどりる"
     },
     {
-      "rank": 338,
-      "rating": 2107.955,
-      "name": "HRK"
+      "rank": 363,
+      "rating": 2108.023,
+      "name": "Nerfcrits"
     },
     {
-      "rank": 339,
-      "rating": 2106.851,
-      "name": "とまと"
+      "rank": 364,
+      "rating": 2106.999,
+      "name": "ウィル"
     },
     {
-      "rank": 340,
-      "rating": 2106.812,
-      "name": "î◆Sona"
+      "rank": 365,
+      "rating": 2105.952,
+      "name": "Stormrage"
     },
     {
-      "rank": 341,
-      "rating": 2106.505,
-      "name": "RoyKeen"
+      "rank": 366,
+      "rating": 2105.933,
+      "name": "kensin(kaede"
     },
     {
-      "rank": 342,
-      "rating": 2106.491,
-      "name": "あでかん"
+      "rank": 367,
+      "rating": 2105.614,
+      "name": "AYUYUREADY"
     },
     {
-      "rank": 343,
-      "rating": 2106.172,
-      "name": "LycanduskVGC"
+      "rank": 368,
+      "rating": 2105.564,
+      "name": "アルター"
     },
     {
-      "rank": 344,
-      "rating": 2105.918,
-      "name": "凝冰"
-    },
-    {
-      "rank": 345,
-      "rating": 2105.316,
-      "name": "トレーナー"
-    },
-    {
-      "rank": 346,
+      "rank": 369,
       "rating": 2105.245,
       "name": "Mysticat"
     },
     {
-      "rank": 347,
-      "rating": 2104.168,
-      "name": "たいき"
+      "rank": 370,
+      "rating": 2105.034,
+      "name": "sc 30"
     },
     {
-      "rank": 348,
-      "rating": 2103.401,
-      "name": "TAMU"
+      "rank": 371,
+      "rating": 2104.805,
+      "name": "リンディス"
     },
     {
-      "rank": 349,
-      "rating": 2103.211,
-      "name": "Nilky"
+      "rank": 372,
+      "rating": 2104.736,
+      "name": "Silver"
     },
     {
-      "rank": 350,
-      "rating": 2103.2,
-      "name": "もじろう"
+      "rank": 373,
+      "rating": 2104.337,
+      "name": "VicL"
     },
     {
-      "rank": 351,
-      "rating": 2103.01,
-      "name": "coな"
+      "rank": 374,
+      "rating": 2104.145,
+      "name": "Giel"
     },
     {
-      "rank": 352,
-      "rating": 2102.977,
-      "name": "かいと"
+      "rank": 375,
+      "rating": 2104.057,
+      "name": "ZigiStardust"
     },
     {
-      "rank": 353,
+      "rank": 376,
+      "rating": 2103.088,
+      "name": "Chellenator"
+    },
+    {
+      "rank": 377,
       "rating": 2102.69,
       "name": "JL"
     },
     {
-      "rank": 354,
-      "rating": 2102.165,
-      "name": "豆豆"
-    },
-    {
-      "rank": 355,
+      "rank": 378,
       "rating": 2101.91,
       "name": "Serena"
     },
     {
-      "rank": 356,
-      "rating": 2101.862,
-      "name": "ともさま"
+      "rank": 379,
+      "rating": 2101.868,
+      "name": "ワタリ"
     },
     {
-      "rank": 357,
-      "rating": 2101.388,
-      "name": "Handy"
+      "rank": 380,
+      "rating": 2101.335,
+      "name": "アカペン"
     },
     {
-      "rank": 358,
-      "rating": 2101.274,
-      "name": "Lyon"
+      "rank": 381,
+      "rating": 2100.808,
+      "name": "David"
     },
     {
-      "rank": 359,
-      "rating": 2100.884,
-      "name": "PineVGC"
-    },
-    {
-      "rank": 360,
+      "rank": 382,
       "rating": 2100.734,
       "name": "pokepanic"
     },
     {
-      "rank": 361,
-      "rating": 2100.695,
-      "name": "Leo"
-    },
-    {
-      "rank": 362,
+      "rank": 383,
       "rating": 2100.483,
       "name": "レイン"
     },
     {
-      "rank": 363,
+      "rank": 384,
+      "rating": 2100.436,
+      "name": "Aapo"
+    },
+    {
+      "rank": 385,
+      "rating": 2100.402,
+      "name": "CNたそがれ"
+    },
+    {
+      "rank": 386,
+      "rating": 2100.367,
+      "name": "Fuqii"
+    },
+    {
+      "rank": 387,
       "rating": 2100.212,
       "name": "トッポギ"
     },
     {
-      "rank": 364,
-      "rating": 2099.806,
-      "name": "GenOne"
+      "rank": 388,
+      "rating": 2099.844,
+      "name": "Leo"
     },
     {
-      "rank": 365,
+      "rank": 389,
       "rating": 2099.007,
       "name": "Lileep"
     },
     {
-      "rank": 366,
-      "rating": 2098.973,
-      "name": "j"
+      "rank": 390,
+      "rating": 2098.525,
+      "name": "あんこ"
     },
     {
-      "rank": 367,
+      "rank": 391,
+      "rating": 2098.355,
+      "name": "魂淡球"
+    },
+    {
+      "rank": 392,
+      "rating": 2098.009,
+      "name": "ネオさくれ"
+    },
+    {
+      "rank": 393,
+      "rating": 2097.959,
+      "name": "Lou"
+    },
+    {
+      "rank": 394,
       "rating": 2097.515,
       "name": "AZ"
     },
     {
-      "rank": 368,
+      "rank": 395,
       "rating": 2097.38,
       "name": "ASH !"
     },
     {
-      "rank": 369,
+      "rank": 396,
       "rating": 2097.041,
       "name": "凌霜羽翼"
     },
     {
-      "rank": 370,
-      "rating": 2096.742,
-      "name": "ZigiStardust"
+      "rank": 397,
+      "rating": 2096.838,
+      "name": "ゆみな"
     },
     {
-      "rank": 371,
-      "rating": 2095.943,
-      "name": "Unai"
+      "rank": 398,
+      "rating": 2095.507,
+      "name": "IB Woomy"
     },
     {
-      "rank": 372,
-      "rating": 2095.44,
-      "name": "さとちん"
+      "rank": 399,
+      "rating": 2095.159,
+      "name": "Chow Gum"
     },
     {
-      "rank": 373,
+      "rank": 400,
       "rating": 2095.112,
       "name": "凌霜羽翼"
     },
     {
-      "rank": 374,
-      "rating": 2094.871,
-      "name": "シャングリラ"
+      "rank": 401,
+      "rating": 2095.085,
+      "name": "DrewXXL"
     },
     {
-      "rank": 375,
-      "rating": 2094.829,
-      "name": "テラやま"
+      "rank": 402,
+      "rating": 2094.782,
+      "name": "セバスチャン"
     },
     {
-      "rank": 376,
-      "rating": 2094.065,
-      "name": "キム"
+      "rank": 403,
+      "rating": 2094.523,
+      "name": "ちゅうそん"
     },
     {
-      "rank": 377,
+      "rank": 404,
+      "rating": 2094.353,
+      "name": "ゆみかたん"
+    },
+    {
+      "rank": 405,
+      "rating": 2093.818,
+      "name": "120"
+    },
+    {
+      "rank": 406,
+      "rating": 2093.551,
+      "name": "Mini"
+    },
+    {
+      "rank": 407,
       "rating": 2093.443,
       "name": "빵실"
     },
     {
-      "rank": 378,
-      "rating": 2092.839,
-      "name": "ミズキ"
+      "rank": 408,
+      "rating": 2092.81,
+      "name": "ネルケ"
     },
     {
-      "rank": 379,
+      "rank": 409,
+      "rating": 2092.458,
+      "name": "RoyKeen"
+    },
+    {
+      "rank": 410,
+      "rating": 2092.304,
+      "name": "あきひ"
+    },
+    {
+      "rank": 411,
       "rating": 2091.88,
       "name": "Carlos Edu"
     },
     {
-      "rank": 380,
+      "rank": 412,
+      "rating": 2091.667,
+      "name": "Senzumi"
+    },
+    {
+      "rank": 413,
       "rating": 2091.639,
       "name": "John"
     },
     {
-      "rank": 381,
-      "rating": 2091.619,
-      "name": "レイ"
+      "rank": 414,
+      "rating": 2091.589,
+      "name": "Nontaro"
     },
     {
-      "rank": 382,
-      "rating": 2091.416,
-      "name": "ネオさくれ"
-    },
-    {
-      "rank": 383,
-      "rating": 2091.231,
-      "name": "エル"
-    },
-    {
-      "rank": 384,
+      "rank": 415,
       "rating": 2090.204,
       "name": "^.^"
     },
     {
-      "rank": 385,
-      "rating": 2089.6,
-      "name": "豆粉与土方车"
+      "rank": 416,
+      "rating": 2088.886,
+      "name": "xXDuelerXx"
     },
     {
-      "rank": 386,
-      "rating": 2088.763,
-      "name": "PasDer"
+      "rank": 417,
+      "rating": 2088.027,
+      "name": "ゆい"
     },
     {
-      "rank": 387,
-      "rating": 2087.995,
-      "name": "Lunger"
+      "rank": 418,
+      "rating": 2087.286,
+      "name": "filston"
     },
     {
-      "rank": 388,
-      "rating": 2087.67,
-      "name": "やましょー"
+      "rank": 419,
+      "rating": 2087.143,
+      "name": "coな"
     },
     {
-      "rank": 389,
-      "rating": 2086.635,
-      "name": "Guillem"
+      "rank": 420,
+      "rating": 2086.774,
+      "name": "蓝宝石"
     },
     {
-      "rank": 390,
-      "rating": 2086.174,
-      "name": "ゆう"
+      "rank": 421,
+      "rating": 2086.514,
+      "name": "テッター"
     },
     {
-      "rank": 391,
-      "rating": 2085.783,
-      "name": "KJ"
+      "rank": 422,
+      "rating": 2086.513,
+      "name": "RefAmici94"
     },
     {
-      "rank": 392,
-      "rating": 2085.715,
-      "name": "Livio"
+      "rank": 423,
+      "rating": 2086.1,
+      "name": "Lyon"
     },
     {
-      "rank": 393,
+      "rank": 424,
+      "rating": 2085.731,
+      "name": "くれあ"
+    },
+    {
+      "rank": 425,
       "rating": 2085.645,
       "name": "ケイト"
     },
     {
-      "rank": 394,
-      "rating": 2085.411,
-      "name": "ゆい"
+      "rank": 426,
+      "rating": 2085.268,
+      "name": "しぶきらん♡"
     },
     {
-      "rank": 395,
-      "rating": 2084.752,
-      "name": "いるかにゃん"
+      "rank": 427,
+      "rating": 2085.155,
+      "name": "はせ"
     },
     {
-      "rank": 396,
-      "rating": 2084.467,
-      "name": "Blazer"
-    },
-    {
-      "rank": 397,
-      "rating": 2084.341,
-      "name": "婤甜依"
-    },
-    {
-      "rank": 398,
+      "rank": 428,
       "rating": 2084.21,
       "name": "ゆうだい"
     },
     {
-      "rank": 399,
-      "rating": 2083.286,
-      "name": "zorori"
+      "rank": 429,
+      "rating": 2083.748,
+      "name": "ジャオウガ"
     },
     {
-      "rank": 400,
+      "rank": 430,
+      "rating": 2083.4,
+      "name": "ピーナツくん"
+    },
+    {
+      "rank": 431,
+      "rating": 2082.429,
+      "name": "yume"
+    },
+    {
+      "rank": 432,
       "rating": 2081.931,
       "name": "Riopaser"
     },
     {
-      "rank": 401,
-      "rating": 2081.8,
-      "name": "Niraidon"
+      "rank": 433,
+      "rating": 2081.692,
+      "name": "なこ"
     },
     {
-      "rank": 402,
-      "rating": 2081.426,
-      "name": "恩师SG"
+      "rank": 434,
+      "rating": 2081.346,
+      "name": "qstnmark"
     },
     {
-      "rank": 403,
-      "rating": 2081.19,
-      "name": "結詠冰曦"
+      "rank": 435,
+      "rating": 2081.268,
+      "name": "SaltyMalty"
     },
     {
-      "rank": 404,
-      "rating": 2081.172,
-      "name": "わたあめ"
+      "rank": 436,
+      "rating": 2081.155,
+      "name": "かに"
     },
     {
-      "rank": 405,
-      "rating": 2080.811,
-      "name": "とんかち"
+      "rank": 437,
+      "rating": 2080.871,
+      "name": "ClaarVGC"
     },
     {
-      "rank": 406,
-      "rating": 2080.338,
-      "name": "天泽一夏"
+      "rank": 438,
+      "rating": 2080.728,
+      "name": "V"
     },
     {
-      "rank": 407,
-      "rating": 2080.297,
-      "name": "ヒロム"
+      "rank": 439,
+      "rating": 2080.701,
+      "name": "ふれいむ"
     },
     {
-      "rank": 408,
+      "rank": 440,
       "rating": 2079.78,
       "name": "R"
     },
     {
-      "rank": 409,
+      "rank": 441,
+      "rating": 2079.464,
+      "name": "Protagonist"
+    },
+    {
+      "rank": 442,
       "rating": 2079.449,
       "name": "MIOU"
     },
     {
-      "rank": 410,
-      "rating": 2078.851,
-      "name": "くろもけけ"
+      "rank": 443,
+      "rating": 2079.252,
+      "name": "Naibot"
     },
     {
-      "rank": 411,
-      "rating": 2078.664,
-      "name": "あんこ"
+      "rank": 444,
+      "rating": 2078.955,
+      "name": "KJ"
     },
     {
-      "rank": 412,
-      "rating": 2078.614,
-      "name": "あーにゃ"
+      "rank": 445,
+      "rating": 2078.811,
+      "name": "さつまいも"
     },
     {
-      "rank": 413,
+      "rank": 446,
+      "rating": 2078.661,
+      "name": "InfinityGdon"
+    },
+    {
+      "rank": 447,
+      "rating": 2078.389,
+      "name": "ギュンビ"
+    },
+    {
+      "rank": 448,
       "rating": 2078.242,
       "name": "F"
     },
     {
-      "rank": 414,
+      "rank": 449,
       "rating": 2078.129,
       "name": "Pontus"
     },
     {
-      "rank": 415,
+      "rank": 450,
+      "rating": 2078.076,
+      "name": "eto:re"
+    },
+    {
+      "rank": 451,
       "rating": 2077.967,
       "name": "こいと ゆう"
     },
     {
-      "rank": 416,
+      "rank": 452,
       "rating": 2077.918,
       "name": "KC"
     },
     {
-      "rank": 417,
+      "rank": 453,
       "rating": 2077.768,
       "name": "Rennen"
     },
     {
-      "rank": 418,
+      "rank": 454,
+      "rating": 2077.422,
+      "name": "Aminko"
+    },
+    {
+      "rank": 455,
       "rating": 2077.407,
       "name": "EddieLR24"
     },
     {
-      "rank": 419,
-      "rating": 2077.226,
-      "name": "YUU"
+      "rank": 456,
+      "rating": 2077.038,
+      "name": "Flipsicle"
     },
     {
-      "rank": 420,
+      "rank": 457,
+      "rating": 2076.681,
+      "name": "True"
+    },
+    {
+      "rank": 458,
+      "rating": 2076.596,
+      "name": "Trevino"
+    },
+    {
+      "rank": 459,
+      "rating": 2076.476,
+      "name": "Winnie"
+    },
+    {
+      "rank": 460,
       "rating": 2076.376,
       "name": "L"
     },
     {
-      "rank": 421,
-      "rating": 2076.292,
-      "name": "アネモネ"
+      "rank": 461,
+      "rating": 2075.103,
+      "name": "シャチホコ"
     },
     {
-      "rank": 422,
-      "rating": 2076.132,
-      "name": "ミツネ"
+      "rank": 462,
+      "rating": 2074.762,
+      "name": "eric"
     },
     {
-      "rank": 423,
-      "rating": 2076.127,
-      "name": "Viyella"
-    },
-    {
-      "rank": 424,
-      "rating": 2075.577,
-      "name": "affince"
-    },
-    {
-      "rank": 425,
-      "rating": 2075.565,
-      "name": "H"
-    },
-    {
-      "rank": 426,
+      "rank": 463,
       "rating": 2074.451,
       "name": "俊城"
     },
     {
-      "rank": 427,
-      "rating": 2074.164,
+      "rank": 464,
+      "rating": 2074.143,
+      "name": "Tony"
+    },
+    {
+      "rank": 465,
+      "rating": 2074.103,
       "name": "DimkaKoren"
     },
     {
-      "rank": 428,
+      "rank": 466,
       "rating": 2073.737,
       "name": "Delphicc"
     },
     {
-      "rank": 429,
+      "rank": 467,
       "rating": 2073.681,
       "name": "Eyldeynn"
     },
     {
-      "rank": 430,
+      "rank": 468,
       "rating": 2073.619,
       "name": "Wijuci"
     },
     {
-      "rank": 431,
-      "rating": 2073.574,
-      "name": "ネルケ"
+      "rank": 469,
+      "rating": 2073.533,
+      "name": "ブレス"
     },
     {
-      "rank": 432,
-      "rating": 2073.344,
-      "name": "Tony"
+      "rank": 470,
+      "rating": 2073.313,
+      "name": "JoMcCloud"
     },
     {
-      "rank": 433,
-      "rating": 2073.219,
-      "name": "NM"
-    },
-    {
-      "rank": 434,
+      "rank": 471,
       "rating": 2072.839,
       "name": "Swaroop"
     },
     {
-      "rank": 435,
-      "rating": 2072.784,
-      "name": "オアシス"
-    },
-    {
-      "rank": 436,
-      "rating": 2072.346,
-      "name": "トレーナー"
-    },
-    {
-      "rank": 437,
-      "rating": 2072.252,
-      "name": "ブレス"
-    },
-    {
-      "rank": 438,
-      "rating": 2072.228,
-      "name": "nt"
-    },
-    {
-      "rank": 439,
+      "rank": 472,
       "rating": 2072.089,
       "name": "しろくま"
     },
     {
-      "rank": 440,
-      "rating": 2071.896,
-      "name": "AleDalfons"
+      "rank": 473,
+      "rating": 2072.049,
+      "name": "Phil"
     },
     {
-      "rank": 441,
-      "rating": 2071.641,
-      "name": "Fuqii"
+      "rank": 474,
+      "rating": 2071.76,
+      "name": "くらげ"
     },
     {
-      "rank": 442,
-      "rating": 2071.333,
-      "name": "AYUYUREADY"
+      "rank": 475,
+      "rating": 2071.42,
+      "name": "こたつ"
     },
     {
-      "rank": 443,
-      "rating": 2071.318,
-      "name": "Niko"
+      "rank": 476,
+      "rating": 2071.388,
+      "name": "nt"
     },
     {
-      "rank": 444,
+      "rank": 477,
+      "rating": 2071.288,
+      "name": "ヒ"
+    },
+    {
+      "rank": 478,
       "rating": 2071.261,
       "name": "Warsh"
     },
     {
-      "rank": 445,
-      "rating": 2070.382,
-      "name": "テッター"
+      "rank": 479,
+      "rating": 2070.232,
+      "name": "たいき"
     },
     {
-      "rank": 446,
-      "rating": 2069.915,
-      "name": "ちゅうそん"
+      "rank": 480,
+      "rating": 2070.076,
+      "name": "なつ"
     },
     {
-      "rank": 447,
-      "rating": 2069.831,
-      "name": "YuWei"
+      "rank": 481,
+      "rating": 2069.963,
+      "name": "James"
     },
     {
-      "rank": 448,
-      "rating": 2069.688,
-      "name": "Judge"
+      "rank": 482,
+      "rating": 2069.945,
+      "name": "Zenith"
     },
     {
-      "rank": 449,
+      "rank": 483,
+      "rating": 2069.876,
+      "name": "BLKO"
+    },
+    {
+      "rank": 484,
+      "rating": 2069.835,
+      "name": "まほろば"
+    },
+    {
+      "rank": 485,
       "rating": 2069.135,
       "name": "ノ"
     },
     {
-      "rank": 450,
-      "rating": 2069.061,
-      "name": "Giel"
+      "rank": 486,
+      "rating": 2069.069,
+      "name": "TheXich"
     },
     {
-      "rank": 451,
-      "rating": 2068.588,
-      "name": "BassoTara"
+      "rank": 487,
+      "rating": 2068.764,
+      "name": "Mr.せんり"
     },
     {
-      "rank": 452,
-      "rating": 2067.568,
-      "name": "ミツルギ"
+      "rank": 488,
+      "rating": 2068.714,
+      "name": "かめっと♪"
     },
     {
-      "rank": 453,
-      "rating": 2066.56,
-      "name": "Naibot"
+      "rank": 489,
+      "rating": 2068.118,
+      "name": "Conkledonk"
     },
     {
-      "rank": 454,
+      "rank": 490,
+      "rating": 2068.038,
+      "name": "ルンテット"
+    },
+    {
+      "rank": 491,
+      "rating": 2067.498,
+      "name": "リーフ"
+    },
+    {
+      "rank": 492,
+      "rating": 2067.219,
+      "name": "nick"
+    },
+    {
+      "rank": 493,
+      "rating": 2066.936,
+      "name": "Livio"
+    },
+    {
+      "rank": 494,
+      "rating": 2066.914,
+      "name": "飛衛"
+    },
+    {
+      "rank": 495,
+      "rating": 2066.753,
+      "name": "Jack"
+    },
+    {
+      "rank": 496,
+      "rating": 2066.649,
+      "name": "Ooca"
+    },
+    {
+      "rank": 497,
       "rating": 2066.46,
       "name": "pat_con5"
     },
     {
-      "rank": 455,
-      "rating": 2066.041,
-      "name": "マツヤン"
+      "rank": 498,
+      "rating": 2065.993,
+      "name": "Zeph"
     },
     {
-      "rank": 456,
+      "rank": 499,
       "rating": 2065.878,
       "name": "Agender"
     },
     {
-      "rank": 457,
+      "rank": 500,
       "rating": 2065.783,
       "name": "バイオレット"
     },
     {
-      "rank": 458,
-      "rating": 2065.759,
-      "name": "にいと"
+      "rank": 501,
+      "rating": 2065.505,
+      "name": "finn"
     },
     {
-      "rank": 459,
-      "rating": 2065.606,
-      "name": "Ooca"
-    },
-    {
-      "rank": 460,
-      "rating": 2065.485,
-      "name": "しらたま"
-    },
-    {
-      "rank": 461,
+      "rank": 502,
       "rating": 2065.4,
       "name": "やまがみ"
     },
     {
-      "rank": 462,
+      "rank": 503,
+      "rating": 2065.312,
+      "name": "Ren"
+    },
+    {
+      "rank": 504,
+      "rating": 2065.3,
+      "name": "露娜比亚"
+    },
+    {
+      "rank": 505,
       "rating": 2065.172,
       "name": "CybertronVGC"
     },
     {
-      "rank": 463,
-      "rating": 2064.982,
-      "name": "gioppy"
+      "rank": 506,
+      "rating": 2063.813,
+      "name": "John Pork"
     },
     {
-      "rank": 464,
-      "rating": 2064.938,
-      "name": "はせ"
+      "rank": 507,
+      "rating": 2063.771,
+      "name": "Mora"
     },
     {
-      "rank": 465,
-      "rating": 2064.842,
-      "name": "Devil Patchy"
+      "rank": 508,
+      "rating": 2063.309,
+      "name": "Natsume"
     },
     {
-      "rank": 466,
-      "rating": 2064.804,
-      "name": "nick"
+      "rank": 509,
+      "rating": 2063.299,
+      "name": "ミズキ"
     },
     {
-      "rank": 467,
-      "rating": 2064.286,
-      "name": "翊策"
-    },
-    {
-      "rank": 468,
-      "rating": 2064.138,
-      "name": "5040"
-    },
-    {
-      "rank": 469,
-      "rating": 2064.121,
-      "name": "はまなみ"
-    },
-    {
-      "rank": 470,
-      "rating": 2064.016,
-      "name": "True"
-    },
-    {
-      "rank": 471,
-      "rating": 2063.916,
-      "name": "James"
-    },
-    {
-      "rank": 472,
-      "rating": 2063.896,
-      "name": "Shub"
-    },
-    {
-      "rank": 473,
-      "rating": 2063.869,
-      "name": "Snowball"
-    },
-    {
-      "rank": 474,
-      "rating": 2063.331,
-      "name": "シャチホコ"
-    },
-    {
-      "rank": 475,
-      "rating": 2063.293,
-      "name": "Flipsicle"
-    },
-    {
-      "rank": 476,
+      "rank": 510,
       "rating": 2063.219,
       "name": "とんとん"
     },
     {
-      "rank": 477,
-      "rating": 2063.172,
-      "name": "MaikVGC"
+      "rank": 511,
+      "rating": 2063.161,
+      "name": "にげみず"
     },
     {
-      "rank": 478,
-      "rating": 2063.098,
-      "name": "なこ"
-    },
-    {
-      "rank": 479,
+      "rank": 512,
       "rating": 2062.947,
       "name": "Shinka"
     },
     {
-      "rank": 480,
-      "rating": 2062.686,
-      "name": "Cold"
+      "rank": 513,
+      "rating": 2062.674,
+      "name": "ひろま"
     },
     {
-      "rank": 481,
-      "rating": 2062.67,
-      "name": "Chow Gum"
+      "rank": 514,
+      "rating": 2061.855,
+      "name": "5040"
     },
     {
-      "rank": 482,
-      "rating": 2062.327,
-      "name": "120"
+      "rank": 515,
+      "rating": 2061.621,
+      "name": "マモル"
     },
     {
-      "rank": 483,
-      "rating": 2062.201,
-      "name": "まりるり"
-    },
-    {
-      "rank": 484,
-      "rating": 2062.051,
-      "name": "Aetherias"
-    },
-    {
-      "rank": 485,
-      "rating": 2062.007,
-      "name": "Averianna"
-    },
-    {
-      "rank": 486,
-      "rating": 2061.906,
-      "name": "Elson"
-    },
-    {
-      "rank": 487,
-      "rating": 2061.862,
-      "name": "Gusgusgusgus"
-    },
-    {
-      "rank": 488,
+      "rank": 516,
       "rating": 2061.351,
       "name": "OSR"
     },
     {
-      "rank": 489,
-      "rating": 2061.134,
-      "name": "アカペン"
+      "rank": 517,
+      "rating": 2060.871,
+      "name": "Uch"
     },
     {
-      "rank": 490,
+      "rank": 518,
       "rating": 2060.623,
       "name": "筱"
     },
     {
-      "rank": 491,
-      "rating": 2060.474,
-      "name": "Pephan"
+      "rank": 519,
+      "rating": 2060.521,
+      "name": "Vibe"
     },
     {
-      "rank": 492,
-      "rating": 2060.322,
-      "name": "kensin(kaede"
+      "rank": 520,
+      "rating": 2060.357,
+      "name": "せせせぶん"
     },
     {
-      "rank": 493,
-      "rating": 2060.045,
-      "name": "Jocario"
+      "rank": 521,
+      "rating": 2060.068,
+      "name": "えんま86"
     },
     {
-      "rank": 494,
-      "rating": 2059.77,
+      "rank": 522,
+      "rating": 2059.929,
+      "name": "ユウイチ"
+    },
+    {
+      "rank": 523,
+      "rating": 2059.726,
       "name": "ねこぺん"
     },
     {
-      "rank": 495,
-      "rating": 2059.581,
-      "name": "ぶんば"
+      "rank": 524,
+      "rating": 2059.478,
+      "name": "Dadoago"
     },
     {
-      "rank": 496,
-      "rating": 2059.224,
-      "name": "Diz"
+      "rank": 525,
+      "rating": 2059.327,
+      "name": "エルエルフ"
     },
     {
-      "rank": 497,
-      "rating": 2059.181,
-      "name": "Jayhonas"
+      "rank": 526,
+      "rating": 2059.155,
+      "name": "昭洁映月瑶♪"
     },
     {
-      "rank": 498,
-      "rating": 2059.085,
-      "name": "ひろま"
+      "rank": 527,
+      "rating": 2059.033,
+      "name": "Mark"
     },
     {
-      "rank": 499,
-      "rating": 2058.813,
-      "name": "luisin"
+      "rank": 528,
+      "rating": 2058.989,
+      "name": "Shub"
     },
     {
-      "rank": 500,
+      "rank": 529,
+      "rating": 2058.976,
+      "name": "BassoTara"
+    },
+    {
+      "rank": 530,
       "rating": 2058.75,
       "name": "Jussito"
     },
     {
-      "rank": 501,
-      "rating": 2058.386,
-      "name": "鼠鼠"
+      "rank": 531,
+      "rating": 2058.734,
+      "name": "マッサル"
     },
     {
-      "rank": 502,
+      "rank": 532,
+      "rating": 2058.65,
+      "name": "Brad"
+    },
+    {
+      "rank": 533,
+      "rating": 2058.603,
+      "name": "シャンディ"
+    },
+    {
+      "rank": 534,
+      "rating": 2058.393,
+      "name": "Lucas"
+    },
+    {
+      "rank": 535,
       "rating": 2058.101,
       "name": "AidanZ"
     },
     {
-      "rank": 503,
-      "rating": 2057.984,
-      "name": "ココ"
-    },
-    {
-      "rank": 504,
+      "rank": 536,
       "rating": 2057.714,
       "name": "Caru"
     },
     {
-      "rank": 505,
+      "rank": 537,
+      "rating": 2057.456,
+      "name": "Fourth Raven"
+    },
+    {
+      "rank": 538,
+      "rating": 2057.395,
+      "name": "Di"
+    },
+    {
+      "rank": 539,
+      "rating": 2057.33,
+      "name": "YuWei"
+    },
+    {
+      "rank": 540,
+      "rating": 2057.284,
+      "name": "Renn"
+    },
+    {
+      "rank": 541,
+      "rating": 2056.965,
+      "name": "ナツ"
+    },
+    {
+      "rank": 542,
       "rating": 2056.929,
       "name": "Farigiboy"
     },
     {
-      "rank": 506,
-      "rating": 2056.485,
-      "name": "もっち～"
+      "rank": 543,
+      "rating": 2056.476,
+      "name": "Il Mule"
     },
     {
-      "rank": 507,
-      "rating": 2056.433,
-      "name": "なつ"
+      "rank": 544,
+      "rating": 2056.463,
+      "name": "ジュン"
     },
     {
-      "rank": 508,
-      "rating": 2055.853,
-      "name": "リンディス"
+      "rank": 545,
+      "rating": 2056.039,
+      "name": "LJDarkrai"
     },
     {
-      "rank": 509,
+      "rank": 546,
+      "rating": 2055.978,
+      "name": "hune"
+    },
+    {
+      "rank": 547,
       "rating": 2055.262,
       "name": "ルタこ"
     },
     {
-      "rank": 510,
-      "rating": 2055.196,
-      "name": "Mallo"
+      "rank": 548,
+      "rating": 2054.96,
+      "name": "パジャマ"
     },
     {
-      "rank": 511,
-      "rating": 2054.786,
-      "name": "Trevino"
+      "rank": 549,
+      "rating": 2054.954,
+      "name": "Gusgusgusgus"
     },
     {
-      "rank": 512,
-      "rating": 2054.643,
-      "name": "ゼナジード"
+      "rank": 550,
+      "rating": 2054.835,
+      "name": "セピア"
     },
     {
-      "rank": 513,
+      "rank": 551,
+      "rating": 2054.775,
+      "name": "Matt"
+    },
+    {
+      "rank": 552,
+      "rating": 2054.65,
+      "name": "〆_saba"
+    },
+    {
+      "rank": 553,
+      "rating": 2054.621,
+      "name": "cents"
+    },
+    {
+      "rank": 554,
       "rating": 2054.524,
       "name": "다꼬리꼬리"
     },
     {
-      "rank": 514,
-      "rating": 2054.433,
-      "name": "ゆい"
+      "rank": 555,
+      "rating": 2054.42,
+      "name": "翊策"
     },
     {
-      "rank": 515,
-      "rating": 2054.282,
-      "name": "セバスチャン"
+      "rank": 556,
+      "rating": 2054.295,
+      "name": "CainCo"
     },
     {
-      "rank": 516,
-      "rating": 2053.976,
+      "rank": 557,
+      "rating": 2053.829,
+      "name": "Gatrra"
+    },
+    {
+      "rank": 558,
+      "rating": 2053.391,
+      "name": "くもんゆ"
+    },
+    {
+      "rank": 559,
+      "rating": 2053.186,
       "name": "Kareem"
     },
     {
-      "rank": 517,
-      "rating": 2053.951,
-      "name": "ヒ"
+      "rank": 560,
+      "rating": 2053.177,
+      "name": "くらげ"
     },
     {
-      "rank": 518,
-      "rating": 2053.949,
-      "name": "Furkan58y"
+      "rank": 561,
+      "rating": 2052.753,
+      "name": "ナンガイ"
     },
     {
-      "rank": 519,
-      "rating": 2053.539,
-      "name": "も"
+      "rank": 562,
+      "rating": 2052.719,
+      "name": "シャングリラ"
     },
     {
-      "rank": 520,
-      "rating": 2053.213,
-      "name": "Solid Calf"
+      "rank": 563,
+      "rating": 2052.67,
+      "name": "Porengan"
     },
     {
-      "rank": 521,
-      "rating": 2053.069,
-      "name": "Uch"
+      "rank": 564,
+      "rating": 2052.063,
+      "name": "どやどや"
     },
     {
-      "rank": 522,
-      "rating": 2052.684,
-      "name": "JoMcCloud"
+      "rank": 565,
+      "rating": 2052.024,
+      "name": "BOCAJ"
     },
     {
-      "rank": 523,
-      "rating": 2052.482,
-      "name": "Aemeth"
-    },
-    {
-      "rank": 524,
-      "rating": 2052.15,
-      "name": "レオナ"
-    },
-    {
-      "rank": 525,
-      "rating": 2051.996,
-      "name": "Freude"
-    },
-    {
-      "rank": 526,
-      "rating": 2051.936,
-      "name": "おじや"
-    },
-    {
-      "rank": 527,
-      "rating": 2051.801,
-      "name": "Vibe"
-    },
-    {
-      "rank": 528,
-      "rating": 2051.625,
-      "name": "Matt"
-    },
-    {
-      "rank": 529,
+      "rank": 566,
       "rating": 2051.453,
       "name": "くろず"
     },
     {
-      "rank": 530,
-      "rating": 2051.062,
-      "name": "ピーナツくん"
+      "rank": 567,
+      "rating": 2051.168,
+      "name": "James"
     },
     {
-      "rank": 531,
+      "rank": 568,
       "rating": 2051.027,
       "name": "LeafStorm"
     },
     {
-      "rank": 532,
+      "rank": 569,
       "rating": 2051.018,
       "name": "霏霏"
     },
     {
-      "rank": 533,
-      "rating": 2051.014,
-      "name": "Sam"
-    },
-    {
-      "rank": 534,
-      "rating": 2050.953,
-      "name": "sc 30"
-    },
-    {
-      "rank": 535,
-      "rating": 2050.382,
-      "name": "フィル"
-    },
-    {
-      "rank": 536,
+      "rank": 570,
       "rating": 2050.226,
       "name": "みみげん"
     },
     {
-      "rank": 537,
-      "rating": 2050.205,
-      "name": "ぶっちょ"
+      "rank": 571,
+      "rating": 2049.911,
+      "name": "Pennon"
     },
     {
-      "rank": 538,
+      "rank": 572,
       "rating": 2049.76,
       "name": "もりお"
     },
     {
-      "rank": 539,
-      "rating": 2049.525,
-      "name": "Protagonist"
-    },
-    {
-      "rank": 540,
+      "rank": 573,
       "rating": 2049.378,
       "name": "Argent"
     },
     {
-      "rank": 541,
-      "rating": 2049.216,
-      "name": "Jack"
+      "rank": 574,
+      "rating": 2049.341,
+      "name": "Giandam"
     },
     {
-      "rank": 542,
+      "rank": 575,
       "rating": 2049.114,
       "name": "Seer"
     },
     {
-      "rank": 543,
-      "rating": 2049.074,
-      "name": "盖欧卡侠"
-    },
-    {
-      "rank": 544,
-      "rating": 2049.001,
-      "name": "Ren"
-    },
-    {
-      "rank": 545,
+      "rank": 576,
       "rating": 2048.904,
       "name": "きよまろ"
     },
     {
-      "rank": 546,
+      "rank": 577,
       "rating": 2048.835,
       "name": "すくりぶる"
     },
     {
-      "rank": 547,
-      "rating": 2048.795,
-      "name": "Brad"
+      "rank": 578,
+      "rating": 2048.774,
+      "name": "HipのU!"
     },
     {
-      "rank": 548,
-      "rating": 2048.779,
-      "name": "Natsume"
+      "rank": 579,
+      "rating": 2048.768,
+      "name": "Niraidon"
     },
     {
-      "rank": 549,
-      "rating": 2048.69,
-      "name": "Woooby"
+      "rank": 580,
+      "rating": 2048.551,
+      "name": "Solid Calf"
     },
     {
-      "rank": 550,
+      "rank": 581,
       "rating": 2048.478,
       "name": "Marco"
     },
     {
-      "rank": 551,
-      "rating": 2048.391,
-      "name": "パジャマ"
-    },
-    {
-      "rank": 552,
-      "rating": 2048.373,
-      "name": "JeongPGA"
-    },
-    {
-      "rank": 553,
-      "rating": 2048.232,
-      "name": "John Pork"
-    },
-    {
-      "rank": 554,
-      "rating": 2048.168,
-      "name": "Mini"
-    },
-    {
-      "rank": 555,
-      "rating": 2047.899,
-      "name": "ゆうや"
-    },
-    {
-      "rank": 556,
+      "rank": 582,
       "rating": 2047.634,
       "name": "かいり"
     },
     {
-      "rank": 557,
-      "rating": 2047.317,
-      "name": "b3rtani"
-    },
-    {
-      "rank": 558,
+      "rank": 583,
       "rating": 2047.148,
       "name": "Gigio"
     },
     {
-      "rank": 559,
+      "rank": 584,
+      "rating": 2047.052,
+      "name": "Xcal"
+    },
+    {
+      "rank": 585,
       "rating": 2047.044,
       "name": "Noodles"
     },
     {
-      "rank": 560,
-      "rating": 2046.995,
-      "name": "メル"
-    },
-    {
-      "rank": 561,
+      "rank": 586,
       "rating": 2046.93,
       "name": "コブラ"
     },
     {
-      "rank": 562,
-      "rating": 2046.445,
-      "name": "妖风"
+      "rank": 587,
+      "rating": 2046.751,
+      "name": "DanseMacabre"
     },
     {
-      "rank": 563,
+      "rank": 588,
+      "rating": 2046.703,
+      "name": "セイテン"
+    },
+    {
+      "rank": 589,
+      "rating": 2046.45,
+      "name": "マツヤン"
+    },
+    {
+      "rank": 590,
+      "rating": 2046.425,
+      "name": "Evan"
+    },
+    {
+      "rank": 591,
       "rating": 2046.293,
       "name": "Popo"
     },
     {
-      "rank": 564,
-      "rating": 2046.167,
-      "name": "あすびー"
+      "rank": 592,
+      "rating": 2046.262,
+      "name": "LiamJ VGC!"
     },
     {
-      "rank": 565,
-      "rating": 2046.151,
-      "name": "qstnmark"
+      "rank": 593,
+      "rating": 2046.108,
+      "name": "Viyella"
     },
     {
-      "rank": 566,
-      "rating": 2046.001,
-      "name": "Renn"
+      "rank": 594,
+      "rating": 2045.847,
+      "name": "ルビア"
     },
     {
-      "rank": 567,
-      "rating": 2045.945,
-      "name": "ワドルディ"
+      "rank": 595,
+      "rating": 2045.558,
+      "name": "Wade"
     },
     {
-      "rank": 568,
-      "rating": 2045.534,
-      "name": "ClaarVGC"
-    },
-    {
-      "rank": 569,
-      "rating": 2045.499,
-      "name": "V"
-    },
-    {
-      "rank": 570,
+      "rank": 596,
       "rating": 2045.307,
       "name": "rRedl"
     },
     {
-      "rank": 571,
-      "rating": 2044.666,
-      "name": "Fester"
+      "rank": 597,
+      "rating": 2045.151,
+      "name": "K8"
     },
     {
-      "rank": 572,
-      "rating": 2044.655,
-      "name": "filston"
+      "rank": 598,
+      "rating": 2045.029,
+      "name": "Astrid"
     },
     {
-      "rank": 573,
-      "rating": 2044.444,
-      "name": "迷途菜鸟"
+      "rank": 599,
+      "rating": 2044.963,
+      "name": "36ra1"
     },
     {
-      "rank": 574,
-      "rating": 2044.306,
-      "name": "セピア"
+      "rank": 600,
+      "rating": 2044.812,
+      "name": "Guillem"
     },
     {
-      "rank": 575,
-      "rating": 2044.256,
-      "name": "セイテン"
+      "rank": 601,
+      "rating": 2044.729,
+      "name": "Noelle"
     },
     {
-      "rank": 576,
-      "rating": 2044.179,
-      "name": "Snooze"
+      "rank": 602,
+      "rating": 2044.28,
+      "name": "Brandon"
     },
     {
-      "rank": 577,
-      "rating": 2043.92,
-      "name": "ccccz"
+      "rank": 603,
+      "rating": 2044.149,
+      "name": "ymc"
     },
     {
-      "rank": 578,
-      "rating": 2043.707,
-      "name": "ラボメン"
+      "rank": 604,
+      "rating": 2043.766,
+      "name": "ブルーナ"
     },
     {
-      "rank": 579,
+      "rank": 605,
+      "rating": 2043.485,
+      "name": "TylerDark"
+    },
+    {
+      "rank": 606,
       "rating": 2043.355,
       "name": "ふくやまりの"
     },
     {
-      "rank": 580,
+      "rank": 607,
+      "rating": 2043.303,
+      "name": "Wiltank"
+    },
+    {
+      "rank": 608,
+      "rating": 2043.275,
+      "name": "Cold"
+    },
+    {
+      "rank": 609,
       "rating": 2043.26,
       "name": "babatunde"
     },
     {
-      "rank": 581,
-      "rating": 2043.154,
-      "name": "Brandon"
+      "rank": 610,
+      "rating": 2043.132,
+      "name": "ももかわ"
     },
     {
-      "rank": 582,
-      "rating": 2042.976,
-      "name": "うちけん"
+      "rank": 611,
+      "rating": 2042.884,
+      "name": "Tigeraura"
     },
     {
-      "rank": 583,
+      "rank": 612,
+      "rating": 2042.665,
+      "name": "ランペイジア"
+    },
+    {
+      "rank": 613,
       "rating": 2042.379,
       "name": "toomenator"
     },
     {
-      "rank": 584,
+      "rank": 614,
+      "rating": 2042.375,
+      "name": "JON"
+    },
+    {
+      "rank": 615,
+      "rating": 2042.361,
+      "name": "いるかにゃん"
+    },
+    {
+      "rank": 616,
       "rating": 2042.285,
       "name": "DaWoblefet"
     },
     {
-      "rank": 585,
-      "rating": 2042.06,
-      "name": "호날SiuU"
+      "rank": 617,
+      "rating": 2042.201,
+      "name": "Longo"
     },
     {
-      "rank": 586,
-      "rating": 2041.85,
-      "name": "まさのり"
+      "rank": 618,
+      "rating": 2042.123,
+      "name": "Unai"
     },
     {
-      "rank": 587,
-      "rating": 2041.751,
-      "name": "也许"
+      "rank": 619,
+      "rating": 2042.009,
+      "name": "Amir"
     },
     {
-      "rank": 588,
+      "rank": 620,
       "rating": 2041.7,
       "name": "Atey"
     },
     {
-      "rank": 589,
-      "rating": 2041.354,
-      "name": "Azulite"
+      "rank": 621,
+      "rating": 2041.671,
+      "name": "Averianna"
     },
     {
-      "rank": 590,
+      "rank": 622,
+      "rating": 2041.461,
+      "name": "SIF"
+    },
+    {
+      "rank": 623,
+      "rating": 2041.366,
+      "name": "しゅえじん"
+    },
+    {
+      "rank": 624,
       "rating": 2041.336,
       "name": "Tom"
     },
     {
-      "rank": 591,
-      "rating": 2041.012,
-      "name": "まほろば"
+      "rank": 625,
+      "rating": 2041.315,
+      "name": "なかた"
     },
     {
-      "rank": 592,
-      "rating": 2040.717,
-      "name": "Edgeon"
+      "rank": 626,
+      "rating": 2041.047,
+      "name": "Black"
     },
     {
-      "rank": 593,
-      "rating": 2040.476,
-      "name": "ツルギベ"
+      "rank": 627,
+      "rating": 2040.925,
+      "name": "たかし"
     },
     {
-      "rank": 594,
+      "rank": 628,
+      "rating": 2040.578,
+      "name": "r0da"
+    },
+    {
+      "rank": 629,
       "rating": 2040.269,
       "name": "凯猫猫万岁"
     },
     {
-      "rank": 595,
+      "rank": 630,
       "rating": 2040.036,
       "name": "む～ちょ"
     },
     {
-      "rank": 596,
+      "rank": 631,
       "rating": 2039.798,
       "name": "KEMPO"
     },
     {
-      "rank": 597,
+      "rank": 632,
       "rating": 2039.776,
       "name": "Hippo"
     },
     {
-      "rank": 598,
-      "rating": 2039.663,
-      "name": "BOCAJ"
-    },
-    {
-      "rank": 599,
+      "rank": 633,
       "rating": 2039.632,
       "name": "もるて。"
     },
     {
-      "rank": 600,
-      "rating": 2039.584,
-      "name": "hune"
+      "rank": 634,
+      "rating": 2039.518,
+      "name": "たきもと"
     },
     {
-      "rank": 601,
+      "rank": 635,
       "rating": 2039.222,
       "name": "ヨハネ"
     },
     {
-      "rank": 602,
-      "rating": 2038.921,
-      "name": "つき"
+      "rank": 636,
+      "rating": 2038.927,
+      "name": "はまなみ"
     },
     {
-      "rank": 603,
-      "rating": 2038.504,
-      "name": "ハナノユメ"
+      "rank": 637,
+      "rating": 2038.583,
+      "name": "のぶれん"
     },
     {
-      "rank": 604,
+      "rank": 638,
       "rating": 2038.498,
       "name": "iceice"
     },
     {
-      "rank": 605,
-      "rating": 2038.343,
-      "name": "BC"
+      "rank": 639,
+      "rating": 2038.109,
+      "name": "OLDHAM"
     },
     {
-      "rank": 606,
-      "rating": 2038.147,
-      "name": "シサイ"
+      "rank": 640,
+      "rating": 2038.082,
+      "name": "ヨシコシ"
     },
     {
-      "rank": 607,
-      "rating": 2038.137,
-      "name": "T"
+      "rank": 641,
+      "rating": 2037.974,
+      "name": "ラン"
     },
     {
-      "rank": 608,
-      "rating": 2038.013,
-      "name": "カナエル"
+      "rank": 642,
+      "rating": 2037.957,
+      "name": "ゆにこーん"
     },
     {
-      "rank": 609,
-      "rating": 2037.818,
-      "name": "Vortx"
-    },
-    {
-      "rank": 610,
-      "rating": 2037.781,
-      "name": "HipのU!"
-    },
-    {
-      "rank": 611,
+      "rank": 643,
       "rating": 2037.355,
       "name": "[AGC] Difu"
     },
     {
-      "rank": 612,
-      "rating": 2037.253,
-      "name": "どんぐりDJ"
+      "rank": 644,
+      "rating": 2037.302,
+      "name": "迷途菜鸟"
     },
     {
-      "rank": 613,
-      "rating": 2037.143,
-      "name": "さいり"
-    },
-    {
-      "rank": 614,
+      "rank": 645,
       "rating": 2036.98,
       "name": "케이"
     },
     {
-      "rank": 615,
+      "rank": 646,
       "rating": 2036.654,
       "name": "Galaxi"
     },
     {
-      "rank": 616,
+      "rank": 647,
+      "rating": 2036.367,
+      "name": "ナズナ"
+    },
+    {
+      "rank": 648,
       "rating": 2036.332,
       "name": "ccf"
     },
     {
-      "rank": 617,
+      "rank": 649,
       "rating": 2036.238,
       "name": "SpzmcgeeVGC"
     },
     {
-      "rank": 618,
-      "rating": 2036.184,
-      "name": "Daydream"
+      "rank": 650,
+      "rating": 2036.136,
+      "name": "Draco94"
     },
     {
-      "rank": 619,
-      "rating": 2035.696,
-      "name": "JoiN"
+      "rank": 651,
+      "rating": 2035.684,
+      "name": "AleMacca"
     },
     {
-      "rank": 620,
+      "rank": 652,
+      "rating": 2035.626,
+      "name": "Ella"
+    },
+    {
+      "rank": 653,
       "rating": 2035.385,
       "name": "そう"
     },
     {
-      "rank": 621,
+      "rank": 654,
+      "rating": 2035.374,
+      "name": "ADHDGAMES jr"
+    },
+    {
+      "rank": 655,
       "rating": 2035.367,
       "name": "가누군"
     },
     {
-      "rank": 622,
-      "rating": 2035.272,
-      "name": "ギュンビ"
-    },
-    {
-      "rank": 623,
+      "rank": 656,
       "rating": 2035.27,
       "name": "メーデー"
     },
     {
-      "rank": 624,
-      "rating": 2035.264,
-      "name": "Bananan"
+      "rank": 657,
+      "rating": 2035.22,
+      "name": "トレーナー"
     },
     {
-      "rank": 625,
-      "rating": 2035.166,
-      "name": "あおさん！！"
+      "rank": 658,
+      "rating": 2035.081,
+      "name": "Manu"
     },
     {
-      "rank": 626,
-      "rating": 2035.016,
-      "name": "ILOVESONIC"
-    },
-    {
-      "rank": 627,
+      "rank": 659,
       "rating": 2034.905,
       "name": "ArKane"
     },
     {
-      "rank": 628,
-      "rating": 2034.789,
-      "name": "Velozozz"
-    },
-    {
-      "rank": 629,
-      "rating": 2034.605,
-      "name": "Noelle"
-    },
-    {
-      "rank": 630,
+      "rank": 660,
       "rating": 2034.287,
       "name": "Fish"
     },
     {
-      "rank": 631,
-      "rating": 2034.152,
-      "name": "たねかた"
-    },
-    {
-      "rank": 632,
-      "rating": 2034.081,
-      "name": "まるかめ"
-    },
-    {
-      "rank": 633,
-      "rating": 2033.879,
-      "name": "Zenith"
-    },
-    {
-      "rank": 634,
+      "rank": 661,
       "rating": 2033.845,
       "name": "凌霜羽翼"
     },
     {
-      "rank": 635,
+      "rank": 662,
       "rating": 2033.788,
       "name": "よく"
     },
     {
-      "rank": 636,
+      "rank": 663,
+      "rating": 2033.635,
+      "name": "妖风"
+    },
+    {
+      "rank": 664,
       "rating": 2033.622,
       "name": "Natsuki"
     },
     {
-      "rank": 637,
-      "rating": 2033.266,
-      "name": "ghoul_reiven"
+      "rank": 665,
+      "rating": 2033.578,
+      "name": "Vit"
     },
     {
-      "rank": 638,
-      "rating": 2032.789,
-      "name": "James"
+      "rank": 666,
+      "rating": 2033.013,
+      "name": "ぎん"
     },
     {
-      "rank": 639,
+      "rank": 667,
+      "rating": 2033.007,
+      "name": "じらまる"
+    },
+    {
+      "rank": 668,
       "rating": 2032.775,
       "name": "にゃも"
     },
     {
-      "rank": 640,
-      "rating": 2032.771,
-      "name": "Dadoago"
+      "rank": 669,
+      "rating": 2032.73,
+      "name": "けんと"
     },
     {
-      "rank": 641,
-      "rating": 2032.664,
-      "name": "AleMacca"
+      "rank": 670,
+      "rating": 2032.703,
+      "name": "EatDittos"
     },
     {
-      "rank": 642,
-      "rating": 2032.604,
-      "name": "らぎ"
+      "rank": 671,
+      "rating": 2032.662,
+      "name": "Jclevy"
     },
     {
-      "rank": 643,
-      "rating": 2032.601,
-      "name": "Wiji"
+      "rank": 672,
+      "rating": 2032.638,
+      "name": "れっど"
     },
     {
-      "rank": 644,
+      "rank": 673,
+      "rating": 2032.618,
+      "name": "H"
+    },
+    {
+      "rank": 674,
       "rating": 2032.586,
       "name": "フラダリ"
     },
     {
-      "rank": 645,
-      "rating": 2032.534,
-      "name": "Trujaczke"
+      "rank": 675,
+      "rating": 2032.295,
+      "name": "Intelutions"
     },
     {
-      "rank": 646,
-      "rating": 2032.524,
-      "name": "しょへ"
-    },
-    {
-      "rank": 647,
-      "rating": 2032.226,
-      "name": "アポピス"
-    },
-    {
-      "rank": 648,
+      "rank": 676,
       "rating": 2032.216,
       "name": "Richard"
     },
     {
-      "rank": 649,
-      "rating": 2032.152,
-      "name": "Tucio"
+      "rank": 677,
+      "rating": 2032.177,
+      "name": "Jewel"
     },
     {
-      "rank": 650,
-      "rating": 2032.132,
-      "name": "Disciple D"
-    },
-    {
-      "rank": 651,
-      "rating": 2032.121,
-      "name": "よしまP"
-    },
-    {
-      "rank": 652,
-      "rating": 2032.099,
-      "name": "Kirito"
-    },
-    {
-      "rank": 653,
+      "rank": 678,
       "rating": 2032.075,
       "name": "りょうた"
     },
     {
-      "rank": 654,
+      "rank": 679,
+      "rating": 2032.055,
+      "name": "b3rtani"
+    },
+    {
+      "rank": 680,
       "rating": 2032.044,
       "name": "udd"
     },
     {
-      "rank": 655,
-      "rating": 2031.756,
-      "name": "ふらんどーる"
+      "rank": 681,
+      "rating": 2031.713,
+      "name": "レオナ"
     },
     {
-      "rank": 656,
+      "rank": 682,
       "rating": 2031.653,
       "name": "Tapulele"
     },
     {
-      "rank": 657,
-      "rating": 2031.567,
-      "name": "リュウ"
+      "rank": 683,
+      "rating": 2031.563,
+      "name": "aki"
     },
     {
-      "rank": 658,
+      "rank": 684,
+      "rating": 2031.484,
+      "name": "也许"
+    },
+    {
+      "rank": 685,
+      "rating": 2031.458,
+      "name": "Gahelar"
+    },
+    {
+      "rank": 686,
       "rating": 2031.184,
       "name": "みれい"
     },
     {
-      "rank": 659,
+      "rank": 687,
       "rating": 2030.936,
       "name": "惠子"
     },
     {
-      "rank": 660,
-      "rating": 2030.898,
-      "name": "シャンディ"
-    },
-    {
-      "rank": 661,
-      "rating": 2030.761,
-      "name": "Ray"
-    },
-    {
-      "rank": 662,
-      "rating": 2030.76,
-      "name": "36ra1"
-    },
-    {
-      "rank": 663,
-      "rating": 2030.582,
-      "name": "这名字不正经"
-    },
-    {
-      "rank": 664,
+      "rank": 688,
       "rating": 2030.581,
       "name": "E-RankHunter"
     },
     {
-      "rank": 665,
-      "rating": 2030.565,
-      "name": "Jclevy"
+      "rank": 689,
+      "rating": 2030.387,
+      "name": "Avalos"
     },
     {
-      "rank": 666,
-      "rating": 2030.52,
-      "name": "Herasito"
-    },
-    {
-      "rank": 667,
-      "rating": 2030.422,
-      "name": "Frankie"
-    },
-    {
-      "rank": 668,
-      "rating": 2030.273,
-      "name": "かめっと♪"
-    },
-    {
-      "rank": 669,
+      "rank": 690,
       "rating": 2030.266,
       "name": "Moth"
     },
     {
-      "rank": 670,
-      "rating": 2030.243,
-      "name": "ブルーナ"
+      "rank": 691,
+      "rating": 2030.213,
+      "name": "Spring"
     },
     {
-      "rank": 671,
-      "rating": 2030.165,
-      "name": "Winnie"
-    },
-    {
-      "rank": 672,
-      "rating": 2029.99,
-      "name": "Longo"
-    },
-    {
-      "rank": 673,
+      "rank": 692,
       "rating": 2029.851,
       "name": "はぎわら"
     },
     {
-      "rank": 674,
-      "rating": 2029.67,
-      "name": "Aminko"
+      "rank": 693,
+      "rating": 2029.6,
+      "name": "Adriao0202"
     },
     {
-      "rank": 675,
-      "rating": 2029.591,
-      "name": "my"
+      "rank": 694,
+      "rating": 2029.587,
+      "name": "ぎんしゃり"
     },
     {
-      "rank": 676,
+      "rank": 695,
+      "rating": 2029.576,
+      "name": "Matt"
+    },
+    {
+      "rank": 696,
       "rating": 2029.538,
       "name": "SUPERSTAR"
     },
     {
-      "rank": 677,
+      "rank": 697,
+      "rating": 2029.419,
+      "name": "おじや"
+    },
+    {
+      "rank": 698,
       "rating": 2029.396,
       "name": "Ale"
     },
     {
-      "rank": 678,
-      "rating": 2028.681,
-      "name": "Vilanef"
+      "rank": 699,
+      "rating": 2029.253,
+      "name": "ゆう"
     },
     {
-      "rank": 679,
-      "rating": 2028.678,
-      "name": "Tyler"
+      "rank": 700,
+      "rating": 2029.1,
+      "name": "オアシス"
     },
     {
-      "rank": 680,
-      "rating": 2028.55,
-      "name": "くぼーん"
+      "rank": 701,
+      "rating": 2028.989,
+      "name": "モチ"
     },
     {
-      "rank": 681,
+      "rank": 702,
+      "rating": 2028.569,
+      "name": "zhang"
+    },
+    {
+      "rank": 703,
+      "rating": 2028.533,
+      "name": "took"
+    },
+    {
+      "rank": 704,
+      "rating": 2028.488,
+      "name": "Josemi"
+    },
+    {
+      "rank": 705,
+      "rating": 2028.471,
+      "name": "Snooze"
+    },
+    {
+      "rank": 706,
+      "rating": 2028.348,
+      "name": "Niko"
+    },
+    {
+      "rank": 707,
+      "rating": 2028.328,
+      "name": "TerrAstral"
+    },
+    {
+      "rank": 708,
       "rating": 2028.249,
       "name": "きみこ"
     },
     {
-      "rank": 682,
+      "rank": 709,
+      "rating": 2028.242,
+      "name": "ghoul_reiven"
+    },
+    {
+      "rank": 710,
       "rating": 2028.195,
       "name": "Casa"
     },
     {
-      "rank": 683,
-      "rating": 2028.161,
-      "name": "Mr.せんり"
-    },
-    {
-      "rank": 684,
-      "rating": 2028.111,
-      "name": "LeunamTG"
-    },
-    {
-      "rank": 685,
+      "rank": 711,
       "rating": 2028.099,
       "name": "ナカザワ"
     },
     {
-      "rank": 686,
-      "rating": 2028.041,
-      "name": "goldenBeak"
+      "rank": 712,
+      "rating": 2027.865,
+      "name": "ウッチー"
     },
     {
-      "rank": 687,
-      "rating": 2027.943,
-      "name": "Senzumi"
+      "rank": 713,
+      "rating": 2027.81,
+      "name": "Kristal"
     },
     {
-      "rank": 688,
-      "rating": 2027.927,
-      "name": "くらげ"
+      "rank": 714,
+      "rating": 2027.693,
+      "name": "ILOVESONIC"
     },
     {
-      "rank": 689,
-      "rating": 2027.657,
-      "name": "Xcal"
+      "rank": 715,
+      "rating": 2027.348,
+      "name": "Snowball"
     },
     {
-      "rank": 690,
-      "rating": 2027.564,
-      "name": "ナズナ"
+      "rank": 716,
+      "rating": 2027.341,
+      "name": "いしろ"
     },
     {
-      "rank": 691,
-      "rating": 2027.553,
-      "name": "Trangender!"
-    },
-    {
-      "rank": 692,
-      "rating": 2027.549,
-      "name": "Porengan"
-    },
-    {
-      "rank": 693,
-      "rating": 2027.458,
-      "name": "Vit"
-    },
-    {
-      "rank": 694,
+      "rank": 717,
       "rating": 2027.283,
       "name": "Isiu"
     },
     {
-      "rank": 695,
-      "rating": 2027.153,
-      "name": "Kurohige"
+      "rank": 718,
+      "rating": 2027.026,
+      "name": "ラボメン"
     },
     {
-      "rank": 696,
-      "rating": 2026.926,
-      "name": "Wade"
+      "rank": 719,
+      "rating": 2026.965,
+      "name": "Fester"
     },
     {
-      "rank": 697,
-      "rating": 2026.432,
-      "name": "finn"
+      "rank": 720,
+      "rating": 2026.579,
+      "name": "らぎ"
     },
     {
-      "rank": 698,
+      "rank": 721,
+      "rating": 2026.325,
+      "name": "Mallo"
+    },
+    {
+      "rank": 722,
       "rating": 2026.26,
       "name": "플레어단"
     },
     {
-      "rank": 699,
+      "rank": 723,
+      "rating": 2026.247,
+      "name": "TAMU"
+    },
+    {
+      "rank": 724,
       "rating": 2025.889,
       "name": "Grex"
     },
     {
-      "rank": 700,
+      "rank": 725,
       "rating": 2025.844,
       "name": "Vahe"
     },
     {
-      "rank": 701,
-      "rating": 2025.705,
-      "name": "ナンガイ"
+      "rank": 726,
+      "rating": 2025.753,
+      "name": "장산범"
     },
     {
-      "rank": 702,
-      "rating": 2025.494,
-      "name": "Mark"
+      "rank": 727,
+      "rating": 2025.543,
+      "name": "いるかさん"
     },
     {
-      "rank": 703,
-      "rating": 2025.227,
-      "name": "Belze"
+      "rank": 728,
+      "rating": 2025.252,
+      "name": "あでかん"
     },
     {
-      "rank": 704,
-      "rating": 2025.194,
-      "name": "Tildy"
+      "rank": 729,
+      "rating": 2024.968,
+      "name": "ccccz"
     },
     {
-      "rank": 705,
-      "rating": 2024.862,
-      "name": "あ"
+      "rank": 730,
+      "rating": 2024.818,
+      "name": "than0304"
     },
     {
-      "rank": 706,
-      "rating": 2024.602,
-      "name": "SooyoungNSKH"
+      "rank": 731,
+      "rating": 2024.687,
+      "name": "りんね"
     },
     {
-      "rank": 707,
-      "rating": 2024.379,
-      "name": "Alkai"
+      "rank": 732,
+      "rating": 2024.624,
+      "name": "ミキコ"
     },
     {
-      "rank": 708,
-      "rating": 2024.016,
-      "name": "ジュン"
+      "rank": 733,
+      "rating": 2024.541,
+      "name": "ToToLaw"
     },
     {
-      "rank": 709,
+      "rank": 734,
+      "rating": 2024.472,
+      "name": "1／8192"
+    },
+    {
+      "rank": 735,
+      "rating": 2024.231,
+      "name": "ミガワリ"
+    },
+    {
+      "rank": 736,
+      "rating": 2024.194,
+      "name": "ユキナリ"
+    },
+    {
+      "rank": 737,
+      "rating": 2024.159,
+      "name": "EMILIO"
+    },
+    {
+      "rank": 738,
       "rating": 2023.938,
       "name": "azu"
     },
     {
-      "rank": 710,
-      "rating": 2023.809,
-      "name": "bwenty"
-    },
-    {
-      "rank": 711,
-      "rating": 2023.699,
-      "name": "A"
-    },
-    {
-      "rank": 712,
-      "rating": 2023.625,
-      "name": "たきもと"
-    },
-    {
-      "rank": 713,
+      "rank": 739,
       "rating": 2023.597,
       "name": "MemuQn"
     },
     {
-      "rank": 714,
+      "rank": 740,
       "rating": 2023.573,
       "name": "YURIN"
     },
     {
-      "rank": 715,
+      "rank": 741,
       "rating": 2023.411,
       "name": "Mau"
     },
     {
-      "rank": 716,
+      "rank": 742,
+      "rating": 2023.405,
+      "name": "서머"
+    },
+    {
+      "rank": 743,
       "rating": 2023.261,
       "name": "バイオレット"
     },
     {
-      "rank": 717,
-      "rating": 2023.182,
-      "name": "ごりわく"
-    },
-    {
-      "rank": 718,
-      "rating": 2023.083,
-      "name": "Keitf"
-    },
-    {
-      "rank": 719,
-      "rating": 2023.049,
-      "name": "Fourth Raven"
-    },
-    {
-      "rank": 720,
-      "rating": 2022.648,
-      "name": "Phylo"
-    },
-    {
-      "rank": 721,
-      "rating": 2022.558,
-      "name": "Eikichi90"
-    },
-    {
-      "rank": 722,
-      "rating": 2022.292,
-      "name": "Wacka"
-    },
-    {
-      "rank": 723,
-      "rating": 2021.948,
-      "name": "小越"
-    },
-    {
-      "rank": 724,
-      "rating": 2021.938,
-      "name": "かつみ"
-    },
-    {
-      "rank": 725,
-      "rating": 2021.442,
-      "name": "KUMAER"
-    },
-    {
-      "rank": 726,
-      "rating": 2021.437,
-      "name": "さつまいも"
-    },
-    {
-      "rank": 727,
-      "rating": 2021.382,
-      "name": "Tigeraura"
-    },
-    {
-      "rank": 728,
-      "rating": 2021.019,
-      "name": "InmKng"
-    },
-    {
-      "rank": 729,
-      "rating": 2021.016,
-      "name": "マモル"
-    },
-    {
-      "rank": 730,
-      "rating": 2020.941,
-      "name": "どにゃんこ"
-    },
-    {
-      "rank": 731,
-      "rating": 2020.663,
-      "name": "kind17"
-    },
-    {
-      "rank": 732,
-      "rating": 2020.659,
-      "name": "Manu"
-    },
-    {
-      "rank": 733,
-      "rating": 2020.557,
-      "name": "Hexago"
-    },
-    {
-      "rank": 734,
-      "rating": 2020.444,
-      "name": "くもんゆ"
-    },
-    {
-      "rank": 735,
-      "rating": 2020.432,
-      "name": "Perrin"
-    },
-    {
-      "rank": 736,
-      "rating": 2020.299,
-      "name": "トレーナー"
-    },
-    {
-      "rank": 737,
-      "rating": 2020.217,
-      "name": "れっど"
-    },
-    {
-      "rank": 738,
-      "rating": 2020.208,
-      "name": "HardFreaQ"
-    },
-    {
-      "rank": 739,
-      "rating": 2020.187,
-      "name": "F"
-    },
-    {
-      "rank": 740,
-      "rating": 2020.142,
-      "name": "れある"
-    },
-    {
-      "rank": 741,
-      "rating": 2020.097,
-      "name": "Silver"
-    },
-    {
-      "rank": 742,
-      "rating": 2019.883,
-      "name": "InfinityGdon"
-    },
-    {
-      "rank": 743,
-      "rating": 2019.839,
-      "name": "たこやき"
-    },
-    {
       "rank": 744,
-      "rating": 2019.773,
-      "name": "ワカメ"
+      "rating": 2023.231,
+      "name": "まるかめ"
     },
     {
       "rank": 745,
-      "rating": 2019.447,
-      "name": "Egg"
+      "rating": 2023.207,
+      "name": "カナエル"
     },
     {
       "rank": 746,
-      "rating": 2019.416,
+      "rating": 2023.118,
       "name": "トレーナー"
     },
     {
       "rank": 747,
-      "rating": 2019.4,
-      "name": "JonQ"
+      "rating": 2022.976,
+      "name": "PasDer"
     },
     {
       "rank": 748,
-      "rating": 2019.095,
-      "name": "Arisu"
+      "rating": 2022.935,
+      "name": "Tildy"
     },
     {
       "rank": 749,
-      "rating": 2019.076,
-      "name": "ぬの"
+      "rating": 2022.927,
+      "name": "my"
     },
     {
       "rank": 750,
+      "rating": 2022.677,
+      "name": "ハナノユメ"
+    },
+    {
+      "rank": 751,
+      "rating": 2022.648,
+      "name": "Phylo"
+    },
+    {
+      "rank": 752,
+      "rating": 2022.397,
+      "name": "Charlie"
+    },
+    {
+      "rank": 753,
+      "rating": 2022.332,
+      "name": "tyrathect"
+    },
+    {
+      "rank": 754,
+      "rating": 2022.292,
+      "name": "Wacka"
+    },
+    {
+      "rank": 755,
+      "rating": 2021.838,
+      "name": "たこやき"
+    },
+    {
+      "rank": 756,
+      "rating": 2021.442,
+      "name": "KUMAER"
+    },
+    {
+      "rank": 757,
+      "rating": 2021.374,
+      "name": "Eikichi90"
+    },
+    {
+      "rank": 758,
+      "rating": 2021.359,
+      "name": "A・ロッド"
+    },
+    {
+      "rank": 759,
+      "rating": 2021.13,
+      "name": "モリアオ"
+    },
+    {
+      "rank": 760,
+      "rating": 2021.076,
+      "name": "かにぱん"
+    },
+    {
+      "rank": 761,
+      "rating": 2021.046,
+      "name": "bwenty"
+    },
+    {
+      "rank": 762,
+      "rating": 2021.019,
+      "name": "InmKng"
+    },
+    {
+      "rank": 763,
+      "rating": 2021.003,
+      "name": "D.Lumboo"
+    },
+    {
+      "rank": 764,
+      "rating": 2020.931,
+      "name": "李敢敢"
+    },
+    {
+      "rank": 765,
+      "rating": 2020.646,
+      "name": "Raffles"
+    },
+    {
+      "rank": 766,
+      "rating": 2020.608,
+      "name": "Marlox"
+    },
+    {
+      "rank": 767,
+      "rating": 2020.557,
+      "name": "Hexago"
+    },
+    {
+      "rank": 768,
+      "rating": 2020.373,
+      "name": "Aetherias"
+    },
+    {
+      "rank": 769,
+      "rating": 2020.299,
+      "name": "トレーナー"
+    },
+    {
+      "rank": 770,
+      "rating": 2020.287,
+      "name": "スターク"
+    },
+    {
+      "rank": 771,
+      "rating": 2020.208,
+      "name": "HardFreaQ"
+    },
+    {
+      "rank": 772,
+      "rating": 2020.142,
+      "name": "れある"
+    },
+    {
+      "rank": 773,
+      "rating": 2020.097,
+      "name": "Silver"
+    },
+    {
+      "rank": 774,
+      "rating": 2019.896,
+      "name": "Salcense"
+    },
+    {
+      "rank": 775,
+      "rating": 2019.821,
+      "name": "Furkan58y"
+    },
+    {
+      "rank": 776,
+      "rating": 2019.677,
+      "name": "りんご"
+    },
+    {
+      "rank": 777,
+      "rating": 2019.485,
+      "name": "Arisu"
+    },
+    {
+      "rank": 778,
+      "rating": 2019.447,
+      "name": "Egg"
+    },
+    {
+      "rank": 779,
+      "rating": 2019.375,
+      "name": "けんと"
+    },
+    {
+      "rank": 780,
+      "rating": 2019.017,
+      "name": "さいり"
+    },
+    {
+      "rank": 781,
+      "rating": 2018.971,
+      "name": "Ray"
+    },
+    {
+      "rank": 782,
+      "rating": 2018.786,
+      "name": "Trujaczke"
+    },
+    {
+      "rank": 783,
       "rating": 2018.766,
       "name": "ツナマヨ"
     },
     {
-      "rank": 751,
-      "rating": 2018.69,
-      "name": "Silver"
-    },
-    {
-      "rank": 752,
+      "rank": 784,
       "rating": 2018.645,
       "name": "かえで"
     },
     {
-      "rank": 753,
-      "rating": 2018.478,
-      "name": "昭洁映月瑶♪"
+      "rank": 785,
+      "rating": 2018.639,
+      "name": "みなみん"
     },
     {
-      "rank": 754,
-      "rating": 2018.382,
-      "name": "FKrock"
+      "rank": 786,
+      "rating": 2018.558,
+      "name": "Daydream"
     },
     {
-      "rank": 755,
-      "rating": 2018.325,
-      "name": "耿鬼"
+      "rank": 787,
+      "rating": 2018.458,
+      "name": "たねかた"
     },
     {
-      "rank": 756,
-      "rating": 2018.227,
-      "name": "Jewel"
+      "rank": 788,
+      "rating": 2018.278,
+      "name": "しぐれに"
     },
     {
-      "rank": 757,
-      "rating": 2018.182,
-      "name": "あんせむ"
-    },
-    {
-      "rank": 758,
+      "rank": 789,
       "rating": 2018.124,
       "name": "쉼코"
     },
     {
-      "rank": 759,
-      "rating": 2018.072,
-      "name": "ピッケルばば"
-    },
-    {
-      "rank": 760,
+      "rank": 790,
       "rating": 2017.981,
       "name": "gible"
     },
     {
-      "rank": 761,
-      "rating": 2017.931,
-      "name": "ルーケイ"
-    },
-    {
-      "rank": 762,
+      "rank": 791,
       "rating": 2017.863,
       "name": "ポテトボーイ"
     },
     {
-      "rank": 763,
-      "rating": 2017.76,
-      "name": "みかん"
-    },
-    {
-      "rank": 764,
+      "rank": 792,
       "rating": 2017.551,
       "name": "ktrst"
     },
     {
-      "rank": 765,
+      "rank": 793,
       "rating": 2017.518,
       "name": "apa"
     },
     {
-      "rank": 766,
-      "rating": 2017.418,
-      "name": "PATRIOTS"
-    },
-    {
-      "rank": 767,
+      "rank": 794,
       "rating": 2017.335,
       "name": "Sebixxl"
     },
     {
-      "rank": 768,
+      "rank": 795,
       "rating": 2017.298,
       "name": "けがわ"
     },
     {
-      "rank": 769,
-      "rating": 2017.174,
-      "name": "ハシ"
+      "rank": 796,
+      "rating": 2017.276,
+      "name": "Ray"
     },
     {
-      "rank": 770,
-      "rating": 2017.125,
-      "name": "リョーカ"
+      "rank": 797,
+      "rating": 2017.196,
+      "name": "Sheclan"
     },
     {
-      "rank": 771,
-      "rating": 2017.111,
-      "name": "gekka."
+      "rank": 798,
+      "rating": 2017.142,
+      "name": "Lev"
     },
     {
-      "rank": 772,
-      "rating": 2017.064,
-      "name": "Lucy"
+      "rank": 799,
+      "rating": 2017.025,
+      "name": "Julzzie"
     },
     {
-      "rank": 773,
-      "rating": 2017.06,
-      "name": "EMILIO"
+      "rank": 800,
+      "rating": 2016.959,
+      "name": "トレーナー"
     },
     {
-      "rank": 774,
-      "rating": 2016.909,
-      "name": "スナダバシ"
+      "rank": 801,
+      "rating": 2016.937,
+      "name": "메리솜털폭신"
     },
     {
-      "rank": 775,
+      "rank": 802,
+      "rating": 2016.802,
+      "name": "司令罗"
+    },
+    {
+      "rank": 803,
       "rating": 2016.761,
       "name": "クリストフ"
     },
     {
-      "rank": 776,
+      "rank": 804,
       "rating": 2016.696,
       "name": "암석봉"
     },
     {
-      "rank": 777,
+      "rank": 805,
       "rating": 2016.659,
       "name": "Fogg"
     },
     {
-      "rank": 778,
-      "rating": 2016.534,
-      "name": "いな"
+      "rank": 806,
+      "rating": 2016.564,
+      "name": "teddyster"
     },
     {
-      "rank": 779,
+      "rank": 807,
       "rating": 2016.504,
       "name": "Comet"
     },
     {
-      "rank": 780,
-      "rating": 2016.425,
-      "name": "David"
-    },
-    {
-      "rank": 781,
+      "rank": 808,
       "rating": 2016.385,
       "name": "SMBZ"
     },
     {
-      "rank": 782,
+      "rank": 809,
       "rating": 2016.345,
       "name": "阿米"
     },
     {
-      "rank": 783,
-      "rating": 2016.278,
-      "name": "blanco"
+      "rank": 810,
+      "rating": 2016.226,
+      "name": "Perrin"
     },
     {
-      "rank": 784,
+      "rank": 811,
       "rating": 2016.11,
       "name": "ハルカ"
     },
     {
-      "rank": 785,
+      "rank": 811,
+      "rating": 2016.11,
+      "name": "こか"
+    },
+    {
+      "rank": 813,
       "rating": 2016.028,
       "name": "dupr"
     },
     {
-      "rank": 786,
-      "rating": 2015.984,
-      "name": "피라"
+      "rank": 814,
+      "rating": 2015.804,
+      "name": "KOME"
     },
     {
-      "rank": 787,
-      "rating": 2015.866,
-      "name": "ymc"
-    },
-    {
-      "rank": 788,
-      "rating": 2015.746,
-      "name": "Nellvv"
-    },
-    {
-      "rank": 789,
-      "rating": 2015.427,
-      "name": "Di"
-    },
-    {
-      "rank": 790,
-      "rating": 2015.341,
-      "name": "cents"
-    },
-    {
-      "rank": 791,
+      "rank": 815,
       "rating": 2015.281,
       "name": "Apneic"
     },
     {
-      "rank": 792,
+      "rank": 816,
       "rating": 2015.06,
       "name": "Lexicon"
     },
     {
-      "rank": 793,
-      "rating": 2015,
-      "name": "Digio"
+      "rank": 817,
+      "rating": 2015.044,
+      "name": "ウイング"
     },
     {
-      "rank": 794,
+      "rank": 818,
       "rating": 2014.925,
       "name": "Monty"
     },
     {
-      "rank": 795,
+      "rank": 819,
+      "rating": 2014.706,
+      "name": "BR"
+    },
+    {
+      "rank": 820,
+      "rating": 2014.704,
+      "name": "Jack"
+    },
+    {
+      "rank": 821,
       "rating": 2014.675,
       "name": "Paco Taco"
     },
     {
-      "rank": 796,
-      "rating": 2014.665,
-      "name": "ADHDGAMES jr"
-    },
-    {
-      "rank": 797,
+      "rank": 822,
       "rating": 2014.632,
       "name": "Elysia"
     },
     {
-      "rank": 798,
-      "rating": 2014.579,
-      "name": "ぎん"
+      "rank": 823,
+      "rating": 2014.466,
+      "name": "アベル"
     },
     {
-      "rank": 799,
+      "rank": 824,
       "rating": 2014.43,
       "name": "ネコムスメ"
     },
     {
-      "rank": 799,
-      "rating": 2014.43,
-      "name": "けんと"
-    },
-    {
-      "rank": 801,
+      "rank": 825,
       "rating": 2014.157,
       "name": "Alessio"
     },
     {
-      "rank": 802,
+      "rank": 826,
+      "rating": 2014.135,
+      "name": "もいもい"
+    },
+    {
+      "rank": 827,
+      "rating": 2013.991,
+      "name": "∞"
+    },
+    {
+      "rank": 828,
+      "rating": 2013.99,
+      "name": "キョウヤ"
+    },
+    {
+      "rank": 829,
       "rating": 2013.93,
       "name": "ぽむ"
     },
     {
-      "rank": 803,
+      "rank": 830,
+      "rating": 2013.792,
+      "name": "小夫"
+    },
+    {
+      "rank": 831,
       "rating": 2013.346,
       "name": "YAY"
     },
     {
-      "rank": 804,
-      "rating": 2013.317,
-      "name": "이양반"
+      "rank": 832,
+      "rating": 2013.259,
+      "name": "結詠冰曦"
     },
     {
-      "rank": 805,
+      "rank": 833,
+      "rating": 2013.235,
+      "name": "ロック"
+    },
+    {
+      "rank": 834,
+      "rating": 2013.222,
+      "name": "Wolf"
+    },
+    {
+      "rank": 835,
       "rating": 2013.189,
       "name": "タカシ"
     },
     {
-      "rank": 806,
+      "rank": 836,
       "rating": 2013.097,
       "name": "トレーナー"
     },
     {
-      "rank": 807,
-      "rating": 2013.059,
-      "name": "リーフ"
-    },
-    {
-      "rank": 808,
-      "rating": 2012.933,
-      "name": "ルビア"
-    },
-    {
-      "rank": 809,
+      "rank": 837,
       "rating": 2012.881,
       "name": "Ashiro"
     },
     {
-      "rank": 810,
+      "rank": 838,
       "rating": 2012.769,
       "name": "そあさん！"
     },
     {
-      "rank": 811,
-      "rating": 2012.761,
-      "name": "はくあ"
-    },
-    {
-      "rank": 812,
+      "rank": 839,
       "rating": 2012.714,
       "name": "ぱむさん"
     },
     {
-      "rank": 813,
-      "rating": 2012.667,
-      "name": "포챔스괴력몬"
+      "rank": 840,
+      "rating": 2012.701,
+      "name": "シュー"
     },
     {
-      "rank": 814,
+      "rank": 841,
+      "rating": 2012.664,
+      "name": "Astralos"
+    },
+    {
+      "rank": 842,
       "rating": 2012.467,
       "name": "コメット"
     },
     {
-      "rank": 815,
+      "rank": 843,
       "rating": 2012.45,
       "name": "Biro"
     },
     {
-      "rank": 816,
+      "rank": 844,
       "rating": 2012.37,
       "name": "Sildurah"
     },
     {
-      "rank": 817,
-      "rating": 2012.229,
-      "name": "セラス"
+      "rank": 845,
+      "rating": 2012.109,
+      "name": "Fiorins"
     },
     {
-      "rank": 818,
-      "rating": 2012.031,
-      "name": "LJDarkrai"
+      "rank": 846,
+      "rating": 2012.036,
+      "name": "BikerOEagle"
     },
     {
-      "rank": 819,
+      "rank": 847,
       "rating": 2011.988,
       "name": "バッキー"
     },
     {
-      "rank": 820,
+      "rank": 848,
+      "rating": 2011.952,
+      "name": "Andrew"
+    },
+    {
+      "rank": 849,
       "rating": 2011.936,
       "name": "チビコロさん"
     },
     {
-      "rank": 821,
+      "rank": 850,
       "rating": 2011.886,
       "name": "daiヨー"
     },
     {
-      "rank": 822,
-      "rating": 2011.817,
-      "name": "いしろ"
-    },
-    {
-      "rank": 823,
+      "rank": 851,
       "rating": 2011.812,
       "name": "KØff"
     },
     {
-      "rank": 824,
+      "rank": 852,
       "rating": 2011.769,
       "name": "kwak"
     },
     {
-      "rank": 825,
-      "rating": 2011.669,
-      "name": "zhang"
+      "rank": 853,
+      "rating": 2011.749,
+      "name": "かのは"
     },
     {
-      "rank": 826,
-      "rating": 2011.5,
-      "name": "ユキナリ"
+      "rank": 854,
+      "rating": 2011.694,
+      "name": "JoNoJy"
     },
     {
-      "rank": 827,
+      "rank": 855,
       "rating": 2011.429,
       "name": "Mew"
     },
     {
-      "rank": 828,
+      "rank": 856,
+      "rating": 2011.377,
+      "name": "和"
+    },
+    {
+      "rank": 857,
+      "rating": 2011.322,
+      "name": "nilzk"
+    },
+    {
+      "rank": 858,
       "rating": 2011.271,
       "name": "Fireblade"
     },
     {
-      "rank": 829,
+      "rank": 859,
+      "rating": 2011.167,
+      "name": "Trangender!"
+    },
+    {
+      "rank": 860,
       "rating": 2011.093,
       "name": "William"
     },
     {
-      "rank": 830,
-      "rating": 2011.086,
-      "name": "BlaZ"
-    },
-    {
-      "rank": 831,
+      "rank": 861,
       "rating": 2011.084,
       "name": "やどん"
     },
     {
-      "rank": 831,
+      "rank": 861,
       "rating": 2011.084,
       "name": "うめ"
     },
     {
-      "rank": 833,
-      "rating": 2011.037,
-      "name": "にげみず"
+      "rank": 863,
+      "rating": 2011.064,
+      "name": "めろん"
     },
     {
-      "rank": 834,
-      "rating": 2010.996,
-      "name": "TrucAnh<3"
+      "rank": 864,
+      "rating": 2010.699,
+      "name": "Alex G"
     },
     {
-      "rank": 835,
-      "rating": 2010.988,
-      "name": "Tomas"
-    },
-    {
-      "rank": 836,
-      "rating": 2010.824,
-      "name": "Quinlan"
-    },
-    {
-      "rank": 837,
-      "rating": 2010.786,
-      "name": "なかた"
-    },
-    {
-      "rank": 838,
-      "rating": 2010.721,
-      "name": "Crazed"
-    },
-    {
-      "rank": 839,
-      "rating": 2010.683,
-      "name": "TerrAstral"
-    },
-    {
-      "rank": 840,
+      "rank": 865,
       "rating": 2010.663,
       "name": "Kv959"
     },
     {
-      "rank": 841,
-      "rating": 2010.658,
-      "name": "しゅえじん"
+      "rank": 866,
+      "rating": 2010.659,
+      "name": "リョーカ"
     },
     {
-      "rank": 842,
-      "rating": 2010.59,
-      "name": "ゆにこーん"
+      "rank": 867,
+      "rating": 2010.41,
+      "name": "あなぐま"
     },
     {
-      "rank": 843,
-      "rating": 2010.571,
-      "name": "もいもい"
+      "rank": 868,
+      "rating": 2010.313,
+      "name": "Disciple D"
     },
     {
-      "rank": 844,
-      "rating": 2010.502,
-      "name": "chromate"
-    },
-    {
-      "rank": 845,
-      "rating": 2010.459,
-      "name": "TSぶん"
-    },
-    {
-      "rank": 846,
-      "rating": 2010.45,
-      "name": "Gatrra"
-    },
-    {
-      "rank": 847,
+      "rank": 869,
       "rating": 2010.224,
       "name": "みゅう"
     },
     {
-      "rank": 848,
+      "rank": 870,
+      "rating": 2010.166,
+      "name": "James"
+    },
+    {
+      "rank": 871,
+      "rating": 2010.164,
+      "name": "Mott"
+    },
+    {
+      "rank": 872,
       "rating": 2010.132,
       "name": "ナショナル"
     },
     {
-      "rank": 849,
-      "rating": 2010.012,
-      "name": "kenneth"
+      "rank": 873,
+      "rating": 2010.023,
+      "name": "じょあ"
     },
     {
-      "rank": 850,
-      "rating": 2009.977,
-      "name": "まだ ツボミ"
+      "rank": 874,
+      "rating": 2010.005,
+      "name": "ミーナ"
     },
     {
-      "rank": 850,
-      "rating": 2009.977,
-      "name": "flyste"
-    },
-    {
-      "rank": 852,
-      "rating": 2009.955,
-      "name": "1／8192"
-    },
-    {
-      "rank": 853,
+      "rank": 875,
       "rating": 2009.907,
       "name": "Snom"
     },
     {
-      "rank": 854,
+      "rank": 876,
+      "rating": 2009.868,
+      "name": "K.ミュラー"
+    },
+    {
+      "rank": 877,
+      "rating": 2009.8,
+      "name": "Leona"
+    },
+    {
+      "rank": 878,
       "rating": 2009.738,
       "name": "Alfonso"
     },
     {
-      "rank": 855,
-      "rating": 2009.712,
-      "name": "Josemi"
+      "rank": 879,
+      "rating": 2009.711,
+      "name": "Mari"
     },
     {
-      "rank": 856,
+      "rank": 880,
+      "rating": 2009.674,
+      "name": "ようじよ"
+    },
+    {
+      "rank": 881,
       "rating": 2009.616,
       "name": "Big Malta"
     },
     {
-      "rank": 857,
-      "rating": 2009.467,
-      "name": "ゲオルグ"
+      "rank": 882,
+      "rating": 2009.606,
+      "name": "ルーナ"
     },
     {
-      "rank": 858,
+      "rank": 883,
+      "rating": 2009.549,
+      "name": "TOMO"
+    },
+    {
+      "rank": 884,
       "rating": 2009.438,
       "name": "Lusca"
     },
     {
-      "rank": 859,
+      "rank": 885,
+      "rating": 2009.382,
+      "name": "トレーナー"
+    },
+    {
+      "rank": 886,
       "rating": 2009.33,
       "name": "Benjigallade"
     },
     {
-      "rank": 860,
-      "rating": 2009.225,
-      "name": "Lactosi"
+      "rank": 887,
+      "rating": 2009.306,
+      "name": "セリューぽこ"
     },
     {
-      "rank": 861,
-      "rating": 2009.215,
-      "name": "モリアオ"
+      "rank": 888,
+      "rating": 2009.183,
+      "name": "ごりわく"
     },
     {
-      "rank": 862,
+      "rank": 889,
       "rating": 2009.14,
       "name": "スカーレット"
     },
     {
-      "rank": 863,
-      "rating": 2009.093,
-      "name": "harshrana"
+      "rank": 890,
+      "rating": 2009.105,
+      "name": "こみさん"
     },
     {
-      "rank": 864,
+      "rank": 891,
+      "rating": 2009.101,
+      "name": "UNION"
+    },
+    {
+      "rank": 892,
       "rating": 2009.077,
       "name": "mattivik"
     },
     {
-      "rank": 865,
-      "rating": 2008.874,
-      "name": "Grueben"
+      "rank": 893,
+      "rating": 2009.062,
+      "name": "りたっち"
     },
     {
-      "rank": 866,
-      "rating": 2008.79,
-      "name": "OLDHAM"
+      "rank": 894,
+      "rating": 2008.94,
+      "name": "Rabbyt"
     },
     {
-      "rank": 867,
-      "rating": 2008.665,
-      "name": "えるふぅぅん"
+      "rank": 895,
+      "rating": 2008.764,
+      "name": "Jason"
     },
     {
-      "rank": 868,
+      "rank": 896,
+      "rating": 2008.736,
+      "name": "つる"
+    },
+    {
+      "rank": 897,
+      "rating": 2008.713,
+      "name": "风妖精侠qx"
+    },
+    {
+      "rank": 898,
       "rating": 2008.621,
       "name": "kurake"
     },
     {
-      "rank": 869,
+      "rank": 899,
       "rating": 2008.562,
       "name": "あいてめせん"
     },
     {
-      "rank": 870,
+      "rank": 900,
       "rating": 2008.548,
       "name": "Mel's"
     },
     {
-      "rank": 871,
+      "rank": 901,
+      "rating": 2008.542,
+      "name": "Cage"
+    },
+    {
+      "rank": 902,
       "rating": 2008.498,
       "name": "おのき"
     },
     {
-      "rank": 872,
+      "rank": 903,
       "rating": 2008.485,
       "name": "ラン"
     },
     {
-      "rank": 873,
-      "rating": 2008.424,
-      "name": "Blonic"
+      "rank": 904,
+      "rating": 2008.458,
+      "name": "ゆきみうさぎ"
     },
     {
-      "rank": 874,
+      "rank": 905,
+      "rating": 2008.423,
+      "name": "トレーナー"
+    },
+    {
+      "rank": 906,
       "rating": 2008.344,
       "name": "うみ"
     },
     {
-      "rank": 875,
-      "rating": 2008.298,
-      "name": "W"
-    },
-    {
-      "rank": 876,
-      "rating": 2008.25,
-      "name": "かのは"
-    },
-    {
-      "rank": 877,
+      "rank": 907,
       "rating": 2008.222,
       "name": "CT_BINO"
     },
     {
-      "rank": 878,
-      "rating": 2007.939,
-      "name": "Cish"
+      "rank": 908,
+      "rating": 2007.926,
+      "name": "이양반"
     },
     {
-      "rank": 879,
-      "rating": 2007.936,
-      "name": "snik"
-    },
-    {
-      "rank": 880,
-      "rating": 2007.838,
-      "name": "ミキコ"
-    },
-    {
-      "rank": 881,
+      "rank": 909,
       "rating": 2007.827,
       "name": "ディーナ"
     },
     {
-      "rank": 882,
-      "rating": 2007.427,
-      "name": "ゆうた"
+      "rank": 910,
+      "rating": 2007.821,
+      "name": "Hinchy"
     },
     {
-      "rank": 883,
+      "rank": 911,
+      "rating": 2007.561,
+      "name": "Quinlan"
+    },
+    {
+      "rank": 912,
+      "rating": 2007.532,
+      "name": "トレーナー"
+    },
+    {
+      "rank": 913,
+      "rating": 2007.439,
+      "name": "Zardines"
+    },
+    {
+      "rank": 914,
+      "rating": 2007.412,
+      "name": "宋美龄"
+    },
+    {
+      "rank": 915,
       "rating": 2007.355,
       "name": "ふうらん"
     },
     {
-      "rank": 884,
-      "rating": 2007.343,
-      "name": "ラン"
+      "rank": 916,
+      "rating": 2007.142,
+      "name": "ムク"
     },
     {
-      "rank": 885,
-      "rating": 2007.277,
-      "name": "Goldenboy"
+      "rank": 917,
+      "rating": 2006.723,
+      "name": "なんか"
     },
     {
-      "rank": 886,
-      "rating": 2007.251,
-      "name": "Jason"
-    },
-    {
-      "rank": 887,
-      "rating": 2007.203,
-      "name": "モヨ"
-    },
-    {
-      "rank": 888,
-      "rating": 2007.192,
-      "name": "トレーナー"
-    },
-    {
-      "rank": 889,
-      "rating": 2007.044,
-      "name": "梓"
-    },
-    {
-      "rank": 890,
-      "rating": 2006.89,
-      "name": "Spring"
-    },
-    {
-      "rank": 891,
-      "rating": 2006.885,
-      "name": "ももかわ"
-    },
-    {
-      "rank": 892,
-      "rating": 2006.652,
-      "name": "TylerDark"
-    },
-    {
-      "rank": 893,
+      "rank": 918,
       "rating": 2006.615,
       "name": "てんこ"
     },
     {
-      "rank": 894,
+      "rank": 919,
       "rating": 2006.573,
       "name": "Florian"
     },
     {
-      "rank": 895,
+      "rank": 920,
+      "rating": 2006.56,
+      "name": "LawrenceVGC"
+    },
+    {
+      "rank": 921,
+      "rating": 2006.53,
+      "name": "ステラ"
+    },
+    {
+      "rank": 922,
       "rating": 2006.484,
       "name": "33"
     },
     {
-      "rank": 896,
-      "rating": 2006.477,
-      "name": "Padilla"
+      "rank": 923,
+      "rating": 2006.44,
+      "name": "Azulite"
     },
     {
-      "rank": 897,
-      "rating": 2006.38,
-      "name": "kk"
+      "rank": 924,
+      "rating": 2006.379,
+      "name": "YRN Feel me"
     },
     {
-      "rank": 898,
-      "rating": 2006.246,
-      "name": "QrdeMac"
+      "rank": 925,
+      "rating": 2006.343,
+      "name": "どにゃんこ"
     },
     {
-      "rank": 899,
-      "rating": 2006.124,
-      "name": "のぶれん"
+      "rank": 926,
+      "rating": 2006.267,
+      "name": "트레이너"
     },
     {
-      "rank": 900,
+      "rank": 927,
       "rating": 2006.043,
       "name": "Tano"
     },
     {
-      "rank": 901,
-      "rating": 2005.939,
-      "name": "Marlox"
+      "rank": 928,
+      "rating": 2005.936,
+      "name": "くろ"
     },
     {
-      "rank": 902,
-      "rating": 2005.905,
-      "name": "ロック"
-    },
-    {
-      "rank": 903,
+      "rank": 929,
       "rating": 2005.777,
       "name": "Rahzar"
     },
     {
-      "rank": 904,
-      "rating": 2005.724,
-      "name": "트레이너"
-    },
-    {
-      "rank": 905,
+      "rank": 930,
       "rating": 2005.667,
       "name": "Xamer"
     },
     {
-      "rank": 906,
-      "rating": 2005.619,
-      "name": "ユウイチ"
-    },
-    {
-      "rank": 907,
+      "rank": 931,
       "rating": 2005.578,
       "name": "Lucky_Panoly"
     },
     {
-      "rank": 908,
+      "rank": 932,
       "rating": 2005.522,
       "name": "Sylvester"
     },
     {
-      "rank": 909,
+      "rank": 933,
       "rating": 2005.481,
       "name": "えみつき"
     },
     {
-      "rank": 910,
+      "rank": 934,
       "rating": 2005.447,
       "name": "Trevor"
     },
     {
-      "rank": 911,
-      "rating": 2005.271,
-      "name": "りんご"
+      "rank": 935,
+      "rating": 2005.427,
+      "name": "ぼんごれ"
     },
     {
-      "rank": 912,
-      "rating": 2005.183,
-      "name": "李敢敢"
+      "rank": 936,
+      "rating": 2005.236,
+      "name": "好想訓教"
     },
     {
-      "rank": 913,
-      "rating": 2005.018,
-      "name": "リョウマ"
+      "rank": 937,
+      "rating": 2005.166,
+      "name": "Buccio"
     },
     {
-      "rank": 914,
+      "rank": 938,
+      "rating": 2005.02,
+      "name": "JoiN"
+    },
+    {
+      "rank": 939,
       "rating": 2004.972,
       "name": "Gold"
     },
     {
-      "rank": 915,
+      "rank": 940,
       "rating": 2004.955,
       "name": "Quoge"
     },
     {
-      "rank": 916,
+      "rank": 941,
       "rating": 2004.781,
       "name": "Merijn"
     },
     {
-      "rank": 917,
+      "rank": 942,
       "rating": 2004.675,
       "name": "そうしかん"
     },
     {
-      "rank": 918,
-      "rating": 2004.507,
-      "name": "Blackfish20"
+      "rank": 943,
+      "rating": 2004.527,
+      "name": "White"
     },
     {
-      "rank": 919,
-      "rating": 2004.375,
-      "name": "MーBenz"
+      "rank": 944,
+      "rating": 2004.399,
+      "name": "かつみ"
     },
     {
-      "rank": 920,
+      "rank": 945,
       "rating": 2004.362,
       "name": "レシラム"
     },
     {
-      "rank": 921,
-      "rating": 2004.298,
-      "name": "Shin"
-    },
-    {
-      "rank": 922,
+      "rank": 946,
       "rating": 2004.294,
       "name": "DrRadical"
     },
     {
-      "rank": 923,
+      "rank": 947,
       "rating": 2004.22,
       "name": "Francis"
     },
     {
-      "rank": 924,
-      "rating": 2004.166,
-      "name": "Brax"
+      "rank": 948,
+      "rating": 2004.103,
+      "name": "The Donut"
     },
     {
-      "rank": 925,
-      "rating": 2003.992,
-      "name": "timkyll"
+      "rank": 949,
+      "rating": 2004.069,
+      "name": "Alex"
     },
     {
-      "rank": 926,
-      "rating": 2003.991,
-      "name": "K.ミュラー"
-    },
-    {
-      "rank": 927,
-      "rating": 2003.97,
-      "name": "我可是很強的"
-    },
-    {
-      "rank": 928,
+      "rank": 950,
       "rating": 2003.962,
       "name": "Michael"
     },
     {
-      "rank": 929,
-      "rating": 2003.888,
-      "name": "Freshmanyas"
+      "rank": 951,
+      "rating": 2003.775,
+      "name": "Ethanol"
     },
     {
-      "rank": 930,
+      "rank": 952,
       "rating": 2003.754,
       "name": "Ansko2000"
     },
     {
-      "rank": 931,
+      "rank": 953,
+      "rating": 2003.687,
+      "name": "Gonsa"
+    },
+    {
+      "rank": 954,
       "rating": 2003.668,
       "name": "げん"
     },
     {
-      "rank": 932,
-      "rating": 2003.459,
-      "name": "장산범"
+      "rank": 955,
+      "rating": 2003.616,
+      "name": "WeAreToast"
     },
     {
-      "rank": 933,
-      "rating": 2003.395,
-      "name": "Buccio"
+      "rank": 956,
+      "rating": 2003.589,
+      "name": "セラス"
     },
     {
-      "rank": 934,
-      "rating": 2003.393,
-      "name": "こん"
+      "rank": 957,
+      "rating": 2003.574,
+      "name": "记录指针"
     },
     {
-      "rank": 935,
-      "rating": 2003.281,
-      "name": "Dani"
+      "rank": 958,
+      "rating": 2003.477,
+      "name": "耿鬼"
     },
     {
-      "rank": 936,
+      "rank": 959,
+      "rating": 2003.446,
+      "name": "Skipper"
+    },
+    {
+      "rank": 960,
+      "rating": 2003.367,
+      "name": "id"
+    },
+    {
+      "rank": 961,
+      "rating": 2003.302,
+      "name": "がいねん"
+    },
+    {
+      "rank": 962,
       "rating": 2003.255,
       "name": "Pipe TR - TG"
     },
     {
-      "rank": 937,
-      "rating": 2003.062,
-      "name": "Pelluhue"
+      "rank": 963,
+      "rating": 2003.249,
+      "name": "メガウツドン"
     },
     {
-      "rank": 938,
-      "rating": 2003.027,
-      "name": "しぐれに"
+      "rank": 964,
+      "rating": 2003.043,
+      "name": "nn"
     },
     {
-      "rank": 939,
+      "rank": 965,
+      "rating": 2003.006,
+      "name": "うるふ"
+    },
+    {
+      "rank": 966,
+      "rating": 2002.952,
+      "name": "まさな"
+    },
+    {
+      "rank": 967,
       "rating": 2002.934,
       "name": "xeno"
     },
     {
-      "rank": 940,
-      "rating": 2002.884,
-      "name": "tyrathect"
-    },
-    {
-      "rank": 941,
+      "rank": 968,
       "rating": 2002.86,
       "name": "flashlight"
     },
     {
-      "rank": 941,
-      "rating": 2002.86,
-      "name": "ウッチー"
+      "rank": 969,
+      "rating": 2002.855,
+      "name": "シュウ"
     },
     {
-      "rank": 943,
+      "rank": 970,
       "rating": 2002.843,
       "name": "ちゃあじ"
     },
     {
-      "rank": 944,
+      "rank": 971,
       "rating": 2002.814,
       "name": "ぱりす"
     },
     {
-      "rank": 945,
-      "rating": 2002.786,
-      "name": "Sheclan"
+      "rank": 972,
+      "rating": 2002.705,
+      "name": "ふー*"
     },
     {
-      "rank": 946,
-      "rating": 2002.753,
-      "name": "露娜比亚"
+      "rank": 973,
+      "rating": 2002.703,
+      "name": "ちゃんた"
     },
     {
-      "rank": 947,
+      "rank": 974,
+      "rating": 2002.673,
+      "name": "ロサ"
+    },
+    {
+      "rank": 975,
       "rating": 2002.636,
       "name": "John"
     },
     {
-      "rank": 948,
+      "rank": 976,
+      "rating": 2002.623,
+      "name": "Toilailee"
+    },
+    {
+      "rank": 977,
       "rating": 2002.611,
       "name": "オーベル"
     },
     {
-      "rank": 949,
-      "rating": 2002.478,
-      "name": "Azelle"
+      "rank": 978,
+      "rating": 2002.562,
+      "name": "てら"
     },
     {
-      "rank": 950,
+      "rank": 979,
       "rating": 2002.406,
       "name": "Okan"
     },
     {
-      "rank": 951,
-      "rating": 2002.316,
-      "name": "K8"
-    },
-    {
-      "rank": 952,
-      "rating": 2002.26,
-      "name": "eto:re"
-    },
-    {
-      "rank": 953,
+      "rank": 980,
       "rating": 2002.259,
       "name": "panda"
     },
     {
-      "rank": 954,
+      "rank": 981,
+      "rating": 2002.256,
+      "name": "まさのり"
+    },
+    {
+      "rank": 982,
       "rating": 2002.251,
       "name": "Rasty"
     },
     {
-      "rank": 955,
+      "rank": 983,
       "rating": 2002.239,
       "name": "たまっちゃん"
     },
     {
-      "rank": 956,
-      "rating": 2002.215,
-      "name": "Intelutions"
+      "rank": 984,
+      "rating": 2002.083,
+      "name": "Jé_"
     },
     {
-      "rank": 957,
-      "rating": 2002.151,
-      "name": "えんま86"
+      "rank": 985,
+      "rating": 2002.025,
+      "name": "ちゃま"
     },
     {
-      "rank": 958,
+      "rank": 986,
+      "rating": 2002.009,
+      "name": "这名字不正经"
+    },
+    {
+      "rank": 987,
+      "rating": 2002.005,
+      "name": "シサイ"
+    },
+    {
+      "rank": 988,
       "rating": 2001.975,
       "name": "斧乃木余接"
     },
     {
-      "rank": 959,
-      "rating": 2001.874,
-      "name": "∞"
+      "rank": 989,
+      "rating": 2001.945,
+      "name": "コウ"
     },
     {
-      "rank": 960,
-      "rating": 2001.798,
-      "name": "dartsvgc"
+      "rank": 990,
+      "rating": 2001.892,
+      "name": "ベキえもん"
     },
     {
-      "rank": 961,
-      "rating": 2001.668,
+      "rank": 991,
+      "rating": 2001.887,
+      "name": "よぴこ"
+    },
+    {
+      "rank": 992,
+      "rating": 2001.68,
+      "name": "Rael"
+    },
+    {
+      "rank": 993,
+      "rating": 2001.609,
+      "name": "Pabcif"
+    },
+    {
+      "rank": 994,
+      "rating": 2001.443,
+      "name": "あの"
+    },
+    {
+      "rank": 995,
+      "rating": 2001.37,
       "name": "ちぃな"
     },
     {
-      "rank": 962,
-      "rating": 2001.545,
-      "name": "かにぱん"
+      "rank": 996,
+      "rating": 2001.354,
+      "name": "かみそり"
     },
     {
-      "rank": 963,
-      "rating": 2001.466,
-      "name": "aki"
+      "rank": 997,
+      "rating": 2001.305,
+      "name": "ぶんば"
     },
     {
-      "rank": 964,
-      "rating": 2001.265,
-      "name": "JON"
-    },
-    {
-      "rank": 965,
+      "rank": 998,
       "rating": 2001.238,
       "name": "Lorcy"
     },
     {
-      "rank": 966,
-      "rating": 2000.986,
-      "name": "ぼんごれ"
-    },
-    {
-      "rank": 967,
-      "rating": 2000.967,
-      "name": "Ray"
-    },
-    {
-      "rank": 968,
+      "rank": 999,
       "rating": 2000.928,
       "name": "りょた"
     },
     {
-      "rank": 969,
-      "rating": 2000.899,
-      "name": "Dkhoi3005"
-    },
-    {
-      "rank": 970,
-      "rating": 2000.73,
-      "name": "Cap"
-    },
-    {
-      "rank": 971,
-      "rating": 2000.669,
-      "name": "Zylnn"
-    },
-    {
-      "rank": 972,
-      "rating": 2000.62,
-      "name": "서머"
-    },
-    {
-      "rank": 973,
-      "rating": 2000.612,
-      "name": "けんと"
-    },
-    {
-      "rank": 974,
-      "rating": 2000.572,
-      "name": "Sonnie"
-    },
-    {
-      "rank": 975,
-      "rating": 2000.067,
-      "name": "ゆきみうさぎ"
-    },
-    {
-      "rank": 976,
-      "rating": 2000.05,
-      "name": "ゲキガリもり"
-    },
-    {
-      "rank": 977,
-      "rating": 2000.014,
-      "name": "アマネ"
-    },
-    {
-      "rank": 978,
-      "rating": 1999.908,
-      "name": "Charlie"
-    },
-    {
-      "rank": 979,
-      "rating": 1999.847,
-      "name": "Shining M"
-    },
-    {
-      "rank": 980,
-      "rating": 1999.835,
-      "name": "喆哥"
-    },
-    {
-      "rank": 981,
-      "rating": 1999.8,
-      "name": "Reggierockem"
-    },
-    {
-      "rank": 982,
-      "rating": 1999.262,
-      "name": "Salcense"
-    },
-    {
-      "rank": 983,
-      "rating": 1999.243,
-      "name": "Toffa"
-    },
-    {
-      "rank": 984,
-      "rating": 1998.645,
-      "name": "Choci"
-    },
-    {
-      "rank": 985,
-      "rating": 1998.557,
-      "name": "Gus"
-    },
-    {
-      "rank": 986,
-      "rating": 1998.519,
-      "name": "月见山蔻蔻龙"
-    },
-    {
-      "rank": 987,
-      "rating": 1998.51,
-      "name": "LEO★SSQ"
-    },
-    {
-      "rank": 988,
-      "rating": 1998.493,
-      "name": "Igotmilkbaby"
-    },
-    {
-      "rank": 989,
-      "rating": 1998.466,
-      "name": "Jackyya"
-    },
-    {
-      "rank": 990,
-      "rating": 1998.412,
-      "name": "テテフ"
-    },
-    {
-      "rank": 991,
-      "rating": 1998.022,
-      "name": "飛衛"
-    },
-    {
-      "rank": 992,
-      "rating": 1997.929,
-      "name": "Fauss"
-    },
-    {
-      "rank": 993,
-      "rating": 1997.886,
-      "name": "retraC"
-    },
-    {
-      "rank": 994,
-      "rating": 1997.817,
-      "name": "LiamJ VGC!"
-    },
-    {
-      "rank": 995,
-      "rating": 1997.767,
-      "name": "BikerOEagle"
-    },
-    {
-      "rank": 996,
-      "rating": 1997.671,
-      "name": "みなみん"
-    },
-    {
-      "rank": 997,
-      "rating": 1997.664,
-      "name": "pkq"
-    },
-    {
-      "rank": 998,
-      "rating": 1997.138,
-      "name": "Molly"
-    },
-    {
-      "rank": 999,
-      "rating": 1997,
-      "name": "lelouchswag"
-    },
-    {
       "rank": 1000,
-      "rating": 1996.951,
-      "name": "제발급소!!"
+      "rating": 2000.892,
+      "name": "ゆうや"
     }
   ],
   "entries": {
