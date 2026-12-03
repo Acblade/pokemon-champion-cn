@@ -13,7 +13,7 @@ const GAMEWITH_URL_BY_RULE: Record<string, string> = {
   '1': 'https://gamewith.jp/pokemon-champions/558230',
   '2': 'https://gamewith.jp/pokemon-champions/555373',
 }
-const TARGET_SEASONS = (process.env.CHAMPS_SEASONS ?? process.env.CHAMPS_SEASON ?? '1,2,3,4,5,6,7,8')
+const TARGET_SEASONS = (process.env.CHAMPS_SEASONS ?? process.env.CHAMPS_SEASON ?? '1,2,3,4,5,6,7,8,9')
   .split(',')
   .map(value => value.trim())
   .filter(Boolean)
@@ -55,6 +55,7 @@ const FORM_OVERRIDES: Record<string, string> = {
   '0503-01': 'samurotthisui',
   '0571-01': 'zoroarkhisui',
   '0618-01': 'stunfiskgalar',
+  '0658-01': 'greninjabond',
   '0666-18': 'vivillon',
   '0670-05': 'floetteeternal',
   '0678-01': 'meowsticf',
@@ -69,9 +70,12 @@ const FORM_OVERRIDES: Record<string, string> = {
   '0849-01': 'toxtricitylowkey',
   '0876-01': 'indeedeef',
   '0902-01': 'basculegionf',
+  '0925-01': 'maushold',
   '0931-01': 'squawkabillyblue',
   '0931-02': 'squawkabillyyellow',
   '0931-03': 'squawkabillywhite',
+  '0978-01': 'tatsugiridroopy',
+  '0978-02': 'tatsugiristretchy',
 }
 
 const GAMEWITH_FORM_KEY_OVERRIDES: Record<string, string> = {
@@ -179,7 +183,7 @@ type UsageDataset = {
   trainerTop300Cutoff?: number
   trainerTop1000Cutoff?: number
   format: string
-  regulation: 'M-A' | 'M-B' | 'M-C'
+  regulation: 'M-A' | 'M-B' | 'M-C' | 'M-D'
   battle: 'Doubles' | 'Singles'
   season: string
   rule: string
@@ -289,8 +293,8 @@ function loadGeneratedItems() {
   return new Map(items.map(item => [item.id, item]))
 }
 
-function regulationForSeason(season: string): 'M-A' | 'M-B' | 'M-C' {
-  const regulationBySeason: Record<string, 'M-A' | 'M-B' | 'M-C'> = {
+function regulationForSeason(season: string): 'M-A' | 'M-B' | 'M-C' | 'M-D' {
+  const regulationBySeason: Record<string, 'M-A' | 'M-B' | 'M-C' | 'M-D'> = {
     '1': 'M-A',
     '2': 'M-A',
     '3': 'M-B',
@@ -299,6 +303,7 @@ function regulationForSeason(season: string): 'M-A' | 'M-B' | 'M-C' {
     '6': 'M-C',
     '7': 'M-C',
     '8': 'M-C',
+    '9': 'M-D',
   }
   const regulation = regulationBySeason[season]
   if (!regulation) throw new Error(`No regulation mapping configured for Champions season ${season}`)

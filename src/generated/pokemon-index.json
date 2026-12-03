@@ -5444,6 +5444,101 @@
     ]
   },
   {
+    "id": "grumpig",
+    "num": 326,
+    "zh": "噗噗猪",
+    "name": "Grumpig",
+    "pinyin": "pupuzhu",
+    "initials": "ppz",
+    "slugVariants": [
+      "噗噗猪",
+      "grumpig",
+      "pupuzhu"
+    ],
+    "baseSpeciesName": "Grumpig",
+    "baseSpeciesId": "grumpig",
+    "types": [
+      "Psychic"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "thickfat",
+        "en": "Thick Fat",
+        "zh": "厚脂肪"
+      },
+      {
+        "id": "owntempo",
+        "en": "Own Tempo",
+        "zh": "我行我素"
+      },
+      {
+        "id": "gluttony",
+        "en": "Gluttony",
+        "zh": "贪吃鬼"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 45,
+      "def": 65,
+      "spa": 90,
+      "spd": 110,
+      "spe": 80
+    },
+    "bst": 470,
+    "searchKeys": [
+      "噗噗猪",
+      "grumpig",
+      "pupuzhu",
+      "ppz"
+    ]
+  },
+  {
+    "id": "flygon",
+    "num": 330,
+    "zh": "沙漠蜻蜓",
+    "name": "Flygon",
+    "pinyin": "shamoqingting",
+    "initials": "smqt",
+    "slugVariants": [
+      "沙漠蜻蜓",
+      "flygon",
+      "shamoqingting"
+    ],
+    "baseSpeciesName": "Flygon",
+    "baseSpeciesId": "flygon",
+    "types": [
+      "Ground",
+      "Dragon"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "levitate",
+        "en": "Levitate",
+        "zh": "飘浮"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 80,
+      "spa": 80,
+      "spd": 80,
+      "spe": 100
+    },
+    "bst": 520,
+    "searchKeys": [
+      "沙漠蜻蜓",
+      "flygon",
+      "shamoqingting",
+      "smqt"
+    ]
+  },
+  {
     "id": "altaria",
     "num": 334,
     "zh": "七夕青鸟",
@@ -5532,6 +5627,100 @@
       "altariamega",
       "qixiqingniao",
       "qxqn"
+    ]
+  },
+  {
+    "id": "zangoose",
+    "num": 335,
+    "zh": "猫鼬斩",
+    "name": "Zangoose",
+    "pinyin": "maoyouzhan",
+    "initials": "myz",
+    "slugVariants": [
+      "猫鼬斩",
+      "zangoose",
+      "maoyouzhan"
+    ],
+    "baseSpeciesName": "Zangoose",
+    "baseSpeciesId": "zangoose",
+    "types": [
+      "Normal"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "immunity",
+        "en": "Immunity",
+        "zh": "免疫"
+      },
+      {
+        "id": "toxicboost",
+        "en": "Toxic Boost",
+        "zh": "中毒激升"
+      }
+    ],
+    "baseStats": {
+      "hp": 73,
+      "atk": 115,
+      "def": 60,
+      "spa": 60,
+      "spd": 60,
+      "spe": 90
+    },
+    "bst": 458,
+    "searchKeys": [
+      "猫鼬斩",
+      "zangoose",
+      "maoyouzhan",
+      "myz"
+    ]
+  },
+  {
+    "id": "seviper",
+    "num": 336,
+    "zh": "饭匙蛇",
+    "name": "Seviper",
+    "pinyin": "fanchishe",
+    "initials": "fcs",
+    "slugVariants": [
+      "饭匙蛇",
+      "seviper",
+      "fanchishe"
+    ],
+    "baseSpeciesName": "Seviper",
+    "baseSpeciesId": "seviper",
+    "types": [
+      "Poison"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "shedskin",
+        "en": "Shed Skin",
+        "zh": "蜕皮"
+      },
+      {
+        "id": "infiltrator",
+        "en": "Infiltrator",
+        "zh": "穿透"
+      }
+    ],
+    "baseStats": {
+      "hp": 73,
+      "atk": 100,
+      "def": 60,
+      "spa": 100,
+      "spd": 60,
+      "spe": 65
+    },
+    "bst": 458,
+    "searchKeys": [
+      "饭匙蛇",
+      "seviper",
+      "fanchishe",
+      "fcs"
     ]
   },
   {
@@ -5626,6 +5815,53 @@
       "castform",
       "piaofupaopao",
       "pfpp"
+    ]
+  },
+  {
+    "id": "kecleon",
+    "num": 352,
+    "zh": "变隐龙",
+    "name": "Kecleon",
+    "pinyin": "bianyinlong",
+    "initials": "byl",
+    "slugVariants": [
+      "变隐龙",
+      "kecleon",
+      "bianyinlong"
+    ],
+    "baseSpeciesName": "Kecleon",
+    "baseSpeciesId": "kecleon",
+    "types": [
+      "Normal"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "colorchange",
+        "en": "Color Change",
+        "zh": "变色"
+      },
+      {
+        "id": "protean",
+        "en": "Protean",
+        "zh": "变幻自如"
+      }
+    ],
+    "baseStats": {
+      "hp": 60,
+      "atk": 90,
+      "def": 70,
+      "spa": 60,
+      "spd": 120,
+      "spe": 40
+    },
+    "bst": 440,
+    "searchKeys": [
+      "变隐龙",
+      "kecleon",
+      "bianyinlong",
+      "byl"
     ]
   },
   {
@@ -6218,6 +6454,319 @@
       "metagrossmega",
       "jujinguai",
       "jjg"
+    ]
+  },
+  {
+    "id": "regirock",
+    "num": 377,
+    "zh": "雷吉洛克",
+    "name": "Regirock",
+    "pinyin": "leijiluoke",
+    "initials": "ljlk",
+    "slugVariants": [
+      "雷吉洛克",
+      "regirock",
+      "leijiluoke"
+    ],
+    "baseSpeciesName": "Regirock",
+    "baseSpeciesId": "regirock",
+    "types": [
+      "Rock"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "clearbody",
+        "en": "Clear Body",
+        "zh": "恒净之躯"
+      },
+      {
+        "id": "sturdy",
+        "en": "Sturdy",
+        "zh": "结实"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 200,
+      "spa": 50,
+      "spd": 100,
+      "spe": 50
+    },
+    "bst": 580,
+    "searchKeys": [
+      "雷吉洛克",
+      "regirock",
+      "leijiluoke",
+      "ljlk"
+    ]
+  },
+  {
+    "id": "regice",
+    "num": 378,
+    "zh": "雷吉艾斯",
+    "name": "Regice",
+    "pinyin": "leijiaisi",
+    "initials": "ljas",
+    "slugVariants": [
+      "雷吉艾斯",
+      "regice",
+      "leijiaisi"
+    ],
+    "baseSpeciesName": "Regice",
+    "baseSpeciesId": "regice",
+    "types": [
+      "Ice"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "clearbody",
+        "en": "Clear Body",
+        "zh": "恒净之躯"
+      },
+      {
+        "id": "icebody",
+        "en": "Ice Body",
+        "zh": "冰冻之躯"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 50,
+      "def": 100,
+      "spa": 100,
+      "spd": 200,
+      "spe": 50
+    },
+    "bst": 580,
+    "searchKeys": [
+      "雷吉艾斯",
+      "regice",
+      "leijiaisi",
+      "ljas"
+    ]
+  },
+  {
+    "id": "registeel",
+    "num": 379,
+    "zh": "雷吉斯奇鲁",
+    "name": "Registeel",
+    "pinyin": "leijisiqilu",
+    "initials": "ljsql",
+    "slugVariants": [
+      "雷吉斯奇鲁",
+      "registeel",
+      "leijisiqilu"
+    ],
+    "baseSpeciesName": "Registeel",
+    "baseSpeciesId": "registeel",
+    "types": [
+      "Steel"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "clearbody",
+        "en": "Clear Body",
+        "zh": "恒净之躯"
+      },
+      {
+        "id": "lightmetal",
+        "en": "Light Metal",
+        "zh": "轻金属"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 75,
+      "def": 150,
+      "spa": 75,
+      "spd": 150,
+      "spe": 50
+    },
+    "bst": 580,
+    "searchKeys": [
+      "雷吉斯奇鲁",
+      "registeel",
+      "leijisiqilu",
+      "ljsql"
+    ]
+  },
+  {
+    "id": "latias",
+    "num": 380,
+    "zh": "拉帝亚斯",
+    "name": "Latias",
+    "pinyin": "ladiyasi",
+    "initials": "ldys",
+    "slugVariants": [
+      "拉帝亚斯",
+      "latias",
+      "ladiyasi"
+    ],
+    "baseSpeciesName": "Latias",
+    "baseSpeciesId": "latias",
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "tier": "OU",
+    "hasMega": true,
+    "abilities": [
+      {
+        "id": "levitate",
+        "en": "Levitate",
+        "zh": "飘浮"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 80,
+      "def": 90,
+      "spa": 110,
+      "spd": 130,
+      "spe": 110
+    },
+    "bst": 600,
+    "searchKeys": [
+      "拉帝亚斯",
+      "latias",
+      "ladiyasi",
+      "ldys"
+    ]
+  },
+  {
+    "id": "latiasmega",
+    "num": 380,
+    "zh": "拉帝亚斯",
+    "name": "Latias-Mega",
+    "pinyin": "ladiyasi",
+    "initials": "ldys",
+    "slugVariants": [
+      "拉帝亚斯",
+      "latiasmega",
+      "ladiyasi"
+    ],
+    "baseSpeciesName": "Latias",
+    "baseSpeciesId": "latias",
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "levitate",
+        "en": "Levitate",
+        "zh": "飘浮"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 120,
+      "spa": 140,
+      "spd": 150,
+      "spe": 110
+    },
+    "bst": 700,
+    "searchKeys": [
+      "拉帝亚斯",
+      "latiasmega",
+      "ladiyasi",
+      "ldys"
+    ]
+  },
+  {
+    "id": "latios",
+    "num": 381,
+    "zh": "拉帝欧斯",
+    "name": "Latios",
+    "pinyin": "ladiousi",
+    "initials": "ldos",
+    "slugVariants": [
+      "拉帝欧斯",
+      "latios",
+      "ladiousi"
+    ],
+    "baseSpeciesName": "Latios",
+    "baseSpeciesId": "latios",
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "tier": "OU",
+    "hasMega": true,
+    "abilities": [
+      {
+        "id": "levitate",
+        "en": "Levitate",
+        "zh": "飘浮"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 90,
+      "def": 80,
+      "spa": 130,
+      "spd": 110,
+      "spe": 110
+    },
+    "bst": 600,
+    "searchKeys": [
+      "拉帝欧斯",
+      "latios",
+      "ladiousi",
+      "ldos"
+    ]
+  },
+  {
+    "id": "latiosmega",
+    "num": 381,
+    "zh": "拉帝欧斯",
+    "name": "Latios-Mega",
+    "pinyin": "ladiousi",
+    "initials": "ldos",
+    "slugVariants": [
+      "拉帝欧斯",
+      "latiosmega",
+      "ladiousi"
+    ],
+    "baseSpeciesName": "Latios",
+    "baseSpeciesId": "latios",
+    "types": [
+      "Dragon",
+      "Psychic"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "levitate",
+        "en": "Levitate",
+        "zh": "飘浮"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 130,
+      "def": 100,
+      "spa": 160,
+      "spd": 120,
+      "spe": 110
+    },
+    "bst": 700,
+    "searchKeys": [
+      "拉帝欧斯",
+      "latiosmega",
+      "ladiousi",
+      "ldos"
     ]
   },
   {
@@ -7563,6 +8112,58 @@
     ]
   },
   {
+    "id": "porygonz",
+    "num": 474,
+    "zh": "多边兽乙型",
+    "name": "Porygon-Z",
+    "pinyin": "duobianshouyixing",
+    "initials": "dbsyx",
+    "slugVariants": [
+      "多边兽乙型",
+      "porygonz",
+      "duobianshouyixing"
+    ],
+    "baseSpeciesName": "Porygon-Z",
+    "baseSpeciesId": "porygonz",
+    "types": [
+      "Normal"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "adaptability",
+        "en": "Adaptability",
+        "zh": "适应力"
+      },
+      {
+        "id": "download",
+        "en": "Download",
+        "zh": "下载"
+      },
+      {
+        "id": "analytic",
+        "en": "Analytic",
+        "zh": "分析"
+      }
+    ],
+    "baseStats": {
+      "hp": 85,
+      "atk": 80,
+      "def": 70,
+      "spa": 135,
+      "spd": 75,
+      "spe": 90
+    },
+    "bst": 535,
+    "searchKeys": [
+      "多边兽乙型",
+      "porygonz",
+      "duobianshouyixing",
+      "dbsyx"
+    ]
+  },
+  {
     "id": "gallade",
     "num": 475,
     "zh": "艾路雷朵",
@@ -8005,6 +8606,139 @@
       "rotomwash",
       "luotuomu",
       "ltm"
+    ]
+  },
+  {
+    "id": "heatran",
+    "num": 485,
+    "zh": "席多蓝恩",
+    "name": "Heatran",
+    "pinyin": "xiduolanen",
+    "initials": "xdle",
+    "slugVariants": [
+      "席多蓝恩",
+      "heatran",
+      "xiduolanen"
+    ],
+    "baseSpeciesName": "Heatran",
+    "baseSpeciesId": "heatran",
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "tier": "OU",
+    "hasMega": true,
+    "abilities": [
+      {
+        "id": "flashfire",
+        "en": "Flash Fire",
+        "zh": "引火"
+      },
+      {
+        "id": "flamebody",
+        "en": "Flame Body",
+        "zh": "火焰之躯"
+      }
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 106,
+      "spa": 130,
+      "spd": 106,
+      "spe": 77
+    },
+    "bst": 600,
+    "searchKeys": [
+      "席多蓝恩",
+      "heatran",
+      "xiduolanen",
+      "xdle"
+    ]
+  },
+  {
+    "id": "heatranmega",
+    "num": 485,
+    "zh": "席多蓝恩",
+    "name": "Heatran-Mega",
+    "pinyin": "xiduolanen",
+    "initials": "xdle",
+    "slugVariants": [
+      "席多蓝恩",
+      "heatranmega",
+      "xiduolanen"
+    ],
+    "baseSpeciesName": "Heatran",
+    "baseSpeciesId": "heatran",
+    "types": [
+      "Fire",
+      "Steel"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "watercompaction",
+        "en": "Water Compaction",
+        "zh": "遇水凝固"
+      }
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 120,
+      "def": 106,
+      "spa": 175,
+      "spd": 141,
+      "spe": 67
+    },
+    "bst": 700,
+    "searchKeys": [
+      "席多蓝恩",
+      "heatranmega",
+      "xiduolanen",
+      "xdle"
+    ]
+  },
+  {
+    "id": "regigigas",
+    "num": 486,
+    "zh": "雷吉奇卡斯",
+    "name": "Regigigas",
+    "pinyin": "leijiqikasi",
+    "initials": "ljqks",
+    "slugVariants": [
+      "雷吉奇卡斯",
+      "regigigas",
+      "leijiqikasi"
+    ],
+    "baseSpeciesName": "Regigigas",
+    "baseSpeciesId": "regigigas",
+    "types": [
+      "Normal"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "slowstart",
+        "en": "Slow Start",
+        "zh": "慢启动"
+      }
+    ],
+    "baseStats": {
+      "hp": 110,
+      "atk": 160,
+      "def": 110,
+      "spa": 80,
+      "spd": 110,
+      "spe": 100
+    },
+    "bst": 670,
+    "searchKeys": [
+      "雷吉奇卡斯",
+      "regigigas",
+      "leijiqikasi",
+      "ljqks"
     ]
   },
   {
@@ -9642,6 +10376,48 @@
     ]
   },
   {
+    "id": "cryogonal",
+    "num": 615,
+    "zh": "几何雪花",
+    "name": "Cryogonal",
+    "pinyin": "jihexuehua",
+    "initials": "jhxh",
+    "slugVariants": [
+      "几何雪花",
+      "cryogonal",
+      "jihexuehua"
+    ],
+    "baseSpeciesName": "Cryogonal",
+    "baseSpeciesId": "cryogonal",
+    "types": [
+      "Ice"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "levitate",
+        "en": "Levitate",
+        "zh": "飘浮"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 50,
+      "def": 50,
+      "spa": 95,
+      "spd": 135,
+      "spe": 105
+    },
+    "bst": 515,
+    "searchKeys": [
+      "几何雪花",
+      "cryogonal",
+      "jihexuehua",
+      "jhxh"
+    ]
+  },
+  {
     "id": "stunfisk",
     "num": 618,
     "zh": "泥巴鱼",
@@ -9925,6 +10701,135 @@
     ]
   },
   {
+    "id": "cobalion",
+    "num": 638,
+    "zh": "勾帕路翁",
+    "name": "Cobalion",
+    "pinyin": "goupaluweng",
+    "initials": "gplw",
+    "slugVariants": [
+      "勾帕路翁",
+      "cobalion",
+      "goupaluweng"
+    ],
+    "baseSpeciesName": "Cobalion",
+    "baseSpeciesId": "cobalion",
+    "types": [
+      "Steel",
+      "Fighting"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "justified",
+        "en": "Justified",
+        "zh": "正义之心"
+      }
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 129,
+      "spa": 90,
+      "spd": 72,
+      "spe": 108
+    },
+    "bst": 580,
+    "searchKeys": [
+      "勾帕路翁",
+      "cobalion",
+      "goupaluweng",
+      "gplw"
+    ]
+  },
+  {
+    "id": "terrakion",
+    "num": 639,
+    "zh": "代拉基翁",
+    "name": "Terrakion",
+    "pinyin": "dailajiweng",
+    "initials": "dljw",
+    "slugVariants": [
+      "代拉基翁",
+      "terrakion",
+      "dailajiweng"
+    ],
+    "baseSpeciesName": "Terrakion",
+    "baseSpeciesId": "terrakion",
+    "types": [
+      "Rock",
+      "Fighting"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "justified",
+        "en": "Justified",
+        "zh": "正义之心"
+      }
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 129,
+      "def": 90,
+      "spa": 72,
+      "spd": 90,
+      "spe": 108
+    },
+    "bst": 580,
+    "searchKeys": [
+      "代拉基翁",
+      "terrakion",
+      "dailajiweng",
+      "dljw"
+    ]
+  },
+  {
+    "id": "virizion",
+    "num": 640,
+    "zh": "毕力吉翁",
+    "name": "Virizion",
+    "pinyin": "bilijiweng",
+    "initials": "bljw",
+    "slugVariants": [
+      "毕力吉翁",
+      "virizion",
+      "bilijiweng"
+    ],
+    "baseSpeciesName": "Virizion",
+    "baseSpeciesId": "virizion",
+    "types": [
+      "Grass",
+      "Fighting"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "justified",
+        "en": "Justified",
+        "zh": "正义之心"
+      }
+    ],
+    "baseStats": {
+      "hp": 91,
+      "atk": 90,
+      "def": 72,
+      "spa": 90,
+      "spd": 129,
+      "spe": 108
+    },
+    "bst": 580,
+    "searchKeys": [
+      "毕力吉翁",
+      "virizion",
+      "bilijiweng",
+      "bljw"
+    ]
+  },
+  {
     "id": "chesnaught",
     "num": 652,
     "zh": "布里卡隆",
@@ -10155,6 +11060,49 @@
     "searchKeys": [
       "甲贺忍蛙",
       "greninja",
+      "jiaherenwa",
+      "jhrw"
+    ]
+  },
+  {
+    "id": "greninjabond",
+    "num": 658,
+    "zh": "甲贺忍蛙",
+    "name": "Greninja-Bond",
+    "pinyin": "jiaherenwa",
+    "initials": "jhrw",
+    "slugVariants": [
+      "甲贺忍蛙",
+      "greninjabond",
+      "jiaherenwa"
+    ],
+    "baseSpeciesName": "Greninja",
+    "baseSpeciesId": "greninja",
+    "types": [
+      "Water",
+      "Dark"
+    ],
+    "tier": "UU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "battlebond",
+        "en": "Battle Bond",
+        "zh": "牵绊变身"
+      }
+    ],
+    "baseStats": {
+      "hp": 72,
+      "atk": 95,
+      "def": 67,
+      "spa": 103,
+      "spd": 71,
+      "spe": 122
+    },
+    "bst": 530,
+    "searchKeys": [
+      "甲贺忍蛙",
+      "greninjabond",
       "jiaherenwa",
       "jhrw"
     ]
@@ -14687,6 +15635,90 @@
     ]
   },
   {
+    "id": "regieleki",
+    "num": 894,
+    "zh": "雷吉艾勒奇",
+    "name": "Regieleki",
+    "pinyin": "leijiaileqi",
+    "initials": "ljalq",
+    "slugVariants": [
+      "雷吉艾勒奇",
+      "regieleki",
+      "leijiaileqi"
+    ],
+    "baseSpeciesName": "Regieleki",
+    "baseSpeciesId": "regieleki",
+    "types": [
+      "Electric"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "transistor",
+        "en": "Transistor",
+        "zh": "电晶体"
+      }
+    ],
+    "baseStats": {
+      "hp": 80,
+      "atk": 100,
+      "def": 50,
+      "spa": 100,
+      "spd": 50,
+      "spe": 200
+    },
+    "bst": 580,
+    "searchKeys": [
+      "雷吉艾勒奇",
+      "regieleki",
+      "leijiaileqi",
+      "ljalq"
+    ]
+  },
+  {
+    "id": "regidrago",
+    "num": 895,
+    "zh": "雷吉铎拉戈",
+    "name": "Regidrago",
+    "pinyin": "leijiduolage",
+    "initials": "ljdlg",
+    "slugVariants": [
+      "雷吉铎拉戈",
+      "regidrago",
+      "leijiduolage"
+    ],
+    "baseSpeciesName": "Regidrago",
+    "baseSpeciesId": "regidrago",
+    "types": [
+      "Dragon"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "dragonsmaw",
+        "en": "Dragon's Maw",
+        "zh": "龙颚"
+      }
+    ],
+    "baseStats": {
+      "hp": 200,
+      "atk": 100,
+      "def": 50,
+      "spa": 100,
+      "spd": 50,
+      "spe": 80
+    },
+    "bst": 580,
+    "searchKeys": [
+      "雷吉铎拉戈",
+      "regidrago",
+      "leijiduolage",
+      "ljdlg"
+    ]
+  },
+  {
     "id": "wyrdeer",
     "num": 899,
     "zh": "诡角鹿",
@@ -15766,6 +16798,59 @@
     ]
   },
   {
+    "id": "grafaiai",
+    "num": 945,
+    "zh": "涂标客",
+    "name": "Grafaiai",
+    "pinyin": "tubiaoke",
+    "initials": "tbk",
+    "slugVariants": [
+      "涂标客",
+      "grafaiai",
+      "tubiaoke"
+    ],
+    "baseSpeciesName": "Grafaiai",
+    "baseSpeciesId": "grafaiai",
+    "types": [
+      "Poison",
+      "Normal"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "unburden",
+        "en": "Unburden",
+        "zh": "轻装"
+      },
+      {
+        "id": "poisontouch",
+        "en": "Poison Touch",
+        "zh": "毒手"
+      },
+      {
+        "id": "prankster",
+        "en": "Prankster",
+        "zh": "恶作剧之心"
+      }
+    ],
+    "baseStats": {
+      "hp": 63,
+      "atk": 95,
+      "def": 65,
+      "spa": 80,
+      "spd": 72,
+      "spe": 110
+    },
+    "bst": 485,
+    "searchKeys": [
+      "涂标客",
+      "grafaiai",
+      "tubiaoke",
+      "tbk"
+    ]
+  },
+  {
     "id": "scovillain",
     "num": 952,
     "zh": "狠辣椒",
@@ -16191,6 +17276,384 @@
       "houndstone",
       "muyangquan",
       "myq"
+    ]
+  },
+  {
+    "id": "flamigo",
+    "num": 973,
+    "zh": "纏红鹤",
+    "name": "Flamigo",
+    "pinyin": "chanhonghe",
+    "initials": "chh",
+    "slugVariants": [
+      "纏红鹤",
+      "flamigo",
+      "chanhonghe"
+    ],
+    "baseSpeciesName": "Flamigo",
+    "baseSpeciesId": "flamigo",
+    "types": [
+      "Flying",
+      "Fighting"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "scrappy",
+        "en": "Scrappy",
+        "zh": "胆量"
+      },
+      {
+        "id": "tangledfeet",
+        "en": "Tangled Feet",
+        "zh": "蹒跚"
+      },
+      {
+        "id": "costar",
+        "en": "Costar",
+        "zh": "同台共演"
+      }
+    ],
+    "baseStats": {
+      "hp": 82,
+      "atk": 115,
+      "def": 74,
+      "spa": 75,
+      "spd": 64,
+      "spe": 90
+    },
+    "bst": 500,
+    "searchKeys": [
+      "纏红鹤",
+      "flamigo",
+      "chanhonghe",
+      "chh"
+    ]
+  },
+  {
+    "id": "dondozo",
+    "num": 977,
+    "zh": "吃吼霸",
+    "name": "Dondozo",
+    "pinyin": "chihouba",
+    "initials": "chb",
+    "slugVariants": [
+      "吃吼霸",
+      "dondozo",
+      "chihouba"
+    ],
+    "baseSpeciesName": "Dondozo",
+    "baseSpeciesId": "dondozo",
+    "types": [
+      "Water"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "unaware",
+        "en": "Unaware",
+        "zh": "纯朴"
+      },
+      {
+        "id": "oblivious",
+        "en": "Oblivious",
+        "zh": "迟钝"
+      },
+      {
+        "id": "waterveil",
+        "en": "Water Veil",
+        "zh": "水幕"
+      }
+    ],
+    "baseStats": {
+      "hp": 150,
+      "atk": 100,
+      "def": 115,
+      "spa": 65,
+      "spd": 65,
+      "spe": 35
+    },
+    "bst": 530,
+    "searchKeys": [
+      "吃吼霸",
+      "dondozo",
+      "chihouba",
+      "chb"
+    ]
+  },
+  {
+    "id": "tatsugiri",
+    "num": 978,
+    "zh": "米立龙",
+    "name": "Tatsugiri",
+    "pinyin": "mililong",
+    "initials": "mll",
+    "slugVariants": [
+      "米立龙",
+      "tatsugiri",
+      "mililong"
+    ],
+    "baseSpeciesName": "Tatsugiri",
+    "baseSpeciesId": "tatsugiri",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "tier": "OU",
+    "hasMega": true,
+    "abilities": [
+      {
+        "id": "commander",
+        "en": "Commander",
+        "zh": "发号施令"
+      },
+      {
+        "id": "stormdrain",
+        "en": "Storm Drain",
+        "zh": "引水"
+      }
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 50,
+      "def": 60,
+      "spa": 120,
+      "spd": 95,
+      "spe": 82
+    },
+    "bst": 475,
+    "searchKeys": [
+      "米立龙",
+      "tatsugiri",
+      "mililong",
+      "mll"
+    ]
+  },
+  {
+    "id": "tatsugiricurlymega",
+    "num": 978,
+    "zh": "米立龙",
+    "name": "Tatsugiri-Curly-Mega",
+    "pinyin": "mililong",
+    "initials": "mll",
+    "slugVariants": [
+      "米立龙",
+      "tatsugiricurlymega",
+      "mililong"
+    ],
+    "baseSpeciesName": "Tatsugiri",
+    "baseSpeciesId": "tatsugiri",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "specialorder",
+        "en": "Special Order",
+        "zh": "Special Order"
+      }
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "bst": 575,
+    "searchKeys": [
+      "米立龙",
+      "tatsugiricurlymega",
+      "mililong",
+      "mll"
+    ]
+  },
+  {
+    "id": "tatsugiridroopy",
+    "num": 978,
+    "zh": "米立龙",
+    "name": "Tatsugiri-Droopy",
+    "pinyin": "mililong",
+    "initials": "mll",
+    "slugVariants": [
+      "米立龙",
+      "tatsugiridroopy",
+      "mililong"
+    ],
+    "baseSpeciesName": "Tatsugiri",
+    "baseSpeciesId": "tatsugiri",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "commander",
+        "en": "Commander",
+        "zh": "发号施令"
+      },
+      {
+        "id": "stormdrain",
+        "en": "Storm Drain",
+        "zh": "引水"
+      }
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 50,
+      "def": 60,
+      "spa": 120,
+      "spd": 95,
+      "spe": 82
+    },
+    "bst": 475,
+    "searchKeys": [
+      "米立龙",
+      "tatsugiridroopy",
+      "mililong",
+      "mll"
+    ]
+  },
+  {
+    "id": "tatsugiridroopymega",
+    "num": 978,
+    "zh": "米立龙",
+    "name": "Tatsugiri-Droopy-Mega",
+    "pinyin": "mililong",
+    "initials": "mll",
+    "slugVariants": [
+      "米立龙",
+      "tatsugiridroopymega",
+      "mililong"
+    ],
+    "baseSpeciesName": "Tatsugiri",
+    "baseSpeciesId": "tatsugiri",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "specialorder",
+        "en": "Special Order",
+        "zh": "Special Order"
+      }
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "bst": 575,
+    "searchKeys": [
+      "米立龙",
+      "tatsugiridroopymega",
+      "mililong",
+      "mll"
+    ]
+  },
+  {
+    "id": "tatsugiristretchy",
+    "num": 978,
+    "zh": "米立龙",
+    "name": "Tatsugiri-Stretchy",
+    "pinyin": "mililong",
+    "initials": "mll",
+    "slugVariants": [
+      "米立龙",
+      "tatsugiristretchy",
+      "mililong"
+    ],
+    "baseSpeciesName": "Tatsugiri",
+    "baseSpeciesId": "tatsugiri",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "commander",
+        "en": "Commander",
+        "zh": "发号施令"
+      },
+      {
+        "id": "stormdrain",
+        "en": "Storm Drain",
+        "zh": "引水"
+      }
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 50,
+      "def": 60,
+      "spa": 120,
+      "spd": 95,
+      "spe": 82
+    },
+    "bst": 475,
+    "searchKeys": [
+      "米立龙",
+      "tatsugiristretchy",
+      "mililong",
+      "mll"
+    ]
+  },
+  {
+    "id": "tatsugiristretchymega",
+    "num": 978,
+    "zh": "米立龙",
+    "name": "Tatsugiri-Stretchy-Mega",
+    "pinyin": "mililong",
+    "initials": "mll",
+    "slugVariants": [
+      "米立龙",
+      "tatsugiristretchymega",
+      "mililong"
+    ],
+    "baseSpeciesName": "Tatsugiri",
+    "baseSpeciesId": "tatsugiri",
+    "types": [
+      "Dragon",
+      "Water"
+    ],
+    "tier": "OU",
+    "hasMega": false,
+    "abilities": [
+      {
+        "id": "specialorder",
+        "en": "Special Order",
+        "zh": "Special Order"
+      }
+    ],
+    "baseStats": {
+      "hp": 68,
+      "atk": 65,
+      "def": 90,
+      "spa": 135,
+      "spd": 125,
+      "spe": 92
+    },
+    "bst": 575,
+    "searchKeys": [
+      "米立龙",
+      "tatsugiristretchymega",
+      "mililong",
+      "mll"
     ]
   },
   {

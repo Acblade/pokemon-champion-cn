@@ -25,6 +25,7 @@
 
 - M-B: `championsregmb`
 - M-C: `champions`
+- M-D: `champions`
 
 生成脚本默认使用 `champions`。如果目标规则不是默认 mod，先设置：
 

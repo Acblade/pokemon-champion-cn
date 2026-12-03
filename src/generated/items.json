@@ -414,10 +414,26 @@
     "isMegaStone": false
   },
   {
+    "id": "choiceband",
+    "en": "Choice Band",
+    "zh": "讲究头带",
+    "search": "choiceband 讲究头带 讲究头带 jiangjiutoudai jjtd choiceband",
+    "group": 5,
+    "isMegaStone": false
+  },
+  {
     "id": "choicescarf",
     "en": "Choice Scarf",
     "zh": "讲究围巾",
     "search": "choicescarf 讲究围巾 讲究围巾 jiangjiuweijin jjwj choicescarf",
+    "group": 5,
+    "isMegaStone": false
+  },
+  {
+    "id": "choicespecs",
+    "en": "Choice Specs",
+    "zh": "讲究眼镜",
+    "search": "choicespecs 讲究眼镜 讲究眼镜 jiangjiuyanjing jjyj choicespecs",
     "group": 5,
     "isMegaStone": false
   },
@@ -518,6 +534,14 @@
     "isMegaStone": false
   },
   {
+    "id": "adrenalineorb",
+    "en": "Adrenaline Orb",
+    "zh": "胆怯球",
+    "search": "adrenalineorb 胆怯球 胆怯球 danqieqiu dqq adrenalineorb",
+    "group": 9,
+    "isMegaStone": false
+  },
+  {
     "id": "lightball",
     "en": "Light Ball",
     "zh": "电气球",
@@ -582,6 +606,14 @@
     "isMegaStone": false
   },
   {
+    "id": "flameorb",
+    "en": "Flame Orb",
+    "zh": "火焰宝珠",
+    "search": "flameorb 火焰宝珠 火焰宝珠 huoyanbaozhu hybz flameorb",
+    "group": 9,
+    "isMegaStone": false
+  },
+  {
     "id": "scopelens",
     "en": "Scope Lens",
     "zh": "焦点镜",
@@ -614,6 +646,14 @@
     "isMegaStone": false
   },
   {
+    "id": "toxicorb",
+    "en": "Toxic Orb",
+    "zh": "剧毒宝珠",
+    "search": "toxicorb 剧毒宝珠 剧毒宝珠 judubaozhu jdbz toxicorb",
+    "group": 9,
+    "isMegaStone": false
+  },
+  {
     "id": "muscleband",
     "en": "Muscle Band",
     "zh": "力量头带",
@@ -626,6 +666,14 @@
     "en": "Shed Shell",
     "zh": "美丽空壳",
     "search": "shedshell 美丽空壳 美丽空壳 meilikongke mlkk shedshell",
+    "group": 9,
+    "isMegaStone": false
+  },
+  {
+    "id": "mirrorherb",
+    "en": "Mirror Herb",
+    "zh": "模仿香草",
+    "search": "mirrorherb 模仿香草 模仿香草 mofangxiangcao mfxc mirrorherb",
     "group": 9,
     "isMegaStone": false
   },
@@ -662,6 +710,14 @@
     "isMegaStone": false
   },
   {
+    "id": "weaknesspolicy",
+    "en": "Weakness Policy",
+    "zh": "弱点保险",
+    "search": "weaknesspolicy 弱点保险 弱点保险 ruodianbaoxian rdbx weaknesspolicy",
+    "group": 9,
+    "isMegaStone": false
+  },
+  {
     "id": "smoothrock",
     "en": "Smooth Rock",
     "zh": "沙沙岩石",
@@ -690,6 +746,14 @@
     "en": "Rocky Helmet",
     "zh": "凸凸头盔",
     "search": "rockyhelmet 凸凸头盔 凸凸头盔 tututoukui tttk rockyhelmet",
+    "group": 9,
+    "isMegaStone": false
+  },
+  {
+    "id": "assaultvest",
+    "en": "Assault Vest",
+    "zh": "突击背心",
+    "search": "assaultvest 突击背心 突击背心 tujibeixin tjbx assaultvest",
     "group": 9,
     "isMegaStone": false
   },
@@ -1110,6 +1174,22 @@
     "isMegaStone": true
   },
   {
+    "id": "latiosite",
+    "en": "Latiosite",
+    "zh": "拉帝欧斯进化石",
+    "search": "latiosite 拉帝欧斯进化石 拉帝欧斯进化石 ladiousijinhuashi ldosjhs latiosite",
+    "group": 99,
+    "isMegaStone": true
+  },
+  {
+    "id": "latiasite",
+    "en": "Latiasite",
+    "zh": "拉帝亚斯进化石",
+    "search": "latiasite 拉帝亚斯进化石 拉帝亚斯进化石 ladiyasijinhuashi ldysjhs latiasite",
+    "group": 99,
+    "isMegaStone": true
+  },
+  {
     "id": "drampanite",
     "en": "Drampanite",
     "zh": "老翁龙进化石",
@@ -1194,6 +1274,14 @@
     "en": "Eelektrossite",
     "zh": "麻麻鳗鱼王进化石",
     "search": "eelektrossite 麻麻鳗鱼王进化石 麻麻鳗鱼王进化石 mamamanyuwangjinhuashi mmmywjhs eelektrossite",
+    "group": 99,
+    "isMegaStone": true
+  },
+  {
+    "id": "tatsugirinite",
+    "en": "Tatsugirinite",
+    "zh": "米立龙进化石",
+    "search": "tatsugirinite 米立龙进化石 米立龙进化石 mililongjinhuashi mlljhs tatsugirinite",
     "group": 99,
     "isMegaStone": true
   },
@@ -1330,6 +1418,14 @@
     "en": "Sceptilite",
     "zh": "蜥蜴王进化石",
     "search": "sceptilite 蜥蜴王进化石 蜥蜴王进化石 xiyiwangjinhuashi xywjhs sceptilite",
+    "group": 99,
+    "isMegaStone": true
+  },
+  {
+    "id": "heatranite",
+    "en": "Heatranite",
+    "zh": "席多蓝恩进化石",
+    "search": "heatranite 席多蓝恩进化石 席多蓝恩进化石 xiduolanenjinhuashi xdlejhs heatranite",
     "group": 99,
     "isMegaStone": true
   },

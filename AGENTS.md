@@ -9,7 +9,7 @@ For a requested season/rule update or a defect caused by incomplete season synch
 Do not patch only the example when performing that update:
 
 - Confirm the Pokemon Showdown format and mod from `out/tmp/pokemon-showdown/config/formats.ts`.
-- Set `CHAMPIONS_SHOWDOWN_MOD=<mod>` before `npm run build-data` when the requested rule is not the default `champions` mod. Current known mapping: M-B = `championsregmb`, M-C = `champions`.
+- Set `CHAMPIONS_SHOWDOWN_MOD=<mod>` before `npm run build-data` when the requested rule is not the default `champions` mod. Current known mapping: M-B = `championsregmb`, M-C = `champions`, M-D = `champions`.
 - Sync legal Pokemon, legal items, per-Pokemon learnsets, moves, Mega forms, and damage-calc from Pokemon Showdown / damage-calc.
 - Sync usage and trainer ranking data from `champs.pokedb.tokyo` for the requested season/rule.
 - Fill Chinese translations for all generated moves and all generated items, including Mega stones.

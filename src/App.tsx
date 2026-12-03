@@ -493,7 +493,7 @@ function uniqueSorted(values: (string | undefined)[]) {
 }
 
 function sortTeamSeason(left: string, right: string) {
-  const order = new Map([['M-A', 1], ['M-B', 2], ['M-C', 3], ['未标注', 99]])
+  const order = new Map([['M-A', 1], ['M-B', 2], ['M-C', 3], ['M-D', 4], ['未标注', 99]])
   return (order.get(left) ?? 50) - (order.get(right) ?? 50) || left.localeCompare(right, 'zh-Hans-CN')
 }
 
