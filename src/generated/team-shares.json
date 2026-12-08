@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T13:51:01.185Z",
+  "updatedAt": "2026-12-08T14:41:11.060Z",
   "sources": [
     {
       "name": "VGCPastes Repository",
@@ -8,7 +8,7 @@
       "homeUrl": "https://tinyurl.com/vgcpastes2026",
       "note": "Google Sheets 队伍库；列表来自表格，完整配置从每行 Pokepaste 链接同步。",
       "updatedAt": "2026-11-30",
-      "count": 997
+      "count": 1037
     },
     {
       "name": "VGCPastes Repository",
@@ -334039,6 +334039,121 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc40",
+      "title": "BTrickroomZ's Raichu-Y Baxcalibur Team",
+      "author": "Yuta Ishigaki",
+      "owner": "btrickroomz",
+      "teamId": "MC40",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/btrickroomz/status/2097749205117030418?s=46",
+      "platformUrl": "https://pokepast.es/57c82d09be532ce2",
+      "season": "M-C",
+      "format": "线上赛事 / Video",
+      "updatedAt": "2026-09-10",
+      "eventDate": "2026-09-10",
+      "eventName": "Video",
+      "eventType": "线上赛事",
+      "region": "线上",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "线上",
+        "戟脊龙（Mega）",
+        "雷丘（Mega Y）"
+      ],
+      "summary": "Video，作者 Yuta Ishigaki，队伍码 UW1XVELLVG",
+      "members": [
+        {
+          "pokemonId": "baxcaliburmega",
+          "pokemonName": "Baxcalibur-Mega",
+          "item": "Baxcalibrite",
+          "ability": "Thermal Exchange",
+          "nature": "Adamant",
+          "spread": "21 HP / 16 Atk / 3 Def / 26 Spe",
+          "moves": [
+            "巨剑突击",
+            "冰锥",
+            "冰砾",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "raichumegay",
+          "pokemonName": "Raichu-Mega-Y",
+          "item": "Raichunite Y",
+          "ability": "Lightning Rod",
+          "nature": "Timid",
+          "spread": "25 HP / 11 Def / 2 SpA / 28 Spe",
+          "moves": [
+            "电磁炮",
+            "真气弹",
+            "击掌奇袭",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "arcanine",
+          "pokemonName": "Arcanine",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Adamant",
+          "spread": "31 HP / 3 Atk / 3 Def / 29 SpD",
+          "moves": [
+            "闪焰冲锋",
+            "神速",
+            "长嚎",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 15 Atk / 19 SpD",
+          "moves": [
+            "木槌",
+            "青草滑梯",
+            "十万马力",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "近身战",
+            "毒击",
+            "击掌奇袭",
+            "指导"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Chople Berry",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "32 HP / 29 Atk / 2 Def / 2 SpD / 1 Spe",
+          "moves": [
+            "仆刀",
+            "突袭",
+            "踢倒",
+            "铁头"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb40",
       "title": "Ruuto's Raichu-Y Gholdengo Team",
       "author": "Ruuto",
@@ -334259,6 +334374,120 @@
             "地震",
             "跺脚",
             "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc39",
+      "title": "BrokenLegge's Delphox Gravity Team",
+      "author": "BrokenLegge",
+      "owner": "brokenlegge",
+      "teamId": "MC39",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/brokenlegge/status/2097756049256362310?s=46",
+      "platformUrl": "https://pokepast.es/b560487dbd076daf",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-10",
+      "eventDate": "2026-09-10",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "妖火红狐（Mega）",
+        "班基拉斯（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 BrokenLegge，队伍码 8WLWWDY6B5",
+      "members": [
+        {
+          "pokemonId": "delphoxmega",
+          "pokemonName": "Delphox-Mega",
+          "item": "Delphoxite",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "热风",
+            "广域战力",
+            "守住",
+            "真气弹"
+          ]
+        },
+        {
+          "pokemonId": "tyranitarmega",
+          "pokemonName": "Tyranitar-Mega",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 2 Def",
+          "moves": [
+            "拍落",
+            "岩崩",
+            "踢倒",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "excadrill",
+          "pokemonName": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Mold Breaker",
+          "nature": "Adamant",
+          "spread": "32 Atk / 2 SpD / 32 Spe",
+          "moves": [
+            "十万马力",
+            "铁头",
+            "剑舞",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "垃圾射击",
+            "击掌奇袭",
+            "近身战",
+            "指导"
+          ]
+        },
+        {
+          "pokemonId": "indeedee",
+          "pokemonName": "Indeedee",
+          "item": "Choice Scarf",
+          "ability": "Psychic Surge",
+          "nature": "Timid",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "广域战力",
+            "戏法",
+            "守住",
+            "重力"
+          ]
+        },
+        {
+          "pokemonId": "corviknight",
+          "pokemonName": "Corviknight",
+          "item": "Psychic Seed",
+          "ability": "Mirror Armor",
+          "nature": "Careful",
+          "spread": "31 HP / 11 Atk / 1 Def / 15 SpD / 8 Spe",
+          "moves": [
+            "健美",
+            "嚣张",
+            "羽栖",
+            "勇鸟猛攻"
           ]
         }
       ],
@@ -334493,6 +334722,115 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc38",
+      "title": "danyul_yt's Garchomp-Z Torterra Team",
+      "author": "danyul_yt",
+      "owner": "danyul_yt",
+      "teamId": "MC38",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/danyul_yt/status/2097788254309208325?s=46",
+      "platformUrl": "https://pokepast.es/57ef0cda9c81a1c6",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-10",
+      "eventDate": "2026-09-10",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "烈咬陆鲨（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 danyul_yt，队伍码 2K3CSBQEER",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Timid",
+          "spread": "32 HP / 2 Def / 32 Spe",
+          "moves": [
+            "守住",
+            "月亮之力",
+            "魔法闪耀",
+            "冥想"
+          ]
+        },
+        {
+          "pokemonId": "garchompmegaz",
+          "pokemonName": "Garchomp-Mega-Z",
+          "item": "Garchompite Z",
+          "ability": "-",
+          "nature": "-",
+          "spread": "-",
+          "moves": []
+        },
+        {
+          "pokemonId": "rotomheat",
+          "pokemonName": "Rotom-Heat",
+          "item": "Sitrus Berry",
+          "ability": "Levitate",
+          "nature": "Bold",
+          "spread": "32 HP / 17 Def / 17 SpA",
+          "moves": [
+            "过热",
+            "十万伏特",
+            "电网",
+            "鬼火"
+          ]
+        },
+        {
+          "pokemonId": "torterra",
+          "pokemonName": "Torterra",
+          "item": "Life Orb",
+          "ability": "Overgrow",
+          "nature": "Adamant",
+          "spread": "32 HP / 11 Atk / 15 Def / 8 Spe",
+          "moves": [
+            "木槌",
+            "突飞猛扑",
+            "地震",
+            "广域防守"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "守住",
+            "击掌奇袭",
+            "毒击",
+            "近身战"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Chople Berry",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "32 HP / 15 Atk / 19 SpD",
+          "moves": [
+            "守住",
+            "仆刀",
+            "突袭",
+            "铁头"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb38",
       "title": "homura_kurenai_'s Swampert Venusaur Team",
       "author": "homura_kurenai_",
@@ -334714,6 +335052,115 @@
             "恶之波动",
             "热风",
             "三重攻击"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc37",
+      "title": "gio_kuma's Salamence Lucario-Z Team",
+      "author": "gio_kuma",
+      "owner": "gio_kuma",
+      "teamId": "MC37",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/gio_kuma/status/2097726623810256900?s=46",
+      "platformUrl": "https://pokepast.es/55029c098a5a309b",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-10",
+      "eventDate": "2026-09-10",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "路卡利欧（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 gio_kuma，队伍码 RAEJQG0B3G",
+      "members": [
+        {
+          "pokemonId": "lucariomegaz",
+          "pokemonName": "Lucario-Mega-Z",
+          "item": "Lucarionite Z",
+          "ability": "-",
+          "nature": "-",
+          "spread": "-",
+          "moves": []
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Modest",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "巨声",
+            "守住",
+            "流星群",
+            "顺风"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Adamant",
+          "spread": "32 HP / 7 Atk / 10 Def / 10 SpD / 7 Spe",
+          "moves": [
+            "击掌奇袭",
+            "地狱突刺",
+            "闪焰冲锋",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Focus Sash",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "32 Atk / 2 SpD / 32 Spe",
+          "moves": [
+            "水流裂破",
+            "扫墓",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 6 Atk / 7 Def / 12 SpD / 9 Spe",
+          "moves": [
+            "急速折返",
+            "青草滑梯",
+            "木槌",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "sylveon",
+          "pokemonName": "Sylveon",
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "nature": "Modest",
+          "spread": "13 HP / 22 Def / 23 SpA / 8 Spe",
+          "moves": [
+            "巨声",
+            "电光一闪",
+            "破坏光线",
+            "看穿"
           ]
         }
       ],
@@ -334946,6 +335393,119 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc36",
+      "title": "ragimali's Salamence Kingambit Team",
+      "author": "ragimali",
+      "owner": "ragimali",
+      "teamId": "MC36",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/ragimali/status/2097779958890521064?s=46",
+      "platformUrl": "https://pokepast.es/674ac2a18201012a",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-10",
+      "eventDate": "2026-09-10",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 ragimali，队伍码 C52NYCU9HN",
+      "members": [
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Hasty",
+          "spread": "15 HP / 18 Atk / 1 SpD / 32 Spe",
+          "moves": [
+            "守住",
+            "顺风",
+            "舍身冲撞",
+            "巨声"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "spread": "32 HP / 10 Def / 11 SpD / 13 Spe",
+          "moves": [
+            "地狱突刺",
+            "闪焰冲锋",
+            "击掌奇袭",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Focus Sash",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "32 Atk / 2 Def / 32 Spe",
+          "moves": [
+            "守住",
+            "水流裂破",
+            "扫墓",
+            "水流喷射"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Occa Berry",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "30 HP / 5 Atk / 1 Def / 4 SpD / 26 Spe",
+          "moves": [
+            "击掌奇袭",
+            "木槌",
+            "打草结",
+            "急速折返"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "21 HP / 1 Atk / 12 Def / 32 Spe",
+          "moves": [
+            "克命爪",
+            "近身战",
+            "剑舞",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 1 Def / 1 Spe",
+          "moves": [
+            "突袭",
+            "剑舞",
+            "守住",
+            "仆刀"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb36",
       "title": "Viera's Dragalge Eelektross Team",
       "author": "Shoma Honami",
@@ -335166,6 +335726,120 @@
             "电光束",
             "流星群",
             "加农光炮",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc35",
+      "title": "tempo777's Salamence Floette Team",
+      "author": "tempo777",
+      "owner": "tempo777",
+      "teamId": "MC35",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/tempo777/status/2097806393126293572?s=20",
+      "platformUrl": "https://pokepast.es/9fed7bfc061ad8bb",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-10",
+      "eventDate": "2026-09-10",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 tempo777，队伍码 NR841LHXVR",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "28 HP / 20 Def / 15 SpA / 3 Spe",
+          "moves": [
+            "吸取之吻",
+            "魔法闪耀",
+            "冥想",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "顺风",
+            "巨声",
+            "流星群",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "spread": "24 HP / 10 Def / 27 SpD / 5 Spe",
+          "moves": [
+            "击掌奇袭",
+            "闪焰冲锋",
+            "地狱突刺",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "18 HP / 25 Atk / 20 SpD / 3 Spe",
+          "moves": [
+            "击掌奇袭",
+            "急速折返",
+            "木槌",
+            "青草滑梯"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "击掌奇袭",
+            "近身战",
+            "岩崩",
+            "克命爪"
+          ]
+        },
+        {
+          "pokemonId": "gholdengo",
+          "pokemonName": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "spread": "17 HP / 17 SpA / 32 Spe",
+          "moves": [
+            "暗影球",
+            "淘金潮",
+            "诡计",
             "守住"
           ]
         }
@@ -335400,6 +336074,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc34",
+      "title": "pab's Salamence Floette Team",
+      "author": "pab",
+      "owner": "pablogh651",
+      "teamId": "MC34",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/pablogh651/status/2097758350918201383?s=46&t=WmXEnVa3rTSw0P9A0n6S3Q",
+      "platformUrl": "https://pokepast.es/d828bb9033a964a0",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 pab，队伍码 WC5SUN2MB4",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Timid",
+          "spread": "32 HP / 15 Def / 19 Spe",
+          "moves": [
+            "守住",
+            "冥想",
+            "吸取之吻",
+            "魔法闪耀"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Hasty",
+          "spread": "18 Atk / 16 SpA / 32 Spe",
+          "moves": [
+            "舍身冲撞",
+            "顺风",
+            "巨声",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "4 HP / 26 Atk / 12 Def / 3 SpD / 21 Spe",
+          "moves": [
+            "扫墓",
+            "波动冲",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 2 Spe",
+          "moves": [
+            "木槌",
+            "击掌奇袭",
+            "青草滑梯",
+            "急速折返"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "克命爪",
+            "近身战",
+            "击掌奇袭",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Focus Sash",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "仆刀",
+            "突袭",
+            "铁头",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb34",
       "title": "zeropoke_'s Raichu-Y Basculegion Team",
       "author": "zeropoke_",
@@ -335620,6 +336408,119 @@
             "神速",
             "踢倒",
             "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc33",
+      "title": "Desu's Gardevoir Volcarona Team",
+      "author": "Nico Davide Cognetta",
+      "owner": "desuvgc",
+      "teamId": "MC33",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/desuvgc/status/2097765161574474015?s=46&t=WmXEnVa3rTSw0P9A0n6S3Q",
+      "platformUrl": "https://pokepast.es/06af2abd81f9c34f",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "沙奈朵（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Nico Davide Cognetta，队伍码 NMU2YLKG68",
+      "members": [
+        {
+          "pokemonId": "gardevoirmega",
+          "pokemonName": "Gardevoir-Mega",
+          "item": "Gardevoirite",
+          "ability": "Trace",
+          "nature": "Modest",
+          "spread": "4 HP / 28 Def / 15 SpA / 19 Spe",
+          "moves": [
+            "巨声",
+            "守住",
+            "广域战力",
+            "再来一次"
+          ]
+        },
+        {
+          "pokemonId": "volcarona",
+          "pokemonName": "Volcarona",
+          "item": "Sitrus Berry",
+          "ability": "Flame Body",
+          "nature": "Bold",
+          "spread": "31 HP / 27 Def / 5 SpA / 3 Spe",
+          "moves": [
+            "过热",
+            "虫之抵抗",
+            "守住",
+            "愤怒粉"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "nature": "Jolly",
+          "spread": "32 Atk / 2 Def / 32 Spe",
+          "moves": [
+            "扫墓",
+            "波动冲",
+            "水流喷射",
+            "快速折返"
+          ]
+        },
+        {
+          "pokemonId": "aerodactyl",
+          "pokemonName": "Aerodactyl",
+          "item": "Focus Sash",
+          "ability": "Unnerve",
+          "nature": "Jolly",
+          "spread": "32 Atk / 2 Def / 32 Spe",
+          "moves": [
+            "岩崩",
+            "双翼",
+            "守住",
+            "顺风"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Psychic Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 2 Spe",
+          "moves": [
+            "克命爪",
+            "岩石封锁",
+            "近身战",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Colbur Berry",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
+          "spread": "31 HP / 32 Def / 3 SpD",
+          "moves": [
+            "看我嘛",
+            "帮助",
+            "戏法空间",
+            "大地波动"
           ]
         }
       ],
@@ -335854,6 +336755,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc32",
+      "title": "Owen's Salamence Sand Team",
+      "author": "Owen",
+      "owner": "og_albina",
+      "teamId": "MC32",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/og_albina/status/2097728894665457997?s=46&t=WmXEnVa3rTSw0P9A0n6S3Q",
+      "platformUrl": "https://pokepast.es/605ab0da3552400d",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "暴飞龙（Mega）",
+        "班基拉斯（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Owen，队伍码 QLYBXTEE22",
+      "members": [
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Naive",
+          "spread": "30 Atk / 7 SpA / 29 Spe",
+          "moves": [
+            "舍身冲撞",
+            "巨声",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "tyranitarmega",
+          "pokemonName": "Tyranitar-Mega",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "nature": "Adamant",
+          "spread": "27 HP / 26 Atk / 1 Def / 12 Spe",
+          "moves": [
+            "岩崩",
+            "拍落",
+            "踢倒",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "excadrill",
+          "pokemonName": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "十万马力",
+            "铁头",
+            "岩崩",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Psychic Seed",
+          "ability": "Unburden",
+          "nature": "Jolly",
+          "spread": "30 HP / 21 Atk / 15 Spe",
+          "moves": [
+            "近身战",
+            "克命爪",
+            "守住",
+            "剑舞"
+          ]
+        },
+        {
+          "pokemonId": "indeedee",
+          "pokemonName": "Indeedee",
+          "item": "Choice Scarf",
+          "ability": "Psychic Surge",
+          "nature": "Modest",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "广域战力",
+            "精神强念",
+            "魔法闪耀",
+            "戏法"
+          ]
+        },
+        {
+          "pokemonId": "gholdengo",
+          "pokemonName": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "守住",
+            "淘金潮",
+            "暗影球",
+            "诡计"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb32",
       "title": "juniorcosas' Blaziken Metagross Team",
       "author": "juniorcosas",
@@ -336082,6 +337097,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc31",
+      "title": "Ling's Gardevoir Charizard-Y Team",
+      "author": "Ling",
+      "owner": "yukirinli0724j0",
+      "teamId": "MC31",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/yukirinli0724j0/status/2097721035999334662?s=46&t=WmXEnVa3rTSw0P9A0n6S3Q",
+      "platformUrl": "https://pokepast.es/3f69c70996bee484",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "喷火龙（Mega Y）",
+        "沙奈朵（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Ling，队伍码 X70LJN39KX",
+      "members": [
+        {
+          "pokemonId": "charizardmegay",
+          "pokemonName": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Solar Power",
+          "nature": "Timid",
+          "spread": "4 HP / 23 Def / 11 SpA / 28 Spe",
+          "moves": [
+            "热风",
+            "气象球",
+            "原始之力",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "gardevoirmega",
+          "pokemonName": "Gardevoir-Mega",
+          "item": "Gardevoirite",
+          "ability": "Telepathy",
+          "nature": "Quiet",
+          "spread": "30 HP / 20 Def / 15 SpA / 1 SpD",
+          "moves": [
+            "巨声",
+            "广域战力",
+            "戏法空间",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Life Orb",
+          "ability": "Intimidate",
+          "nature": "Brave",
+          "spread": "29 HP / 32 Atk / 5 SpD",
+          "moves": [
+            "闪焰冲锋",
+            "ＤＤ金勾臂",
+            "近身战",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "torkoal",
+          "pokemonName": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "nature": "Quiet",
+          "spread": "30 HP / 32 SpA / 4 SpD",
+          "moves": [
+            "喷火",
+            "气象球",
+            "大地之力",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Psychic Seed",
+          "ability": "Psychic Surge",
+          "nature": "Sassy",
+          "spread": "32 HP / 32 Def / 2 SpD",
+          "moves": [
+            "精神强念",
+            "戏法空间",
+            "帮助",
+            "看我嘛"
+          ]
+        },
+        {
+          "pokemonId": "garchomp",
+          "pokemonName": "Garchomp",
+          "item": "Choice Scarf",
+          "ability": "Rough Skin",
+          "nature": "Adamant",
+          "spread": "10 HP / 20 Atk / 3 Def / 1 SpD / 32 Spe",
+          "moves": [
+            "地震",
+            "龙爪",
+            "岩崩",
+            "跺脚"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb31",
       "title": "rennyvgc's Mawile Rain Team",
       "author": "rennyvgc",
@@ -336301,6 +337430,120 @@
             "鳞片噪音",
             "魂舞烈音爆",
             "波导弹",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc30",
+      "title": "Emir's Golisopod Kommo-o Team",
+      "author": "Emir Abdulovski",
+      "owner": "emirnent",
+      "teamId": "MC30",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/emirnent/status/2097730219272479202?s=46&t=WmXEnVa3rTSw0P9A0n6S3Q",
+      "platformUrl": "https://pokepast.es/89d44fbed6fc7143",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "具甲武者（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Emir Abdulovski，队伍码 NSHM408ED8",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "32 HP / 29 Def / 5 SpA",
+          "moves": [
+            "月亮之力",
+            "魔法闪耀",
+            "冥想",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 2 SpD",
+          "moves": [
+            "迎头一击",
+            "铁头",
+            "急速折返",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "spread": "32 HP / 13 Def / 10 SpD / 11 Spe",
+          "moves": [
+            "闪焰冲锋",
+            "地狱突刺",
+            "击掌奇袭",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "波动冲",
+            "扫墓",
+            "快速折返",
+            "水流喷射"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 15 Atk / 6 SpD / 13 Spe",
+          "moves": [
+            "木槌",
+            "青草滑梯",
+            "十万马力",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "kommoo",
+          "pokemonName": "Kommo-o",
+          "item": "Leftovers",
+          "ability": "Soundproof",
+          "nature": "Modest",
+          "spread": "21 HP / 1 Def / 20 SpA / 1 SpD / 23 Spe",
+          "moves": [
+            "鳞片噪音",
+            "波导弹",
+            "魂舞烈音爆",
             "守住"
           ]
         }
@@ -336534,6 +337777,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc29",
+      "title": "cona's Staraptor Armarouge Team",
+      "author": "Hiroshi Onishi",
+      "owner": "cona_5757",
+      "teamId": "MC29",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/cona_5757/status/2097722798970208548?s=46&t=WmXEnVa3rTSw0P9A0n6S3Q",
+      "platformUrl": "https://pokepast.es/6b76ea3a9125afd1",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "具甲武者（Mega）",
+        "姆克鹰（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Hiroshi Onishi，队伍码 AYEM7B94B4",
+      "members": [
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 2 SpD",
+          "moves": [
+            "吸血",
+            "铁头",
+            "直冲钻",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "staraptormega",
+          "pokemonName": "Staraptor-Mega",
+          "item": "Staraptite",
+          "ability": "Intimidate",
+          "nature": "Jolly",
+          "spread": "19 HP / 15 Atk / 32 Spe",
+          "moves": [
+            "近身战",
+            "勇鸟猛攻",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "armarouge",
+          "pokemonName": "Armarouge",
+          "item": "Life Orb",
+          "ability": "Flash Fire",
+          "nature": "Modest",
+          "spread": "9 HP / 32 SpA / 25 Spe",
+          "moves": [
+            "热风",
+            "广域战力",
+            "恶之波动",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Focus Sash",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "32 Atk / 2 Def / 32 Spe",
+          "moves": [
+            "水流裂破",
+            "扫墓",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "5 HP / 12 Atk / 17 Def / 32 Spe",
+          "moves": [
+            "克命爪",
+            "近身战",
+            "岩崩",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Psychic Seed",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
+          "spread": "32 HP / 32 Def / 2 SpD",
+          "moves": [
+            "大地波动",
+            "看我嘛",
+            "帮助",
+            "戏法空间"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb29",
       "title": "all_riel's Milotic Gyarados Team",
       "author": "all_riel",
@@ -336755,6 +338112,119 @@
             "冰旋",
             "龙爪",
             "顺风"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc28",
+      "title": "beebee10222's Golisopod Indeedee-F Team",
+      "author": "beebee10222",
+      "owner": "beebee10222",
+      "teamId": "MC28",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/beebee10222/status/2097714401017307381?s=46",
+      "platformUrl": "https://pokepast.es/376176212f88e4cb",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "具甲武者（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 beebee10222，队伍码 1P115WNFVN",
+      "members": [
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Brave",
+          "spread": "25 HP / 32 Atk / 5 Def / 4 SpD",
+          "moves": [
+            "地狱突刺",
+            "铁头",
+            "近身战",
+            "吸血"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "23 Atk / 25 Def / 18 Spe",
+          "moves": [
+            "守住",
+            "波动冲",
+            "扫墓",
+            "水流喷射"
+          ]
+        },
+        {
+          "pokemonId": "pelipper",
+          "pokemonName": "Pelipper",
+          "item": "Sitrus Berry",
+          "ability": "Drizzle",
+          "nature": "Modest",
+          "spread": "24 HP / 1 Def / 25 SpA / 15 SpD / 1 Spe",
+          "moves": [
+            "急速折返",
+            "气象球",
+            "暴风",
+            "冰冻光束"
+          ]
+        },
+        {
+          "pokemonId": "glimmora",
+          "pokemonName": "Glimmora",
+          "item": "Focus Sash",
+          "ability": "Toxic Debris",
+          "nature": "Modest",
+          "spread": "1 HP / 1 Def / 32 SpA / 32 Spe",
+          "moves": [
+            "尖刺防守",
+            "力量宝石",
+            "大地之力",
+            "污泥炸弹"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Psychic Seed",
+          "ability": "Psychic Surge",
+          "nature": "Relaxed",
+          "spread": "30 HP / 25 Def / 3 SpA / 8 SpD",
+          "moves": [
+            "精神强念",
+            "看我嘛",
+            "帮助",
+            "戏法空间"
+          ]
+        },
+        {
+          "pokemonId": "hydreigon",
+          "pokemonName": "Hydreigon",
+          "item": "Choice Scarf",
+          "ability": "Levitate",
+          "nature": "Modest",
+          "spread": "1 Def / 32 SpA / 1 SpD / 32 Spe",
+          "moves": [
+            "恶之波动",
+            "大声咆哮",
+            "流星群",
+            "大地之力"
           ]
         }
       ],
@@ -336988,6 +338458,119 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc27",
+      "title": "Argos' Golisopod Salazzle Team",
+      "author": "Argos",
+      "owner": "riccardoggo",
+      "teamId": "MC27",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/riccardoggo/status/2097685194245312785?s=46",
+      "platformUrl": "https://pokepast.es/2015e49d83d81c82",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "具甲武者（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Argos，队伍码 82KKN0KR3X",
+      "members": [
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Def",
+          "moves": [
+            "迎头一击",
+            "十字剪",
+            "铁头",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salazzle",
+          "pokemonName": "Salazzle",
+          "item": "Charcoal",
+          "ability": "Oblivious",
+          "nature": "Timid",
+          "spread": "2 HP / 32 Def / 32 SpA",
+          "moves": [
+            "喷射火焰",
+            "污泥炸弹",
+            "击掌奇袭",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "milotic",
+          "pokemonName": "Milotic",
+          "item": "Leftovers",
+          "ability": "Competitive",
+          "nature": "Modest",
+          "spread": "32 Def / 32 SpA / 2 SpD",
+          "moves": [
+            "浊流",
+            "冰冻光束",
+            "生命水滴",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Sitrus Berry",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 Atk / 32 Def / 2 SpD",
+          "moves": [
+            "青草滑梯",
+            "十万马力",
+            "击掌奇袭",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "ninetalesalola",
+          "pokemonName": "Ninetales-Alola",
+          "item": "Never-Melt Ice",
+          "ability": "Snow Warning",
+          "nature": "Modest",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "暴风雪",
+            "极光幕",
+            "帮助",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "hydreigon",
+          "pokemonName": "Hydreigon",
+          "item": "Choice Scarf",
+          "ability": "Levitate",
+          "nature": "Modest",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "流星群",
+            "恶之波动",
+            "加农光炮",
+            "喷射火焰"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb27",
       "title": "_miahlim_'s Swampert Floette Team",
       "author": "_miahlim_",
@@ -337209,6 +338792,120 @@
             "地震",
             "岩崩",
             "跺脚"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc26",
+      "title": "Tsuyu's Floette Gholdengo Team",
+      "author": "Seowon Kim",
+      "owner": "tsuyuvgc",
+      "teamId": "MC26",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/tsuyuvgc/status/2097710612772229306?s=46",
+      "platformUrl": "https://pokepast.es/6f1b0e8df51cc57d",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Seowon Kim，队伍码 42P0DQ6YN6",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "28 HP / 20 Def / 15 SpA / 3 Spe",
+          "moves": [
+            "吸取之吻",
+            "魔法闪耀",
+            "冥想",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "顺风",
+            "巨声",
+            "流星群",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "spread": "24 HP / 10 Def / 27 SpD / 5 Spe",
+          "moves": [
+            "击掌奇袭",
+            "闪焰冲锋",
+            "地狱突刺",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "18 HP / 25 Atk / 20 SpD / 3 Spe",
+          "moves": [
+            "击掌奇袭",
+            "急速折返",
+            "木槌",
+            "青草滑梯"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "击掌奇袭",
+            "近身战",
+            "岩崩",
+            "克命爪"
+          ]
+        },
+        {
+          "pokemonId": "gholdengo",
+          "pokemonName": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "spread": "17 HP / 17 SpA / 32 Spe",
+          "moves": [
+            "暗影球",
+            "淘金潮",
+            "诡计",
+            "守住"
           ]
         }
       ],
@@ -337442,6 +339139,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc25",
+      "title": "homura_kurenai_'s Salamence Basculegion Team",
+      "author": "homura_kurenai_",
+      "owner": "homura_kurenai_",
+      "teamId": "MC25",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/homura_kurenai_/status/2097707576335200693?s=46",
+      "platformUrl": "https://pokepast.es/183a005c8a677937",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 homura_kurenai_，队伍码 R7TCSGXGPP",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "28 HP / 1 Def / 5 SpA / 32 Spe",
+          "moves": [
+            "月亮之力",
+            "魔法闪耀",
+            "冥想",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Naive",
+          "spread": "1 HP / 1 Def / 32 SpA / 32 Spe",
+          "moves": [
+            "舍身冲撞",
+            "巨声",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Bright Powder",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "spread": "32 HP / 14 Def / 20 SpD",
+          "moves": [
+            "闪焰冲锋",
+            "ＤＤ金勾臂",
+            "击掌奇袭",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "nature": "Jolly",
+          "spread": "32 Atk / 2 Def / 32 Spe",
+          "moves": [
+            "波动冲",
+            "水流喷射",
+            "扫墓",
+            "快速折返"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "21 HP / 5 Atk / 1 Def / 32 SpD / 7 Spe",
+          "moves": [
+            "木槌",
+            "青草滑梯",
+            "踢倒",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Life Orb",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 1 Def / 1 Spe",
+          "moves": [
+            "仆刀",
+            "突袭",
+            "剑舞",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb25",
       "title": "DjSanders' Mawile Swampert Team",
       "author": "DjSanders",
@@ -337664,6 +339475,120 @@
             "刷刷茶炮",
             "愤怒粉",
             "生命水滴",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc24",
+      "title": "U_DonPM's Armarouge Indeedee-F Team",
+      "author": "U_DonPM",
+      "owner": "don70016112",
+      "teamId": "MC24",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/don70016112/status/2097652873094181094?s=46",
+      "platformUrl": "https://pokepast.es/fdc2970699476b2c",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "暴飞龙（Mega）",
+        "班基拉斯（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 U_DonPM，队伍码 XRT8JKBYJ4",
+      "members": [
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "巨声",
+            "流星群",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "tyranitarmega",
+          "pokemonName": "Tyranitar-Mega",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "nature": "Adamant",
+          "spread": "22 HP / 16 Atk / 28 Spe",
+          "moves": [
+            "岩崩",
+            "拍落",
+            "踢倒",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "armarouge",
+          "pokemonName": "Armarouge",
+          "item": "Focus Sash",
+          "ability": "Weak Armor",
+          "nature": "Modest",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "广域战力",
+            "铠农炮",
+            "波导弹",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "excadrill",
+          "pokemonName": "Excadrill",
+          "item": "Life Orb",
+          "ability": "Sand Rush",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "十万马力",
+            "地震",
+            "铁头",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "20 HP / 10 Atk / 19 Def / 17 Spe",
+          "moves": [
+            "击掌奇袭",
+            "近身战",
+            "克命爪",
+            "佯攻"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Colbur Berry",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
+          "spread": "30 HP / 19 Def / 17 SpD",
+          "moves": [
+            "精神强念",
+            "看我嘛",
+            "帮助",
             "守住"
           ]
         }
@@ -337900,6 +339825,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc23",
+      "title": "Uch's Salamence Gholdengo Team",
+      "author": "Uch",
+      "owner": "mokomokouch",
+      "teamId": "MC23",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/mokomokouch/status/2097668949001613680?s=46",
+      "platformUrl": "https://pokepast.es/33b3042210ffc178",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Uch，队伍码 ME57NV296N",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "16 HP / 25 SpA / 25 Spe",
+          "moves": [
+            "月亮之力",
+            "魔法闪耀",
+            "冥想",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "spread": "21 HP / 13 SpA / 32 Spe",
+          "moves": [
+            "巨声",
+            "流星群",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "spread": "31 HP / 1 Atk / 25 Def / 5 SpD / 4 Spe",
+          "moves": [
+            "闪焰冲锋",
+            "ＤＤ金勾臂",
+            "击掌奇袭",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 16 Atk / 17 SpD / 1 Spe",
+          "moves": [
+            "青草滑梯",
+            "木槌",
+            "急速折返",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Jolly",
+          "spread": "32 Atk / 2 Def / 32 Spe",
+          "moves": [
+            "克命爪",
+            "近身战",
+            "佯攻",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "gholdengo",
+          "pokemonName": "Gholdengo",
+          "item": "Life Orb",
+          "ability": "Good as Gold",
+          "nature": "Modest",
+          "spread": "17 HP / 17 SpA / 32 Spe",
+          "moves": [
+            "淘金潮",
+            "暗影球",
+            "诡计",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb23",
       "title": "DjSanders' Metagross Floette Team",
       "author": "DjSanders",
@@ -338117,6 +340156,120 @@
             "看我嘛",
             "愤怒门牙",
             "挑衅"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc22",
+      "title": "PiyoLily145's Golisopod Rillaboom Team",
+      "author": "PiyoLily145",
+      "owner": "piyolily145",
+      "teamId": "MC22",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/piyolily145/status/2097701546507272273?s=46",
+      "platformUrl": "https://pokepast.es/8e37c3b00cbba6b6",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "具甲武者（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 PiyoLily145，队伍码 MAYNFW4V79",
+      "members": [
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Brave",
+          "spread": "32 HP / 32 Atk / 1 Def / 1 SpD",
+          "moves": [
+            "迎头一击",
+            "吸血",
+            "近身战",
+            "铁头"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Modest",
+          "spread": "1 HP / 32 SpA / 1 SpD / 32 Spe",
+          "moves": [
+            "巨声",
+            "流星群",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Leftovers",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "spread": "32 HP / 1 Atk / 10 Def / 10 SpD / 13 Spe",
+          "moves": [
+            "闪焰冲锋",
+            "地狱突刺",
+            "抛下狠话",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "6 HP / 18 Atk / 29 Def / 1 SpD / 12 Spe",
+          "moves": [
+            "扫墓",
+            "波动冲",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "18 HP / 32 Atk / 3 Def / 12 SpD / 1 Spe",
+          "moves": [
+            "木槌",
+            "青草滑梯",
+            "急速折返",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "farigiraf",
+          "pokemonName": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Calm",
+          "spread": "18 HP / 20 Def / 23 SpD / 5 Spe",
+          "moves": [
+            "精神强念",
+            "戏法空间",
+            "帮助",
+            "守住"
           ]
         }
       ],
@@ -338344,6 +340497,120 @@
             "岩崩",
             "跺脚",
             "龙爪"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc21",
+      "title": "gravity030's Salamence Delphox Team",
+      "author": "gravity030",
+      "owner": "gravity030",
+      "teamId": "MC21",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/gravity030/status/2097687511426560199?s=46",
+      "platformUrl": "https://pokepast.es/2f512d91f56e0830",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "妖火红狐（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 gravity030，队伍码 F7H4HCA3VN",
+      "members": [
+        {
+          "pokemonId": "delphoxmega",
+          "pokemonName": "Delphox-Mega",
+          "item": "Delphoxite",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "spread": "1 HP / 2 Def / 31 SpA / 32 Spe",
+          "moves": [
+            "热风",
+            "精神强念",
+            "再来一次",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Jolly",
+          "spread": "1 HP / 32 Atk / 1 Def / 32 Spe",
+          "moves": [
+            "舍身冲撞",
+            "龙爪",
+            "豁出去",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "glimmora",
+          "pokemonName": "Glimmora",
+          "item": "Focus Sash",
+          "ability": "Toxic Debris",
+          "nature": "Modest",
+          "spread": "1 HP / 1 Def / 32 SpA / 32 Spe",
+          "moves": [
+            "力量宝石",
+            "污泥炸弹",
+            "大地之力",
+            "尖刺防守"
+          ]
+        },
+        {
+          "pokemonId": "whimsicott",
+          "pokemonName": "Whimsicott",
+          "item": "Life Orb",
+          "ability": "Prankster",
+          "nature": "Modest",
+          "spread": "32 SpA / 2 SpD / 32 Spe",
+          "moves": [
+            "顺风",
+            "月亮之力",
+            "光墙",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Chople Berry",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "32 HP / 15 Atk / 19 SpD",
+          "moves": [
+            "突袭",
+            "仆刀",
+            "踢倒",
+            "铁头"
+          ]
+        },
+        {
+          "pokemonId": "garchomp",
+          "pokemonName": "Garchomp",
+          "item": "Choice Scarf",
+          "ability": "Rough Skin",
+          "nature": "Jolly",
+          "spread": "6 HP / 28 Atk / 32 Spe",
+          "moves": [
+            "地震",
+            "龙爪",
+            "岩崩",
+            "跺脚"
           ]
         }
       ],
@@ -338580,6 +340847,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc20",
+      "title": "WyatVGC's Salamence Kingambit Team",
+      "author": "Wyatt McDonald",
+      "owner": "wyatvgc",
+      "teamId": "MC20",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/wyatvgc/status/2097699878990389250?s=46",
+      "platformUrl": "https://pokepast.es/5b9fae64b204f805",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Wyatt McDonald，队伍码 4FDTHFE83V",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "32 HP / 12 Def / 5 SpA / 17 Spe",
+          "moves": [
+            "月亮之力",
+            "魔法闪耀",
+            "冥想",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Hasty",
+          "spread": "32 Atk / 2 SpA / 32 Spe",
+          "moves": [
+            "舍身冲撞",
+            "巨声",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Sassy",
+          "spread": "32 HP / 4 Def / 30 SpD",
+          "moves": [
+            "闪焰冲锋",
+            "地狱突刺",
+            "抛下狠话",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 5 Atk / 27 SpD / 2 Spe",
+          "moves": [
+            "木槌",
+            "青草滑梯",
+            "急速折返",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "近身战",
+            "克命爪",
+            "剑舞",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Chople Berry",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "9 HP / 25 Atk / 32 SpD",
+          "moves": [
+            "仆刀",
+            "铁头",
+            "踢倒",
+            "突袭"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb20",
       "title": "Riopaser's Staraptor Charizard-Y Team",
       "author": "Eric Ríos",
@@ -338807,6 +341188,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc19",
+      "title": "indigo_telecas' Charizard-Y Sylveon Team",
+      "author": "indigo_telecas",
+      "owner": "indigo_telecas",
+      "teamId": "MC19",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/indigo_telecas/status/2097613665579180339?s=46",
+      "platformUrl": "https://pokepast.es/d7be7226c71f3624",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "喷火龙（Mega Y）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 indigo_telecas",
+      "members": [
+        {
+          "pokemonId": "charizardmegay",
+          "pokemonName": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "spread": "12 HP / 14 Def / 8 SpA / 32 Spe",
+          "moves": [
+            "热风",
+            "气象球",
+            "日光束",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Modest",
+          "spread": "4 HP / 30 SpA / 32 Spe",
+          "moves": [
+            "巨声",
+            "流星群",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Focus Sash",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "32 Atk / 2 Def / 32 Spe",
+          "moves": [
+            "水流裂破",
+            "扫墓",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 5 Atk / 10 Def / 16 SpD / 3 Spe",
+          "moves": [
+            "木槌",
+            "青草滑梯",
+            "急速折返",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "2 HP / 17 Atk / 32 Def / 15 Spe",
+          "moves": [
+            "近身战",
+            "克命爪",
+            "击掌奇袭",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sylveon",
+          "pokemonName": "Sylveon",
+          "item": "Fairy Feather",
+          "ability": "Pixilate",
+          "nature": "Modest",
+          "spread": "30 HP / 20 Def / 10 SpA / 6 Spe",
+          "moves": [
+            "巨声",
+            "电光一闪",
+            "哈欠",
+            "看穿"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb19",
       "title": "dyeittight's Eelektross Grimmsnarl Team",
       "author": "dyeittight",
@@ -339027,6 +341522,120 @@
             "龙爪",
             "剑舞",
             "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc18",
+      "title": "Elise's Salamence Rillaboom Team",
+      "author": "Naoyuki Matsuhashi",
+      "owner": "eripompudding",
+      "teamId": "MC18",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/eripompudding/status/2097678820140868014?s=46",
+      "platformUrl": "https://pokepast.es/0071e895c381dd1c",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Naoyuki Matsuhashi，队伍码 MS5HHGYW2K",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "28 HP / 1 Def / 5 SpA / 32 Spe",
+          "moves": [
+            "月亮之力",
+            "魔法闪耀",
+            "冥想",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Modest",
+          "spread": "16 HP / 20 SpA / 30 Spe",
+          "moves": [
+            "巨声",
+            "喷射火焰",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "spread": "32 HP / 14 Def / 6 SpD / 14 Spe",
+          "moves": [
+            "闪焰冲锋",
+            "地狱突刺",
+            "击掌奇袭",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "4 HP / 18 Atk / 1 Def / 15 SpD / 28 Spe",
+          "moves": [
+            "波动冲",
+            "扫墓",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Occa Berry",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 15 Atk / 13 SpD / 6 Spe",
+          "moves": [
+            "木槌",
+            "青草滑梯",
+            "十万马力",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "32 HP / 3 Atk / 11 Def / 13 SpD / 6 Spe",
+          "moves": [
+            "克命爪",
+            "近身战",
+            "岩崩",
+            "剑舞"
           ]
         }
       ],
@@ -339261,6 +341870,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc17",
+      "title": "Apex__Dragon's Floette Rillaboom Team",
+      "author": "Apex__Dragon",
+      "owner": "apex__dragon",
+      "teamId": "MC17",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/apex__dragon/status/2097656794906828924?s=46",
+      "platformUrl": "https://pokepast.es/89faa497014b5641",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Apex__Dragon，队伍码 2ELKCGFLT9",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "22 HP / 4 Def / 20 SpA / 20 Spe",
+          "moves": [
+            "月亮之力",
+            "魔法闪耀",
+            "破灭之光",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "spread": "13 HP / 21 SpA / 32 Spe",
+          "moves": [
+            "巨声",
+            "流星群",
+            "热风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "4 HP / 18 Atk / 4 Def / 15 SpD / 25 Spe",
+          "moves": [
+            "波动冲",
+            "扫墓",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 17 Atk / 17 SpD",
+          "moves": [
+            "木槌",
+            "青草滑梯",
+            "击掌奇袭",
+            "十万马力"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Jolly",
+          "spread": "32 Atk / 1 Def / 1 SpD / 32 Spe",
+          "moves": [
+            "近身战",
+            "克命爪",
+            "击掌奇袭",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Chople Berry",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "32 HP / 15 Atk / 19 SpD",
+          "moves": [
+            "仆刀",
+            "铁头",
+            "突袭",
+            "踢倒"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb17",
       "title": "jortchamp's Pyroar Mimikyu Team",
       "author": "jortchamp",
@@ -339481,6 +342204,120 @@
             "龙爪",
             "地震",
             "岩崩",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc16",
+      "title": "rioreumi's Salamence Torkoal Team",
+      "author": "rioreumi",
+      "owner": "rioreumi",
+      "teamId": "MC16",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/rioreumi/status/2097648821216145702?s=46",
+      "platformUrl": "https://pokepast.es/07e91402b74462ef",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "具甲武者（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 rioreumi，队伍码 KF5PSWX862",
+      "members": [
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Brave",
+          "spread": "32 HP / 32 Atk / 2 SpD",
+          "moves": [
+            "铁头",
+            "近身战",
+            "吸血",
+            "水流喷射"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Modest",
+          "spread": "32 HP / 2 SpA / 32 SpD",
+          "moves": [
+            "巨声",
+            "热风",
+            "羽栖",
+            "顺风"
+          ]
+        },
+        {
+          "pokemonId": "torkoal",
+          "pokemonName": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "nature": "Quiet",
+          "spread": "32 HP / 32 SpA / 2 SpD",
+          "moves": [
+            "喷火",
+            "热风",
+            "气象球",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Life Orb",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "24 HP / 32 Atk / 10 Spe",
+          "moves": [
+            "鼓击",
+            "青草滑梯",
+            "十万马力",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "近身战",
+            "毒击",
+            "岩崩",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "farigiraf",
+          "pokemonName": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Modest",
+          "spread": "19 HP / 20 Def / 10 SpA / 17 SpD",
+          "moves": [
+            "精神强念",
+            "十万伏特",
+            "戏法空间",
             "守住"
           ]
         }
@@ -339716,6 +342553,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc15",
+      "title": "metalderk's Baxcalibur Golisopod Team",
+      "author": "metalderk",
+      "owner": "derkpkmn",
+      "teamId": "MC15",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/derkpkmn/status/2097623737059152093?s=46",
+      "platformUrl": "https://pokepast.es/132a77c04c372fbe",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "戟脊龙（Mega）",
+        "具甲武者（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 metalderk，队伍码 LT6EMR54YS",
+      "members": [
+        {
+          "pokemonId": "baxcaliburmega",
+          "pokemonName": "Baxcalibur-Mega",
+          "item": "Baxcalibrite",
+          "ability": "Thermal Exchange",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 1 SpD / 1 Spe",
+          "moves": [
+            "巨剑突击",
+            "冰柱坠击",
+            "守住",
+            "冰砾"
+          ]
+        },
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 2 SpD",
+          "moves": [
+            "突袭",
+            "吸血",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Chople Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "spread": "32 HP / 8 Atk / 11 Def / 12 SpD / 3 Spe",
+          "moves": [
+            "击掌奇袭",
+            "鬼火",
+            "地狱突刺",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "pelipper",
+          "pokemonName": "Pelipper",
+          "item": "Sitrus Berry",
+          "ability": "Drizzle",
+          "nature": "Modest",
+          "spread": "31 HP / 2 Def / 5 SpA / 16 SpD / 12 Spe",
+          "moves": [
+            "广域防守",
+            "顺风",
+            "暴风",
+            "气象球"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Jolly",
+          "spread": "12 HP / 32 Atk / 4 SpD / 18 Spe",
+          "moves": [
+            "近身战",
+            "克命爪",
+            "击掌奇袭",
+            "快速防守"
+          ]
+        },
+        {
+          "pokemonId": "farigiraf",
+          "pokemonName": "Farigiraf",
+          "item": "Colbur Berry",
+          "ability": "Armor Tail",
+          "nature": "Bold",
+          "spread": "25 HP / 26 Def / 15 SpD",
+          "moves": [
+            "双光束",
+            "十万伏特",
+            "戏法空间",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb15",
       "title": "Sole Survivor's Raichu-X Metagross Team",
       "author": "Sole Survivor",
@@ -339936,6 +342887,120 @@
             "电光束",
             "流星群",
             "加农光炮",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc14",
+      "title": "Sahil's Golisopod Charizard-Y Team",
+      "author": "Sahil",
+      "owner": "shaikhvgc786",
+      "teamId": "MC14",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/shaikhvgc786/status/2097614551009378309?s=46",
+      "platformUrl": "https://pokepast.es/b70d72f44626b60d",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "喷火龙（Mega Y）",
+        "具甲武者（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Sahil，队伍码 LQ9WRH3FVL",
+      "members": [
+        {
+          "pokemonId": "charizardmegay",
+          "pokemonName": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Modest",
+          "spread": "32 HP / 27 Def / 1 SpA / 6 Spe",
+          "moves": [
+            "热风",
+            "气象球",
+            "日光束",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Brave",
+          "spread": "32 HP / 32 Atk / 1 Def / 1 SpD",
+          "moves": [
+            "吸血",
+            "岩崩",
+            "铁头",
+            "广域防守"
+          ]
+        },
+        {
+          "pokemonId": "torkoal",
+          "pokemonName": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "nature": "Quiet",
+          "spread": "32 HP / 32 SpA / 2 SpD",
+          "moves": [
+            "热风",
+            "喷火",
+            "守住",
+            "大地之力"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Psychic Seed",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
+          "spread": "32 HP / 32 Def / 1 SpD",
+          "moves": [
+            "精神强念",
+            "看我嘛",
+            "帮助",
+            "戏法空间"
+          ]
+        },
+        {
+          "pokemonId": "farigiraf",
+          "pokemonName": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Quiet",
+          "spread": "27 HP / 27 Def / 12 SpD",
+          "moves": [
+            "广域战力",
+            "戏法空间",
+            "诡计",
+            "巨声"
+          ]
+        },
+        {
+          "pokemonId": "hatterene",
+          "pokemonName": "Hatterene",
+          "item": "Life Orb",
+          "ability": "Magic Bounce",
+          "nature": "Quiet",
+          "spread": "32 HP / 2 Def / 32 SpA",
+          "moves": [
+            "魔法闪耀",
+            "戏法空间",
+            "广域战力",
             "守住"
           ]
         }
@@ -340170,6 +343235,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc13",
+      "title": "Elm's Baxcalibur Floette Team",
+      "author": "Motochika Nabeshima",
+      "owner": "elm_motochika",
+      "teamId": "MC13",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/elm_motochika/status/2097640438891229519?s=20",
+      "platformUrl": "https://pokepast.es/5268ba8166d67ebf",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "戟脊龙（Mega）",
+        "永恒花叶蒂（Mega）（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Motochika Nabeshima，队伍码 0GFR19MANX",
+      "members": [
+        {
+          "pokemonId": "baxcaliburmega",
+          "pokemonName": "Baxcalibur-Mega",
+          "item": "Baxcalibrite",
+          "ability": "Thermal Exchange",
+          "nature": "Adamant",
+          "spread": "9 HP / 31 Atk / 26 Spe",
+          "moves": [
+            "冰砾",
+            "守住",
+            "剑舞",
+            "巨剑突击"
+          ]
+        },
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Timid",
+          "spread": "4 HP / 14 Def / 26 SpA / 22 Spe",
+          "moves": [
+            "月亮之力",
+            "守住",
+            "魔法闪耀",
+            "破灭之光"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Chople Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "spread": "32 HP / 1 Atk / 13 Def / 20 SpD",
+          "moves": [
+            "闪焰冲锋",
+            "抛下狠话",
+            "击掌奇袭",
+            "地狱突刺"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "2 HP / 18 Atk / 14 Def / 32 Spe",
+          "moves": [
+            "波动冲",
+            "守住",
+            "水流喷射",
+            "扫墓"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Sitrus Berry",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "31 HP / 5 Atk / 24 SpD / 6 Spe",
+          "moves": [
+            "木槌",
+            "急速折返",
+            "击掌奇袭",
+            "青草滑梯"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Jolly",
+          "spread": "32 Atk / 2 Def / 32 Spe",
+          "moves": [
+            "克命爪",
+            "守住",
+            "杂技",
+            "近身战"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb13",
       "title": "Kaguya's Mawile Swampert Team",
       "author": "Blake Falls",
@@ -340391,6 +343570,120 @@
             "光墙",
             "电磁波",
             "魔法闪耀"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc12",
+      "title": "Xena's Gardevoir Typhlosion-Hisui Team",
+      "author": "Xena",
+      "owner": "Xenagaming248",
+      "teamId": "MC12",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/Xenagaming248/status/2097633598774075893?s=20",
+      "platformUrl": "https://pokepast.es/666b7365ce0b35f6",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "沙奈朵（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Xena，队伍码 2CEKEHREVC",
+      "members": [
+        {
+          "pokemonId": "gardevoirmega",
+          "pokemonName": "Gardevoir-Mega",
+          "item": "Gardevoirite",
+          "ability": "Trace",
+          "nature": "Modest",
+          "spread": "32 HP / 9 Def / 25 SpA",
+          "moves": [
+            "巨声",
+            "广域战力",
+            "戏法空间",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Naive",
+          "spread": "1 HP / 32 Atk / 1 SpA / 32 Spe",
+          "moves": [
+            "舍身冲撞",
+            "顺风",
+            "巨声",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "torkoal",
+          "pokemonName": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "nature": "Quiet",
+          "spread": "32 HP / 1 Def / 32 SpA / 1 SpD",
+          "moves": [
+            "喷火",
+            "帮助",
+            "气象球",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "typhlosionhisui",
+          "pokemonName": "Typhlosion-Hisui",
+          "item": "Choice Scarf",
+          "ability": "Frisk",
+          "nature": "Timid",
+          "spread": "1 HP / 1 Def / 32 SpA / 32 Spe",
+          "moves": [
+            "喷火",
+            "热风",
+            "暗影球",
+            "过热"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "击掌奇袭",
+            "克命爪",
+            "近身战",
+            "岩崩"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Wide Lens",
+          "ability": "Psychic Surge",
+          "nature": "Bold",
+          "spread": "32 HP / 32 Def / 2 SpD",
+          "moves": [
+            "戏法空间",
+            "看我嘛",
+            "帮助",
+            "唱歌"
           ]
         }
       ],
@@ -340625,6 +343918,121 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc11",
+      "title": "Panda's Salamence Tailwind Team",
+      "author": "Justin Tang",
+      "owner": "unironicpanda",
+      "teamId": "MC11",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://www.youtube.com/watch?v=S5AmwjTifdQ",
+      "platformUrl": "https://pokepast.es/fe12c887687cf59c",
+      "season": "M-C",
+      "format": "线上赛事 / Video",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventName": "Video",
+      "eventType": "线上赛事",
+      "region": "线上",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "线上",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "Video，作者 Justin Tang",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Timid",
+          "spread": "4 HP / 8 Def / 32 SpA / 22 Spe",
+          "moves": [
+            "月亮之力",
+            "魔法闪耀",
+            "破灭之光",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Hasty",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "顺风",
+            "巨声",
+            "舍身冲撞",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "4 HP / 18 Atk / 4 Def / 15 SpD / 25 Spe",
+          "moves": [
+            "波动冲",
+            "扫墓",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "近身战",
+            "克命爪",
+            "击掌奇袭",
+            "佯攻"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Chople Berry",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "32 HP / 15 Atk / 19 SpD",
+          "moves": [
+            "突袭",
+            "仆刀",
+            "踢倒",
+            "铁头"
+          ]
+        },
+        {
+          "pokemonId": "garchomp",
+          "pokemonName": "Garchomp",
+          "item": "Choice Scarf",
+          "ability": "Rough Skin",
+          "nature": "Adamant",
+          "spread": "10 HP / 20 Atk / 9 Def / 27 Spe",
+          "moves": [
+            "龙爪",
+            "跺脚",
+            "地震",
+            "岩崩"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb11",
       "title": "Sarapoke0914's Swampert Metagross Team",
       "author": "Sarapoke0914",
@@ -340846,6 +344254,121 @@
             "突袭",
             "剑舞",
             "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc10",
+      "title": "Panda's Terrain Pulse Blastoise Team",
+      "author": "Justin Tang",
+      "owner": "unironicpanda",
+      "teamId": "MC10",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://www.youtube.com/watch?v=S5AmwjTifdQ",
+      "platformUrl": "https://pokepast.es/81427a109e744097",
+      "season": "M-C",
+      "format": "线上赛事 / Video",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventName": "Video",
+      "eventType": "线上赛事",
+      "region": "线上",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "线上",
+        "水箭龟（Mega）",
+        "永恒花叶蒂（Mega）（Mega）"
+      ],
+      "summary": "Video，作者 Justin Tang",
+      "members": [
+        {
+          "pokemonId": "blastoisemega",
+          "pokemonName": "Blastoise-Mega",
+          "item": "Blastoisinite",
+          "ability": "Mega Launcher",
+          "nature": "Modest",
+          "spread": "22 HP / 25 SpA / 19 Spe",
+          "moves": [
+            "破壳",
+            "大地波动",
+            "喷水",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Timid",
+          "spread": "10 HP / 23 Def / 1 SpA / 32 Spe",
+          "moves": [
+            "魔法闪耀",
+            "吸取之吻",
+            "守住",
+            "冥想"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Careful",
+          "spread": "32 HP / 14 Def / 20 SpD",
+          "moves": [
+            "击掌奇袭",
+            "闪焰冲锋",
+            "ＤＤ金勾臂",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "32 HP / 24 Atk / 1 Def / 1 SpD / 8 Spe",
+          "moves": [
+            "击掌奇袭",
+            "木槌",
+            "青草滑梯",
+            "十万马力"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "近身战",
+            "克命爪",
+            "岩石封锁",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Rocky Helmet",
+          "ability": "Psychic Surge",
+          "nature": "Relaxed",
+          "spread": "32 HP / 32 Def / 2 SpD",
+          "moves": [
+            "看我嘛",
+            "精神强念",
+            "帮助",
+            "戏法空间"
           ]
         }
       ],
@@ -341079,6 +344602,121 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc9",
+      "title": "Panda's Coaching Baxcalibur Team",
+      "author": "Justin Tang",
+      "owner": "unironicpanda",
+      "teamId": "MC9",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://www.youtube.com/watch?v=S5AmwjTifdQ",
+      "platformUrl": "https://pokepast.es/b4465e52a2df6d1e",
+      "season": "M-C",
+      "format": "线上赛事 / Video",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventName": "Video",
+      "eventType": "线上赛事",
+      "region": "线上",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "线上",
+        "戟脊龙（Mega）",
+        "雪妖女（Mega）"
+      ],
+      "summary": "Video，作者 Justin Tang",
+      "members": [
+        {
+          "pokemonId": "baxcaliburmega",
+          "pokemonName": "Baxcalibur-Mega",
+          "item": "Baxcalibrite",
+          "ability": "Thermal Exchange",
+          "nature": "Adamant",
+          "spread": "32 HP / 16 Atk / 1 Def / 4 SpD / 13 Spe",
+          "moves": [
+            "鳞射",
+            "冰柱坠击",
+            "冰砾",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "froslassmega",
+          "pokemonName": "Froslass-Mega",
+          "item": "Froslassite",
+          "ability": "Cursed Body",
+          "nature": "Timid",
+          "spread": "25 HP / 14 SpD / 27 Spe",
+          "moves": [
+            "暴风雪",
+            "极光幕",
+            "暗影球",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "4 HP / 28 Atk / 13 Def / 21 Spe",
+          "moves": [
+            "波动冲",
+            "扫墓",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "14 HP / 32 Atk / 1 Def / 1 SpD / 18 Spe",
+          "moves": [
+            "击掌奇袭",
+            "木槌",
+            "十万马力",
+            "青草滑梯"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Unburden",
+          "nature": "Naive",
+          "spread": "32 Atk / 2 Def / 32 Spe",
+          "moves": [
+            "击掌奇袭",
+            "近身战",
+            "克命爪",
+            "指导"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Black Glasses",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 1 Def / 1 Spe",
+          "moves": [
+            "剑舞",
+            "仆刀",
+            "突袭",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb9",
       "title": "LenVGC's Swampert Archaludon Team",
       "author": "Alex Soto",
@@ -341299,6 +344937,120 @@
             "龙之波动",
             "电光束",
             "波导弹"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc8",
+      "title": "Panda's Hatterene Trick Room Team",
+      "author": "Justin Tang",
+      "owner": "unironicpanda",
+      "teamId": "MC8",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://www.youtube.com/watch?v=S5AmwjTifdQ",
+      "platformUrl": "https://pokepast.es/7b073199fc857b04",
+      "season": "M-C",
+      "format": "线上赛事 / Video",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventName": "Video",
+      "eventType": "线上赛事",
+      "region": "线上",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "线上",
+        "喷火龙（Mega Y）"
+      ],
+      "summary": "Video，作者 Justin Tang",
+      "members": [
+        {
+          "pokemonId": "charizardmegay",
+          "pokemonName": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Modest",
+          "spread": "22 HP / 16 Def / 11 SpA / 17 Spe",
+          "moves": [
+            "热风",
+            "过热",
+            "日光束",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "White Herb",
+          "ability": "Intimidate",
+          "nature": "Brave",
+          "spread": "32 HP / 31 Atk / 3 Def",
+          "moves": [
+            "闪焰冲锋",
+            "ＤＤ金勾臂",
+            "近身战",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "torkoal",
+          "pokemonName": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "nature": "Quiet",
+          "spread": "32 HP / 32 SpA / 2 SpD",
+          "moves": [
+            "喷火",
+            "气象球",
+            "大地之力",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Rocky Helmet",
+          "ability": "Psychic Surge",
+          "nature": "Relaxed",
+          "spread": "32 HP / 32 Def / 2 SpD",
+          "moves": [
+            "看我嘛",
+            "戏法空间",
+            "帮助",
+            "大地波动"
+          ]
+        },
+        {
+          "pokemonId": "farigiraf",
+          "pokemonName": "Farigiraf",
+          "item": "Sitrus Berry",
+          "ability": "Armor Tail",
+          "nature": "Modest",
+          "spread": "29 HP / 3 Def / 2 SpA / 32 SpD",
+          "moves": [
+            "广域战力",
+            "戏法空间",
+            "十万伏特",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "hatterene",
+          "pokemonName": "Hatterene",
+          "item": "Life Orb",
+          "ability": "Magic Bounce",
+          "nature": "Quiet",
+          "spread": "27 HP / 7 Def / 32 SpA",
+          "moves": [
+            "广域战力",
+            "戏法空间",
+            "魔法闪耀",
+            "守住"
           ]
         }
       ],
@@ -341532,6 +345284,121 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc7",
+      "title": "Panda's Gardevoir Psyspam Team",
+      "author": "Justin Tang",
+      "owner": "unironicpanda",
+      "teamId": "MC7",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://www.youtube.com/watch?v=S5AmwjTifdQ",
+      "platformUrl": "https://pokepast.es/e6497a1a671dac90",
+      "season": "M-C",
+      "format": "线上赛事 / Video",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventName": "Video",
+      "eventType": "线上赛事",
+      "region": "线上",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "线上",
+        "喷火龙（Mega Y）",
+        "沙奈朵（Mega）"
+      ],
+      "summary": "Video，作者 Justin Tang",
+      "members": [
+        {
+          "pokemonId": "charizardmegay",
+          "pokemonName": "Charizard-Mega-Y",
+          "item": "Charizardite Y",
+          "ability": "Blaze",
+          "nature": "Timid",
+          "spread": "12 HP / 14 Def / 8 SpA / 32 Spe",
+          "moves": [
+            "热风",
+            "气象球",
+            "原始之力",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "gardevoirmega",
+          "pokemonName": "Gardevoir-Mega",
+          "item": "Gardevoirite",
+          "ability": "Trace",
+          "nature": "Modest",
+          "spread": "32 HP / 23 SpA / 11 Spe",
+          "moves": [
+            "巨声",
+            "十万伏特",
+            "广域战力",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "快速折返",
+            "扫墓",
+            "波动冲",
+            "水流喷射"
+          ]
+        },
+        {
+          "pokemonId": "venusaur",
+          "pokemonName": "Venusaur",
+          "item": "Focus Sash",
+          "ability": "Chlorophyll",
+          "nature": "Modest",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "飞叶风暴",
+            "污泥炸弹",
+            "催眠粉",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Psychic Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "近身战",
+            "垃圾射击",
+            "地狱突刺",
+            "岩石封锁"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Colbur Berry",
+          "ability": "Psychic Surge",
+          "nature": "Relaxed",
+          "spread": "32 HP / 32 Def / 2 SpD",
+          "moves": [
+            "看我嘛",
+            "帮助",
+            "戏法空间",
+            "封印"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb7",
       "title": "Maxime Solemn's Raichu-Y Staraptor Team",
       "author": "Maxime Solemn",
@@ -341753,6 +345620,120 @@
             "跺脚",
             "龙爪",
             "地震"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc6",
+      "title": "Panda's Psyspam Sand Team",
+      "author": "Justin Tang",
+      "owner": "unironicpanda",
+      "teamId": "MC6",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://www.youtube.com/watch?v=S5AmwjTifdQ",
+      "platformUrl": "https://pokepast.es/056e780a38dac900",
+      "season": "M-C",
+      "format": "线上赛事 / Video",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventName": "Video",
+      "eventType": "线上赛事",
+      "region": "线上",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "线上",
+        "班基拉斯（Mega）"
+      ],
+      "summary": "Video，作者 Justin Tang",
+      "members": [
+        {
+          "pokemonId": "tyranitarmega",
+          "pokemonName": "Tyranitar-Mega",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "nature": "Adamant",
+          "spread": "22 HP / 16 Atk / 7 Def / 21 Spe",
+          "moves": [
+            "岩崩",
+            "拍落",
+            "踢倒",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "excadrill",
+          "pokemonName": "Excadrill",
+          "item": "Focus Sash",
+          "ability": "Sand Rush",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "岩崩",
+            "地震",
+            "铁头",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Psychic Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "克命爪",
+            "近身战",
+            "杂技",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "indeedee",
+          "pokemonName": "Indeedee",
+          "item": "Choice Scarf",
+          "ability": "Psychic Surge",
+          "nature": "Modest",
+          "spread": "2 HP / 32 SpA / 32 Spe",
+          "moves": [
+            "广域战力",
+            "魔法闪耀",
+            "戏法",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "corviknight",
+          "pokemonName": "Corviknight",
+          "item": "Leftovers",
+          "ability": "Mirror Armor",
+          "nature": "Careful",
+          "spread": "19 HP / 11 Atk / 5 Def / 5 SpD / 26 Spe",
+          "moves": [
+            "勇鸟猛攻",
+            "羽栖",
+            "健美",
+            "顺风"
+          ]
+        },
+        {
+          "pokemonId": "hydreigon",
+          "pokemonName": "Hydreigon",
+          "item": "Haban Berry",
+          "ability": "Levitate",
+          "nature": "Timid",
+          "spread": "4 HP / 1 Def / 32 SpA / 1 SpD / 28 Spe",
+          "moves": [
+            "恶之波动",
+            "大声咆哮",
+            "流星群",
+            "守住"
           ]
         }
       ],
@@ -341987,6 +345968,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc5",
+      "title": "koyuki's Salamence Sneasler Team",
+      "author": "koyuki",
+      "owner": "yuki_pkmon",
+      "teamId": "MC5",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/yuki_pkmon/status/2097617964724048275?s=20",
+      "platformUrl": "https://pokepast.es/8f4c2600a4a63a90",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 koyuki，队伍码 37GME3HHVL",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "2 HP / 20 Def / 12 SpA / 32 Spe",
+          "moves": [
+            "魔法闪耀",
+            "破灭之光",
+            "月亮之力",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Timid",
+          "spread": "1 HP / 32 SpA / 1 SpD / 32 Spe",
+          "moves": [
+            "巨声",
+            "流星群",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "spread": "32 HP / 21 Def / 11 SpD / 2 Spe",
+          "moves": [
+            "闪焰冲锋",
+            "地狱突刺",
+            "抛下狠话",
+            "击掌奇袭"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "8 HP / 6 Atk / 32 Def / 20 Spe",
+          "moves": [
+            "波动冲",
+            "水流喷射",
+            "扫墓",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "20 HP / 32 Atk / 14 Spe",
+          "moves": [
+            "青草滑梯",
+            "木槌",
+            "击掌奇袭",
+            "急速折返"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Focus Sash",
+          "ability": "Poison Touch",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "毒击",
+            "近身战",
+            "击掌奇袭",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb5",
       "title": "tyo's Raichu-Y Ditto Team",
       "author": "Nikhil Reddy",
@@ -342213,6 +346308,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc4",
+      "title": "Kurotama's Golisopod Tyranitar Team",
+      "author": "Ryosuke Hamasato",
+      "owner": "bale_tottenham",
+      "teamId": "MC4",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/bale_tottenham/status/2097617868859068485?s=46",
+      "platformUrl": "https://pokepast.es/243c449b24b74266",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "具甲武者（Mega）",
+        "班基拉斯（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Ryosuke Hamasato，队伍码 JY0YN6MLE6",
+      "members": [
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Adamant",
+          "spread": "32 HP / 25 Atk / 9 SpD",
+          "moves": [
+            "吸血",
+            "铁头",
+            "突袭",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "tyranitarmega",
+          "pokemonName": "Tyranitar-Mega",
+          "item": "Tyranitarite",
+          "ability": "Sand Stream",
+          "nature": "Adamant",
+          "spread": "25 HP / 16 Atk / 25 Spe",
+          "moves": [
+            "岩崩",
+            "拍落",
+            "龙之舞",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "incineroar",
+          "pokemonName": "Incineroar",
+          "item": "Sitrus Berry",
+          "ability": "Intimidate",
+          "nature": "Impish",
+          "spread": "32 HP / 1 Atk / 16 Def / 10 SpD / 7 Spe",
+          "moves": [
+            "闪焰冲锋",
+            "ＤＤ金勾臂",
+            "击掌奇袭",
+            "抛下狠话"
+          ]
+        },
+        {
+          "pokemonId": "milotic",
+          "pokemonName": "Milotic",
+          "item": "Leftovers",
+          "ability": "Competitive",
+          "nature": "Modest",
+          "spread": "32 HP / 22 Def / 10 SpA / 2 Spe",
+          "moves": [
+            "热水",
+            "冰冻光束",
+            "自我再生",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "White Herb",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "20 HP / 31 Def / 15 Spe",
+          "moves": [
+            "克命爪",
+            "近身战",
+            "击掌奇袭",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sinistcha",
+          "pokemonName": "Sinistcha",
+          "item": "Colbur Berry",
+          "ability": "Hospitality",
+          "nature": "Bold",
+          "spread": "29 HP / 4 Def / 32 SpD / 1 Spe",
+          "moves": [
+            "刷刷茶炮",
+            "愤怒粉",
+            "戏法空间",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb4",
       "title": "Xeno's Staraptor Whimsicott Team",
       "author": "Eden Batchelor",
@@ -342432,6 +346641,119 @@
             "龙之波动",
             "暗影球",
             "流星群",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc3",
+      "title": "ausma's Golisopod Rain Team",
+      "author": "ausma",
+      "owner": "ausmacon",
+      "teamId": "MC3",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/ausmacon/status/2097600958645620778?s=46",
+      "platformUrl": "https://pokepast.es/40e7b4f7469d52ae",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "具甲武者（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 ausma，队伍码 7CS28A03AE",
+      "members": [
+        {
+          "pokemonId": "golisopodmega",
+          "pokemonName": "Golisopod-Mega",
+          "item": "Golisopite",
+          "ability": "Emergency Exit",
+          "nature": "Brave",
+          "spread": "32 HP / 32 Atk / 2 SpD",
+          "moves": [
+            "剑舞",
+            "水流喷射",
+            "吸血",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "nature": "Jolly",
+          "spread": "7 HP / 32 Atk / 27 Spe",
+          "moves": [
+            "扫墓",
+            "波动冲",
+            "水流喷射",
+            "快速折返"
+          ]
+        },
+        {
+          "pokemonId": "politoed",
+          "pokemonName": "Politoed",
+          "item": "Sitrus Berry",
+          "ability": "Drizzle",
+          "nature": "Calm",
+          "spread": "31 HP / 23 Def / 12 SpD",
+          "moves": [
+            "气象球",
+            "冰冻光束",
+            "帮助",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "lycanrocdusk",
+          "pokemonName": "Lycanroc-Dusk",
+          "item": "Focus Sash",
+          "ability": "Tough Claws",
+          "nature": "Jolly",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "岩崩",
+            "近身战",
+            "冲岩",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sinistcha",
+          "pokemonName": "Sinistcha",
+          "item": "Kasib Berry",
+          "ability": "Hospitality",
+          "nature": "Bold",
+          "spread": "32 HP / 14 Def / 20 SpD",
+          "moves": [
+            "刷刷茶炮",
+            "生命水滴",
+            "戏法空间",
+            "愤怒粉"
+          ]
+        },
+        {
+          "pokemonId": "archaludon",
+          "pokemonName": "Archaludon",
+          "item": "Leftovers",
+          "ability": "Stamina",
+          "nature": "Modest",
+          "spread": "32 HP / 2 SpA / 28 SpD / 4 Spe",
+          "moves": [
+            "电光束",
+            "加农光炮",
+            "龙之波动",
             "守住"
           ]
         }
@@ -342666,6 +346988,120 @@
       "metrics": {}
     },
     {
+      "id": "vgcpastes-mc2",
+      "title": "garganaci's Salamence Floette Team",
+      "author": "garganaci",
+      "owner": "garganaci",
+      "teamId": "MC2",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/garganaci/status/2097591998723313852?s=46",
+      "platformUrl": "https://pokepast.es/d7c70dff2bd9f5cf",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "永恒花叶蒂（Mega）（Mega）",
+        "暴飞龙（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 garganaci，队伍码 6D7MH3RT8D",
+      "members": [
+        {
+          "pokemonId": "floettemega",
+          "pokemonName": "Floette-Mega",
+          "item": "Floettite",
+          "ability": "Flower Veil",
+          "nature": "Modest",
+          "spread": "27 HP / 20 Def / 15 SpA / 4 Spe",
+          "moves": [
+            "月亮之力",
+            "魔法闪耀",
+            "冥想",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "salamencemega",
+          "pokemonName": "Salamence-Mega",
+          "item": "Salamencite",
+          "ability": "Intimidate",
+          "nature": "Hasty",
+          "spread": "18 Atk / 16 SpA / 32 Spe",
+          "moves": [
+            "舍身冲撞",
+            "巨声",
+            "顺风",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Life Orb",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "6 HP / 18 Atk / 32 Def / 10 Spe",
+          "moves": [
+            "波动冲",
+            "扫墓",
+            "水流喷射",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "rillaboom",
+          "pokemonName": "Rillaboom",
+          "item": "Miracle Seed",
+          "ability": "Grassy Surge",
+          "nature": "Adamant",
+          "spread": "17 HP / 25 Atk / 15 SpD / 9 Spe",
+          "moves": [
+            "青草滑梯",
+            "木槌",
+            "急速折返",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "sneasler",
+          "pokemonName": "Sneasler",
+          "item": "Grassy Seed",
+          "ability": "Unburden",
+          "nature": "Adamant",
+          "spread": "20 HP / 30 Atk / 1 Def / 15 Spe",
+          "moves": [
+            "击掌奇袭",
+            "近身战",
+            "克命爪",
+            "岩崩"
+          ]
+        },
+        {
+          "pokemonId": "kingambit",
+          "pokemonName": "Kingambit",
+          "item": "Focus Sash",
+          "ability": "Defiant",
+          "nature": "Adamant",
+          "spread": "2 HP / 32 Atk / 32 Spe",
+          "moves": [
+            "仆刀",
+            "铁头",
+            "突袭",
+            "剑舞"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
       "id": "vgcpastes-mb2",
       "title": "yuki_pkmon's Swampert Grimmsnarl Team",
       "author": "koyuki",
@@ -342886,6 +347322,120 @@
             "电光束",
             "大声咆哮",
             "流星群",
+            "守住"
+          ]
+        }
+      ],
+      "metrics": {}
+    },
+    {
+      "id": "vgcpastes-mc1",
+      "title": "Shmon's Gardevoir Gallade Team",
+      "author": "Simon Van Der Borght",
+      "owner": "shmonstah",
+      "teamId": "MC1",
+      "source": "VGCPastes Repository",
+      "sourceGroup": "VGCPastes Repository",
+      "sourceUrl": "https://x.com/shmonstah/status/2097603174928449566?s=46",
+      "platformUrl": "https://pokepast.es/f088ca02dfea05be",
+      "season": "M-C",
+      "format": "队伍分享",
+      "updatedAt": "2026-09-09",
+      "eventDate": "2026-09-09",
+      "eventType": "线上赛事",
+      "region": "其它",
+      "category": "表格收录队伍",
+      "detailLevel": "full",
+      "tags": [
+        "M-C",
+        "线上赛事",
+        "其它",
+        "沙奈朵（Mega）",
+        "艾路雷朵（Mega）"
+      ],
+      "summary": "VGCPastes 收录队伍，作者 Simon Van Der Borght，队伍码 JACB614WLG",
+      "members": [
+        {
+          "pokemonId": "gardevoirmega",
+          "pokemonName": "Gardevoir-Mega",
+          "item": "Gardevoirite",
+          "ability": "Trace",
+          "nature": "Modest",
+          "spread": "12 HP / 3 Def / 25 SpA / 1 SpD / 25 Spe",
+          "moves": [
+            "广域战力",
+            "波导弹",
+            "守住",
+            "巨声"
+          ]
+        },
+        {
+          "pokemonId": "torkoal",
+          "pokemonName": "Torkoal",
+          "item": "Charcoal",
+          "ability": "Drought",
+          "nature": "Quiet",
+          "spread": "32 HP / 1 Def / 32 SpA / 1 SpD",
+          "moves": [
+            "热风",
+            "喷火",
+            "气象球",
+            "守住"
+          ]
+        },
+        {
+          "pokemonId": "basculegion",
+          "pokemonName": "Basculegion",
+          "item": "Choice Scarf",
+          "ability": "Adaptability",
+          "nature": "Adamant",
+          "spread": "4 HP / 30 Atk / 32 Spe",
+          "moves": [
+            "波动冲",
+            "水流喷射",
+            "扫墓",
+            "快速折返"
+          ]
+        },
+        {
+          "pokemonId": "gallademega",
+          "pokemonName": "Gallade-Mega",
+          "item": "White Herb",
+          "ability": "Sharpness",
+          "nature": "Adamant",
+          "spread": "32 HP / 32 Atk / 2 Def",
+          "moves": [
+            "圣剑",
+            "戏法空间",
+            "精神利刃",
+            "广域防守"
+          ]
+        },
+        {
+          "pokemonId": "indeedeef",
+          "pokemonName": "Indeedee-F",
+          "item": "Colbur Berry",
+          "ability": "Psychic Surge",
+          "nature": "Relaxed",
+          "spread": "32 HP / 32 Def / 2 SpD",
+          "moves": [
+            "看我嘛",
+            "大地波动",
+            "帮助",
+            "戏法空间"
+          ]
+        },
+        {
+          "pokemonId": "hatterene",
+          "pokemonName": "Hatterene",
+          "item": "Life Orb",
+          "ability": "Magic Bounce",
+          "nature": "Quiet",
+          "spread": "32 HP / 32 SpA",
+          "moves": [
+            "魔法闪耀",
+            "戏法空间",
+            "广域战力",
             "守住"
           ]
         }
