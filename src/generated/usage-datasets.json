@@ -2,7 +2,7 @@
   "source": "GameWith JP",
   "sourceUrl": "https://gamewith.jp/pokemon-champions/558230",
   "defaultKey": "champs-season-9-rule-1",
-  "updatedAt": "2026-12-08T07:42:02.201Z",
+  "updatedAt": "2026-12-08T20:25:39.236Z",
   "datasets": {
     "champs-season-6-rule-1": {
       "source": "GameWith JP",
@@ -885148,15 +885148,15 @@
     "champs-season-9-rule-1": {
       "source": "GameWith JP",
       "sourceUrl": "https://gamewith.jp/pokemon-champions/558230",
-      "sourceUpdatedAt": "2026-12-07T18:23:48.000Z",
+      "sourceUpdatedAt": "2026-12-08T15:23:17.000Z",
       "trainerSourceUrl": "https://op.gg/pokemon-champions/leaderboards?format=double&season=m-9",
       "format": "champs-season-9-rule-1",
       "regulation": "M-D",
       "battle": "Doubles",
       "season": "9",
       "rule": "1",
-      "date": "2026-12-08",
-      "updatedAt": "2026-12-08T07:42:00.693Z",
+      "date": "2026-12-09",
+      "updatedAt": "2026-12-08T20:25:37.598Z",
       "count": 287,
       "missingPokemon": [
         {
@@ -960587,7 +960587,7 @@
     "champs-season-9-rule-2": {
       "source": "GameWith JP",
       "sourceUrl": "https://gamewith.jp/pokemon-champions/555373",
-      "sourceUpdatedAt": "2026-12-07T23:58:11.000Z",
+      "sourceUpdatedAt": "2026-12-08T07:42:13.000Z",
       "trainerSourceUrl": "https://op.gg/pokemon-champions/leaderboards?format=single&season=m-9",
       "format": "champs-season-9-rule-2",
       "regulation": "M-D",
@@ -960595,7 +960595,7 @@
       "season": "9",
       "rule": "2",
       "date": "2026-12-08",
-      "updatedAt": "2026-12-08T07:42:02.201Z",
+      "updatedAt": "2026-12-08T20:25:39.236Z",
       "count": 287,
       "missingPokemon": [
         {
