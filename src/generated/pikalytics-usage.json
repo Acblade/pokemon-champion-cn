@@ -4,14 +4,14 @@
   "sourceUpdatedAt": "2026-12-19T16:27:22.000Z",
   "trainerSource": "Battle Database Champions",
   "trainerSourceUrl": "https://champs.pokedb.tokyo/trainer/list?season=9&rule=1",
-  "trainerRankingsUpdatedAt": "2026-12-19T18:25:48.799Z",
+  "trainerRankingsUpdatedAt": "2026-12-19T22:08:02.806Z",
   "format": "champs-season-9-rule-1",
   "regulation": "M-D",
   "battle": "Doubles",
   "season": "9",
   "rule": "1",
   "date": "2026-12-20",
-  "updatedAt": "2026-12-19T18:25:48.799Z",
+  "updatedAt": "2026-12-19T22:08:02.806Z",
   "count": 287,
   "missingPokemon": [
     {
@@ -21,7 +21,7 @@
     }
   ],
   "trainerRankingsAvailable": true,
-  "trainerRankingsNote": "OP.GG 同步失败，当前显示 Battle Database 数据：OP.GG page 4 card rankings were not found",
+  "trainerRankingsNote": "OP.GG 同步失败，当前显示 Battle Database 数据：OP.GG page 3 card rankings were not found",
   "trainerRankings": [
     {
       "rank": 1,
