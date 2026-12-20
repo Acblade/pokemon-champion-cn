@@ -2,7 +2,7 @@
   "source": "GameWith JP",
   "sourceUrl": "https://gamewith.jp/pokemon-champions/558230",
   "defaultKey": "champs-season-9-rule-1",
-  "updatedAt": "2026-12-20T17:46:39.300Z",
+  "updatedAt": "2026-12-20T21:36:52.807Z",
   "datasets": {
     "champs-season-6-rule-1": {
       "source": "GameWith JP",
@@ -885151,14 +885151,14 @@
       "sourceUpdatedAt": "2026-12-20T04:25:24.000Z",
       "trainerSource": "Battle Database Champions",
       "trainerSourceUrl": "https://champs.pokedb.tokyo/trainer/list?season=9&rule=1",
-      "trainerRankingsUpdatedAt": "2026-12-20T17:46:35.466Z",
+      "trainerRankingsUpdatedAt": "2026-12-20T21:36:50.200Z",
       "format": "champs-season-9-rule-1",
       "regulation": "M-D",
       "battle": "Doubles",
       "season": "9",
       "rule": "1",
       "date": "2026-12-20",
-      "updatedAt": "2026-12-20T17:46:35.466Z",
+      "updatedAt": "2026-12-20T21:36:50.200Z",
       "count": 287,
       "missingPokemon": [
         {
@@ -885168,7 +885168,7 @@
         }
       ],
       "trainerRankingsAvailable": true,
-      "trainerRankingsNote": "OP.GG 同步失败，当前显示 Battle Database 数据：OP.GG page 5 card rankings were not found",
+      "trainerRankingsNote": "OP.GG 同步失败，当前显示 Battle Database 数据：OP.GG page 1 card rankings were not found",
       "trainerRankings": [
         {
           "rank": 1,
@@ -970413,14 +970413,14 @@
       "sourceUpdatedAt": "2026-12-20T15:17:03.000Z",
       "trainerSource": "Battle Database Champions",
       "trainerSourceUrl": "https://champs.pokedb.tokyo/trainer/list?season=9&rule=0",
-      "trainerRankingsUpdatedAt": "2026-12-20T17:46:39.300Z",
+      "trainerRankingsUpdatedAt": "2026-12-20T21:36:52.807Z",
       "format": "champs-season-9-rule-2",
       "regulation": "M-D",
       "battle": "Singles",
       "season": "9",
       "rule": "2",
       "date": "2026-12-21",
-      "updatedAt": "2026-12-20T17:46:39.300Z",
+      "updatedAt": "2026-12-20T21:36:52.807Z",
       "count": 287,
       "missingPokemon": [
         {
