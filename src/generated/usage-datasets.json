@@ -2,7 +2,7 @@
   "source": "GameWith JP",
   "sourceUrl": "https://gamewith.jp/pokemon-champions/558230",
   "defaultKey": "champs-season-9-rule-1",
-  "updatedAt": "2026-12-31T18:45:21.230Z",
+  "updatedAt": "2027-01-01T00:33:57.628Z",
   "datasets": {
     "champs-season-6-rule-1": {
       "source": "GameWith JP",
@@ -885148,17 +885148,17 @@
     "champs-season-9-rule-1": {
       "source": "GameWith JP",
       "sourceUrl": "https://gamewith.jp/pokemon-champions/558230",
-      "sourceUpdatedAt": "2026-12-31T05:43:33.000Z",
+      "sourceUpdatedAt": "2026-12-31T21:18:16.000Z",
       "trainerSource": "Battle Database Champions",
       "trainerSourceUrl": "https://champs.pokedb.tokyo/trainer/list?season=9&rule=1",
-      "trainerRankingsUpdatedAt": "2026-12-31T18:45:17.293Z",
+      "trainerRankingsUpdatedAt": "2027-01-01T00:33:54.893Z",
       "format": "champs-season-9-rule-1",
       "regulation": "M-D",
       "battle": "Doubles",
       "season": "9",
       "rule": "1",
-      "date": "2026-12-31",
-      "updatedAt": "2026-12-31T18:45:17.293Z",
+      "date": "2027-01-01",
+      "updatedAt": "2027-01-01T00:33:54.893Z",
       "count": 287,
       "missingPokemon": [
         {
@@ -885168,7 +885168,7 @@
         }
       ],
       "trainerRankingsAvailable": true,
-      "trainerRankingsNote": "OP.GG 同步失败，当前显示 Battle Database 数据：OP.GG page 6 card rankings were not found",
+      "trainerRankingsNote": "OP.GG 同步失败，当前显示 Battle Database 数据：OP.GG page 10 card rankings were not found",
       "trainerRankings": [
         {
           "rank": 1,
@@ -970468,14 +970468,14 @@
       "sourceUpdatedAt": "2026-12-31T11:32:10.000Z",
       "trainerSource": "Battle Database Champions",
       "trainerSourceUrl": "https://champs.pokedb.tokyo/trainer/list?season=9&rule=0",
-      "trainerRankingsUpdatedAt": "2026-12-31T18:45:21.229Z",
+      "trainerRankingsUpdatedAt": "2027-01-01T00:33:57.628Z",
       "format": "champs-season-9-rule-2",
       "regulation": "M-D",
       "battle": "Singles",
       "season": "9",
       "rule": "2",
       "date": "2026-12-31",
-      "updatedAt": "2026-12-31T18:45:21.229Z",
+      "updatedAt": "2027-01-01T00:33:57.628Z",
       "count": 287,
       "missingPokemon": [
         {
@@ -970485,7 +970485,7 @@
         }
       ],
       "trainerRankingsAvailable": true,
-      "trainerRankingsNote": "OP.GG 同步失败，当前显示 Battle Database 数据：OP.GG page 1 card rankings were not found",
+      "trainerRankingsNote": "OP.GG 同步失败，当前显示 Battle Database 数据：OP.GG page 3 card rankings were not found",
       "trainerRankings": [
         {
           "rank": 1,
